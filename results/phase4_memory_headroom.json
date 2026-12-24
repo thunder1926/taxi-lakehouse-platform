@@ -1,0 +1,377 @@
+{
+  "status": "passed",
+  "started_at_utc": "2026-11-07T08:25:26.903Z",
+  "purpose": "Phase 4.0e: Docker VM memory allocation and whole-stack peak memory with Spark stream + Thrift + dbt build running simultaneously",
+  "docker_info": {
+    "total_memory_bytes": 8214216704,
+    "total_memory_gib": 7.65,
+    "ncpu": 8,
+    "docker_version": "29.9.2",
+    "operating_system": "Docker Desktop"
+  },
+  "compose_memory_limits": {
+    "kafka": "1536 MiB (1.5 GiB)",
+    "seaweedfs": "1536 MiB (1.5 GiB)",
+    "catalog": "768 MiB",
+    "readiness": "512 MiB",
+    "init": "512 MiB",
+    "spark_thrift": "3072 MiB (3 GiB)",
+    "bronze_stream": "3072 MiB (3 GiB)",
+    "dbt": "1024 MiB (1 GiB)",
+    "total_configured_gib": 11.75,
+    "dagster_webserver_daemon_budget_gib": 0.5,
+    "total_with_dagster_gib": 12.25
+  },
+  "sampling_started_at_utc": "2026-11-07T08:25:47.289Z",
+  "dbt_build": {
+    "exit_code": 0,
+    "status": "completed",
+    "summary": {
+      "models": 12,
+      "tests": 31,
+      "generic_and_singular_tests": 30,
+      "unit_tests": 1,
+      "seeds": 3,
+      "pass_count": 46,
+      "fail_count": 0,
+      "test_pass_count": 31,
+      "test_fail_count": 0,
+      "model_pass_count": 12,
+      "model_fail_count": 0,
+      "per_node_timing": [
+        {
+          "unique_id": "model.phase3_taxi.dim_date",
+          "status": "success",
+          "execution_time_seconds": 0.46726107597351074,
+          "message": "OK"
+        },
+        {
+          "unique_id": "seed.phase3_taxi.payment_type",
+          "status": "success",
+          "execution_time_seconds": 0.36812329292297363,
+          "message": "INSERT 7"
+        },
+        {
+          "unique_id": "seed.phase3_taxi.rate_code",
+          "status": "success",
+          "execution_time_seconds": 0.2479250431060791,
+          "message": "INSERT 7"
+        },
+        {
+          "unique_id": "seed.phase3_taxi.taxi_zone_lookup",
+          "status": "success",
+          "execution_time_seconds": 0.6515953540802002,
+          "message": "INSERT 265"
+        },
+        {
+          "unique_id": "test.phase3_taxi.not_null_dim_date_date_day.e3f312efb2",
+          "status": "pass",
+          "execution_time_seconds": 0.20376253128051758,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.not_null_dim_date_date_key.881d0a31b6",
+          "status": "pass",
+          "execution_time_seconds": 0.14294743537902832,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.unique_dim_date_date_day.d56fd19199",
+          "status": "pass",
+          "execution_time_seconds": 0.3597884178161621,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.unique_dim_date_date_key.0869fd48f9",
+          "status": "pass",
+          "execution_time_seconds": 0.24909377098083496,
+          "message": null
+        },
+        {
+          "unique_id": "model.phase3_taxi.dim_payment_type",
+          "status": "success",
+          "execution_time_seconds": 0.2666795253753662,
+          "message": "OK"
+        },
+        {
+          "unique_id": "model.phase3_taxi.dim_rate_code",
+          "status": "success",
+          "execution_time_seconds": 0.2683277130126953,
+          "message": "OK"
+        },
+        {
+          "unique_id": "model.phase3_taxi.dim_zone",
+          "status": "success",
+          "execution_time_seconds": 0.30111002922058105,
+          "message": "OK"
+        },
+        {
+          "unique_id": "unit_test.phase3_taxi.trip_quality_rules.validity_rule_codes_from_labelled_fixtures",
+          "status": "pass",
+          "execution_time_seconds": 3.1509461402893066,
+          "message": null
+        },
+        {
+          "unique_id": "model.phase3_taxi.trip_quality_rules",
+          "status": "success",
+          "execution_time_seconds": 21.12064003944397,
+          "message": "OK"
+        },
+        {
+          "unique_id": "test.phase3_taxi.accepted_values_dim_payment_type_payment_type_key__0__1__2__3__4__5__6.6f2aab13c5",
+          "status": "pass",
+          "execution_time_seconds": 0.243391752243042,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.not_null_dim_payment_type_payment_type_key.4606a9d7ca",
+          "status": "pass",
+          "execution_time_seconds": 0.1675262451171875,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.unique_dim_payment_type_payment_type_key.363fd354bd",
+          "status": "pass",
+          "execution_time_seconds": 0.3164968490600586,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.accepted_values_dim_rate_code_rate_code_key__1__2__3__4__5__6__99.8ae2e157c0",
+          "status": "pass",
+          "execution_time_seconds": 0.1724085807800293,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.not_null_dim_rate_code_rate_code_key.91804e0970",
+          "status": "pass",
+          "execution_time_seconds": 0.14173364639282227,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.unique_dim_rate_code_rate_code_key.4215312dfa",
+          "status": "pass",
+          "execution_time_seconds": 0.22226548194885254,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.not_null_dim_zone_zone_id.3a05163d64",
+          "status": "pass",
+          "execution_time_seconds": 0.1508798599243164,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.unique_dim_zone_zone_id.1c0e8418c5",
+          "status": "pass",
+          "execution_time_seconds": 0.2662932872772217,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.not_null_trip_quality_rules_event_id.f14e0f45dd",
+          "status": "pass",
+          "execution_time_seconds": 0.14965271949768066,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.unique_trip_quality_rules_event_id.f422948a0b",
+          "status": "pass",
+          "execution_time_seconds": 3.724971055984497,
+          "message": null
+        },
+        {
+          "unique_id": "model.phase3_taxi.stg_trips",
+          "status": "success",
+          "execution_time_seconds": 47.287986755371094,
+          "message": "OK"
+        },
+        {
+          "unique_id": "test.phase3_taxi.not_null_stg_trips_event_id.91ef93c564",
+          "status": "pass",
+          "execution_time_seconds": 0.21152234077453613,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.unique_stg_trips_event_id.e180dba690",
+          "status": "pass",
+          "execution_time_seconds": 4.5272111892700195,
+          "message": null
+        },
+        {
+          "unique_id": "model.phase3_taxi.silver_trips",
+          "status": "success",
+          "execution_time_seconds": 72.23652744293213,
+          "message": "OK"
+        },
+        {
+          "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+          "status": "success",
+          "execution_time_seconds": 16.207237243652344,
+          "message": "OK"
+        },
+        {
+          "unique_id": "test.phase3_taxi.not_null_silver_trips_event_id.d57df63dbc",
+          "status": "pass",
+          "execution_time_seconds": 0.2034435272216797,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.unique_silver_trips_event_id.d56b577fcb",
+          "status": "pass",
+          "execution_time_seconds": 5.108314037322998,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.distinct_bronze_reconciliation",
+          "status": "pass",
+          "execution_time_seconds": 8.117975234985352,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.not_null_silver_trips_quarantine_event_id.a47e9ba876",
+          "status": "pass",
+          "execution_time_seconds": 0.22519183158874512,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.unique_silver_trips_quarantine_event_id.2166a2e9f2",
+          "status": "pass",
+          "execution_time_seconds": 0.3115532398223877,
+          "message": null
+        },
+        {
+          "unique_id": "model.phase3_taxi.fact_trips",
+          "status": "success",
+          "execution_time_seconds": 44.15481424331665,
+          "message": "OK"
+        },
+        {
+          "unique_id": "test.phase3_taxi.accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6.9cd1b98f25",
+          "status": "pass",
+          "execution_time_seconds": 1.6023266315460205,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99.60e751b101",
+          "status": "pass",
+          "execution_time_seconds": 1.574044942855835,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.not_null_fact_trips_event_id.7fe864baa3",
+          "status": "pass",
+          "execution_time_seconds": 0.18939471244812012,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_.90eb5833fa",
+          "status": "pass",
+          "execution_time_seconds": 1.1526367664337158,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_.e2b22a095c",
+          "status": "pass",
+          "execution_time_seconds": 1.2082228660583496,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_.497ae32f88",
+          "status": "pass",
+          "execution_time_seconds": 0.9346728324890137,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_.f7e84bda8c",
+          "status": "pass",
+          "execution_time_seconds": 0.8792788982391357,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_.51c7b2adc0",
+          "status": "pass",
+          "execution_time_seconds": 0.9624602794647217,
+          "message": null
+        },
+        {
+          "unique_id": "test.phase3_taxi.unique_fact_trips_event_id.6e35ba9eff",
+          "status": "pass",
+          "execution_time_seconds": 4.622953653335571,
+          "message": null
+        },
+        {
+          "unique_id": "model.phase3_taxi.mart_daily_revenue_by_borough",
+          "status": "success",
+          "execution_time_seconds": 6.0552308559417725,
+          "message": "OK"
+        },
+        {
+          "unique_id": "model.phase3_taxi.mart_hourly_demand_by_zone",
+          "status": "success",
+          "execution_time_seconds": 1.9787471294403076,
+          "message": "OK"
+        },
+        {
+          "unique_id": "model.phase3_taxi.mart_top_pickup_zones_daily",
+          "status": "success",
+          "execution_time_seconds": 2.2459828853607178,
+          "message": "OK"
+        }
+      ]
+    }
+  },
+  "sampling_stopped_at_utc": "2026-11-07T08:30:20.540Z",
+  "sample_count": 68,
+  "per_container_peaks": {
+    "de-platform-bronze-stream-1": {
+      "peak_bytes": 724041728,
+      "peak_gib": 0.674,
+      "sample_count": 68,
+      "peak_usage_string": "690.5MiB / 3GiB"
+    },
+    "de-platform-spark-thrift-1": {
+      "peak_bytes": 2860448219,
+      "peak_gib": 2.664,
+      "sample_count": 68,
+      "peak_usage_string": "2.664GiB / 3GiB"
+    },
+    "de-platform-readiness-1": {
+      "peak_bytes": 86465576,
+      "peak_gib": 0.081,
+      "sample_count": 68,
+      "peak_usage_string": "82.46MiB / 512MiB"
+    },
+    "de-platform-catalog-1": {
+      "peak_bytes": 222927257,
+      "peak_gib": 0.208,
+      "sample_count": 68,
+      "peak_usage_string": "212.6MiB / 768MiB"
+    },
+    "de-platform-seaweedfs-1": {
+      "peak_bytes": 1559073128,
+      "peak_gib": 1.452,
+      "sample_count": 68,
+      "peak_usage_string": "1.452GiB / 1.5GiB"
+    },
+    "de-platform-kafka-1": {
+      "peak_bytes": 1026870476,
+      "peak_gib": 0.956,
+      "sample_count": 68,
+      "peak_usage_string": "979.3MiB / 1.5GiB"
+    },
+    "de-platform-dbt-run-b0114c4a2cb1": {
+      "peak_bytes": 137468313,
+      "peak_gib": 0.128,
+      "sample_count": 65,
+      "peak_usage_string": "131.1MiB / 1GiB"
+    }
+  },
+  "whole_stack_peak_sum_gib": 6.163,
+  "docker_vm_total_gib": 7.65,
+  "headroom_analysis": {
+    "total_configured_limit_gib": 11.75,
+    "peak_observed_sum_gib": 6.163,
+    "dagster_budget_gib": 0.5,
+    "fits_with_dagster": true,
+    "note": "whole_stack_peak_sum_gib is the sum of each container's individual peak \u2014 an upper bound, not a simultaneous snapshot. Per-container peaks may not have occurred at the same instant."
+  },
+  "finished_at_utc": "2026-11-07T08:30:20.543Z"
+}

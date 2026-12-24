@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "started_at_utc": "2026-11-14T16:30:58.450120+00:00",
+  "purpose": "Byte-for-byte event equivalence for images sharing requirements-producer.txt (kafka-python 2.2.15, pyarrow 25.0.0)",
+  "cases": {
+    "case_a_2024_01_15": {
+      "name": "partition_2024-01-15",
+      "expected_count": 77033,
+      "producer_container_rows": 77033,
+      "dagster_container_rows": 77033,
+      "counts_match": true,
+      "producer_container_overall_sha256": "4033c9dbed17f5cf9d5c29834e0be026aa668a0ae7f21c2e2b88543fde582257",
+      "dagster_container_overall_sha256": "4033c9dbed17f5cf9d5c29834e0be026aa668a0ae7f21c2e2b88543fde582257",
+      "overall_hash_match": true,
+      "all_event_hashes_identical": true,
+      "identical": true,
+      "elapsed_seconds": {
+        "producer_container": 72.955,
+        "dagster_container": 68.363
+      }
+    },
+    "case_b_outliers": {
+      "name": "outliers_partition",
+      "expected_count": 18,
+      "producer_container_rows": 18,
+      "dagster_container_rows": 18,
+      "counts_match": true,
+      "producer_container_overall_sha256": "3aadd9ecabf2e04dcfc97a5502613e58b4f4e5607e0f20215af7ba6dd9332e9d",
+      "dagster_container_overall_sha256": "3aadd9ecabf2e04dcfc97a5502613e58b4f4e5607e0f20215af7ba6dd9332e9d",
+      "overall_hash_match": true,
+      "all_event_hashes_identical": true,
+      "identical": true,
+      "elapsed_seconds": {
+        "producer_container": 61.015,
+        "dagster_container": 59.343
+      }
+    },
+    "case_c_first_10000": {
+      "name": "first_10000_rows",
+      "expected_count": 10000,
+      "producer_container_rows": 10000,
+      "dagster_container_rows": 10000,
+      "counts_match": true,
+      "producer_container_overall_sha256": "43cee2bc17bd13abdedbb7c56d79afa0e2e39dd60a38ea8fec91f66f50e16dfc",
+      "dagster_container_overall_sha256": "43cee2bc17bd13abdedbb7c56d79afa0e2e39dd60a38ea8fec91f66f50e16dfc",
+      "overall_hash_match": true,
+      "all_event_hashes_identical": true,
+      "identical": true,
+      "elapsed_seconds": {
+        "producer_container": 2.047,
+        "dagster_container": 2.247
+      }
+    }
+  },
+  "images": {
+    "producer": {
+      "image": "de-platform-producer:latest",
+      "python_version": "3.12.8",
+      "kafka_python_version": "2.2.15",
+      "pyarrow_version": "25.0.0"
+    },
+    "dagster": {
+      "image": "de-platform-dagster:1.13.26",
+      "python_version": "3.12.8",
+      "kafka_python_version": "2.2.15",
+      "pyarrow_version": "25.0.0"
+    }
+  },
+  "all_cases_identical": true,
+  "finished_at_utc": "2026-11-14T16:35:27.306149+00:00"
+}

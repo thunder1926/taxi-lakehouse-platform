@@ -1,0 +1,146 @@
+{
+  "status": "completed",
+  "source": "phase1.bronze.taxi_trips_raw",
+  "relative_error": 0.0001,
+  "quantiles": {
+    "0.99": 20.0,
+    "0.995": 21.6,
+    "0.999": 29.24,
+    "0.9995": 34.42,
+    "0.9999": 312722.3,
+    "1.0": 312722.3
+  },
+  "counts_over_miles": {
+    "count_over_50_miles": 412,
+    "count_over_80_miles": 91,
+    "count_over_100_miles": 59,
+    "count_over_117_miles": 45,
+    "count_over_200_miles": 31,
+    "count_over_500_miles": 25,
+    "count_over_1000_miles": 23,
+    "count_over_10000_miles": 22
+  },
+  "row_count": 2964624,
+  "most_frequent_values_over_50_miles": [
+    {
+      "trip_distance": 62.3,
+      "count": 3
+    },
+    {
+      "trip_distance": 61.54,
+      "count": 3
+    },
+    {
+      "trip_distance": 53.82,
+      "count": 3
+    },
+    {
+      "trip_distance": 157.25,
+      "count": 2
+    },
+    {
+      "trip_distance": 120.76,
+      "count": 2
+    },
+    {
+      "trip_distance": 110.46,
+      "count": 2
+    },
+    {
+      "trip_distance": 92.34,
+      "count": 2
+    },
+    {
+      "trip_distance": 82.72,
+      "count": 2
+    },
+    {
+      "trip_distance": 79.13,
+      "count": 2
+    },
+    {
+      "trip_distance": 75.76,
+      "count": 2
+    },
+    {
+      "trip_distance": 74.42,
+      "count": 2
+    },
+    {
+      "trip_distance": 73.32,
+      "count": 2
+    },
+    {
+      "trip_distance": 68.28,
+      "count": 2
+    },
+    {
+      "trip_distance": 67.84,
+      "count": 2
+    },
+    {
+      "trip_distance": 66.85,
+      "count": 2
+    },
+    {
+      "trip_distance": 64.7,
+      "count": 2
+    },
+    {
+      "trip_distance": 63.2,
+      "count": 2
+    },
+    {
+      "trip_distance": 61.7,
+      "count": 2
+    },
+    {
+      "trip_distance": 61.09,
+      "count": 2
+    },
+    {
+      "trip_distance": 60.4,
+      "count": 2
+    },
+    {
+      "trip_distance": 59.83,
+      "count": 2
+    },
+    {
+      "trip_distance": 56.31,
+      "count": 2
+    },
+    {
+      "trip_distance": 56.09,
+      "count": 2
+    },
+    {
+      "trip_distance": 55.7,
+      "count": 2
+    },
+    {
+      "trip_distance": 54.22,
+      "count": 2
+    },
+    {
+      "trip_distance": 53.61,
+      "count": 2
+    },
+    {
+      "trip_distance": 53.45,
+      "count": 2
+    },
+    {
+      "trip_distance": 53.33,
+      "count": 2
+    },
+    {
+      "trip_distance": 53.2,
+      "count": 2
+    },
+    {
+      "trip_distance": 53.11,
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "status": "passed",
+  "six_table_parity": {
+    "baseline": "results/phase4_baseline.json",
+    "generated_at_utc": "2026-12-09T17:36:21.268494+05:30",
+    "method": "same business column lists as results/phase4_baseline.json; sum(cast(xxhash64(columns...) as decimal(38,0))) over rows, order-independent",
+    "status": "passed",
+    "table_count": 6,
+    "tables": {
+      "fact_trips": {
+        "business_columns": [
+          "event_id",
+          "pickup_date_key",
+          "pickup_zone_key",
+          "dropoff_zone_key",
+          "payment_type_key",
+          "rate_code_key",
+          "pickup_date",
+          "pickup_datetime",
+          "dropoff_datetime",
+          "pickup_hour",
+          "passenger_count",
+          "fare_amount",
+          "tip_amount",
+          "tolls_amount",
+          "total_amount",
+          "trip_distance",
+          "duration_minutes",
+          "tip_pct"
+        ],
+        "business_hash_sum": "-637214095305796457899",
+        "expected": {
+          "business_hash_sum": "-637214095305796457899",
+          "row_count": 2964489
+        },
+        "matches_baseline": true,
+        "row_count": 2964489,
+        "table": "gold.fact_trips"
+      },
+      "mart_daily_revenue_by_borough": {
+        "business_columns": [
+          "pickup_date",
+          "borough",
+          "trip_count",
+          "fare_revenue",
+          "tip_revenue",
+          "toll_revenue",
+          "total_revenue"
+        ],
+        "business_hash_sum": "-87064410002850733395",
+        "expected": {
+          "business_hash_sum": "-87064410002850733395",
+          "row_count": 245
+        },
+        "matches_baseline": true,
+        "row_count": 245,
+        "table": "gold.mart_daily_revenue_by_borough"
+      },
+      "mart_hourly_demand_by_zone": {
+        "business_columns": [
+          "pickup_date",
+          "pickup_hour",
+          "zone_id",
+          "borough",
+          "zone_name",
+          "trip_count"
+        ],
+        "business_hash_sum": "-1078461868708521105827",
+        "expected": {
+          "business_hash_sum": "-1078461868708521105827",
+          "row_count": 77517
+        },
+        "matches_baseline": true,
+        "row_count": 77517,
+        "table": "gold.mart_hourly_demand_by_zone"
+      },
+      "mart_top_pickup_zones_daily": {
+        "business_columns": [
+          "pickup_date",
+          "zone_id",
+          "borough",
+          "zone_name",
+          "trip_count",
+          "zone_rank"
+        ],
+        "business_hash_sum": "-9866529195604805354",
+        "expected": {
+          "business_hash_sum": "-9866529195604805354",
+          "row_count": 310
+        },
+        "matches_baseline": true,
+        "row_count": 310,
+        "table": "gold.mart_top_pickup_zones_daily"
+      },
+      "silver_trips": {
+        "business_columns": [
+          "event_id",
+          "vendor_id",
+          "pickup_datetime",
+          "dropoff_datetime",
+          "passenger_count",
+          "trip_distance",
+          "rate_code",
+          "store_and_fwd_flag",
+          "pickup_location_id",
+          "dropoff_location_id",
+          "payment_type",
+          "fare_amount",
+          "extra",
+          "mta_tax",
+          "tip_amount",
+          "tolls_amount",
+          "improvement_surcharge",
+          "total_amount",
+          "congestion_surcharge",
+          "airport_fee",
+          "event_time",
+          "schema_version",
+          "original_values_json",
+          "matched_pickup_location_id",
+          "matched_dropoff_location_id",
+          "rule_violations",
+          "quality_flags"
+        ],
+        "business_hash_sum": "22105507484327862508732",
+        "expected": {
+          "business_hash_sum": "22105507484327862508732",
+          "row_count": 2964489
+        },
+        "matches_baseline": true,
+        "row_count": 2964489,
+        "table": "silver.silver_trips"
+      },
+      "silver_trips_quarantine": {
+        "business_columns": [
+          "event_id",
+          "vendor_id",
+          "pickup_datetime",
+          "dropoff_datetime",
+          "passenger_count",
+          "trip_distance",
+          "rate_code",
+          "store_and_fwd_flag",
+          "pickup_location_id",
+          "dropoff_location_id",
+          "payment_type",
+          "fare_amount",
+          "extra",
+          "mta_tax",
+          "tip_amount",
+          "tolls_amount",
+          "improvement_surcharge",
+          "total_amount",
+          "congestion_surcharge",
+          "airport_fee",
+          "event_time",
+          "schema_version",
+          "original_values_json",
+          "matched_pickup_location_id",
+          "matched_dropoff_location_id",
+          "rule_violations",
+          "quality_flags"
+        ],
+        "business_hash_sum": "-1595560552976979781",
+        "expected": {
+          "business_hash_sum": "-1595560552976979781",
+          "row_count": 135
+        },
+        "matches_baseline": true,
+        "row_count": 135,
+        "table": "silver.silver_trips_quarantine"
+      }
+    }
+  },
+  "dq_metrics_before": {
+    "canonical_method": "ordered partition rows, sorted column names, Decimal fixed strings, compact UTF-8 JSON, SHA-256",
+    "column_count": 42,
+    "partition_keys": [
+      "2024-01-01",
+      "2024-01-02",
+      "2024-01-03",
+      "2024-01-04",
+      "2024-01-05",
+      "2024-01-06",
+      "2024-01-07",
+      "2024-01-08",
+      "2024-01-09",
+      "2024-01-10",
+      "2024-01-11",
+      "2024-01-12",
+      "2024-01-13",
+      "2024-01-14",
+      "2024-01-15",
+      "2024-01-16",
+      "2024-01-17",
+      "2024-01-18",
+      "2024-01-19",
+      "2024-01-20",
+      "2024-01-21",
+      "2024-01-22",
+      "2024-01-23",
+      "2024-01-24",
+      "2024-01-25",
+      "2024-01-26",
+      "2024-01-27",
+      "2024-01-28",
+      "2024-01-29",
+      "2024-01-30",
+      "2024-01-31",
+      "outliers"
+    ],
+    "row_count": 32,
+    "sha256": "caa44898c9fab736c816c0c416099fda4dfae3d060c1562821452423e6edb248",
+    "status": "passed",
+    "table": "phase1.staging.dq_partition_metrics"
+  },
+  "dq_metrics_after": {
+    "canonical_method": "ordered partition rows, sorted column names, Decimal fixed strings, compact UTF-8 JSON, SHA-256",
+    "column_count": 42,
+    "partition_keys": [
+      "2024-01-01",
+      "2024-01-02",
+      "2024-01-03",
+      "2024-01-04",
+      "2024-01-05",
+      "2024-01-06",
+      "2024-01-07",
+      "2024-01-08",
+      "2024-01-09",
+      "2024-01-10",
+      "2024-01-11",
+      "2024-01-12",
+      "2024-01-13",
+      "2024-01-14",
+      "2024-01-15",
+      "2024-01-16",
+      "2024-01-17",
+      "2024-01-18",
+      "2024-01-19",
+      "2024-01-20",
+      "2024-01-21",
+      "2024-01-22",
+      "2024-01-23",
+      "2024-01-24",
+      "2024-01-25",
+      "2024-01-26",
+      "2024-01-27",
+      "2024-01-28",
+      "2024-01-29",
+      "2024-01-30",
+      "2024-01-31",
+      "outliers"
+    ],
+    "row_count": 32,
+    "sha256": "caa44898c9fab736c816c0c416099fda4dfae3d060c1562821452423e6edb248",
+    "status": "passed",
+    "table": "phase1.staging.dq_partition_metrics"
+  },
+  "dq_values_unchanged": true,
+  "expectations_sha256": "7833CBF71B1094336B168F7079D54B827F990E35052F98F79072C1B579439CCE",
+  "default_thresholds_sha256": "72233D309F5DBBA8643AF170DE0CD13FF2193223F387771216BCF3D132FC4A2D",
+  "v2_thresholds_sha256": "30F2FF23D5E2E55DF8565375AAF240693DAEEEC477A2F89BFF9BE91758963C96"
+}

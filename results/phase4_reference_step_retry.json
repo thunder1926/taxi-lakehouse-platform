@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "started_at_utc": "2026-11-14T16:07:55.600916+00:00",
+  "job": "reference_data_job",
+  "step": "dbt_taxi_assets",
+  "purpose": "Re-run only the failed reference-dimension dbt asset step after cautious indirect selection fix.",
+  "docker_mem_total_bytes": 10430869504,
+  "run": {
+    "job": "reference_data_job",
+    "partition": null,
+    "run_id": "b59f9a90-1122-4296-b054-ecd4612c5123",
+    "status": "SUCCESS",
+    "duration_seconds": 67.409,
+    "checks": [
+      {
+        "name": "accepted_values_dim_payment_type_payment_type_key__0__1__2__3__4__5__6",
+        "passed": true,
+        "severity": "ERROR"
+      },
+      {
+        "name": "accepted_values_dim_rate_code_rate_code_key__1__2__3__4__5__6__99",
+        "passed": true,
+        "severity": "ERROR"
+      },
+      {
+        "name": "not_null_dim_date_date_day",
+        "passed": true,
+        "severity": "ERROR"
+      },
+      {
+        "name": "not_null_dim_date_date_key",
+        "passed": true,
+        "severity": "ERROR"
+      },
+      {
+        "name": "not_null_dim_payment_type_payment_type_key",
+        "passed": true,
+        "severity": "ERROR"
+      },
+      {
+        "name": "not_null_dim_rate_code_rate_code_key",
+        "passed": true,
+        "severity": "ERROR"
+      },
+      {
+        "name": "not_null_dim_zone_zone_id",
+        "passed": true,
+        "severity": "ERROR"
+      },
+      {
+        "name": "unique_dim_date_date_day",
+        "passed": true,
+        "severity": "ERROR"
+      },
+      {
+        "name": "unique_dim_date_date_key",
+        "passed": true,
+        "severity": "ERROR"
+      },
+      {
+        "name": "unique_dim_payment_type_payment_type_key",
+        "passed": true,
+        "severity": "ERROR"
+      },
+      {
+        "name": "unique_dim_rate_code_rate_code_key",
+        "passed": true,
+        "severity": "ERROR"
+      },
+      {
+        "name": "unique_dim_zone_zone_id",
+        "passed": true,
+        "severity": "ERROR"
+      }
+    ],
+    "all_checks_passed": true,
+    "step_stats": [
+      {
+        "stepKey": "dbt_taxi_assets",
+        "status": "SUCCESS"
+      }
+    ]
+  },
+  "dbt_commands": [
+    "Running dbt command: `dbt build --indirect-selection cautious --select phase3_taxi.gold.dim_rate_code phase3_taxi.gold.dim_date phase3_taxi.gold.dim_payment_type phase3_taxi.gold.dim_zone`."
+  ],
+  "failure_events": [],
+  "finished_at_utc": "2026-11-14T16:09:05.679964+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "sum of scripted functional validation commands only; excludes image pulls, package installs, and service setup",
+  "task_validation_seconds": {
+    "0.3": 33.641,
+    "0.4": 37.222,
+    "0.5": 44.917,
+    "0.6": 12.154
+  }
+}

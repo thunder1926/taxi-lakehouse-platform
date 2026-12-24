@@ -1,0 +1,11 @@
+-r requirements-producer.txt
+-r requirements-dbt-spark.txt
+boto3==1.40.53
+botocore==1.40.76
+s3transfer==0.14.0
+jmespath==1.1.0
+python-dateutil==2.9.0.post0
+urllib3==2.7.0
+six==1.17.0
+pytest==8.4.2
+ruff==0.17.7

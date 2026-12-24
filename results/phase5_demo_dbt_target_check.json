@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-27T15:32:53.2285483Z",
+  "vars": "demo_mode=true; bronze_source_schema=demo_bronze; demo_target_schemas map; pickup_month_start/end supplied",
+  "models": [
+    {
+      "model": "fact_trips",
+      "relation": "demo_gold.fact_trips"
+    },
+    {
+      "model": "silver_trips",
+      "relation": "demo_silver.silver_trips"
+    },
+    {
+      "model": "silver_trips_quarantine",
+      "relation": "demo_silver.silver_trips_quarantine"
+    },
+    {
+      "model": "dq_partition_metrics",
+      "relation": "demo_staging.dq_partition_metrics"
+    },
+    {
+      "model": "stg_trips",
+      "relation": "demo_staging.stg_trips"
+    },
+    {
+      "model": "trip_quality_rules",
+      "relation": "demo_staging.trip_quality_rules"
+    }
+  ],
+  "sources": [
+    {
+      "name": "taxi_trips_raw",
+      "source": "bronze",
+      "schema": "demo_bronze"
+    }
+  ],
+  "all_targets_demo": true,
+  "default_thresholds_sha256": "72233D309F5DBBA8643AF170DE0CD13FF2193223F387771216BCF3D132FC4A2D"
+}

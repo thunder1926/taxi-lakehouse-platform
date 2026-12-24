@@ -1,0 +1,15 @@
+phase3_taxi:
+  target: dev
+  outputs:
+    dev:
+      type: spark
+      method: thrift
+      host: "{{ env_var('DBT_HOST', 'spark-thrift') }}"
+      # dbt-spark requires an integer; Spark Thrift uses its standard port.
+      port: 10000
+      user: "{{ env_var('DBT_USER', 'spark') }}"
+      schema: default
+      auth: NONE
+      threads: 1
+      connect_retries: 3
+      connect_timeout: 10

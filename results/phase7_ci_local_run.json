@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "python": "3.12.16 (main, Dec  4 2026, 22:32:19) [GCC 14.2.0]",
+  "container_image": "python:3.12",
+  "repository_mount": "read-only",
+  "dotenv": {
+    "source": ".env.example",
+    "mounted_as": ".env",
+    "read_only": true,
+    "matches_source": true,
+    "sha256": "ad2504b7515cbf32724272465e8e711521fc978d04bdd3b0d18615a663b71fe6"
+  },
+  "commands": [
+    {
+      "label": "install",
+      "command": "/usr/local/bin/python -m pip install --disable-pip-version-check -r requirements-dev.txt",
+      "exit_code": 0,
+      "summary_line": null,
+      "duration_seconds": 342.14,
+      "output_log": "/artifacts/install.log"
+    },
+    {
+      "label": "ruff",
+      "command": "ruff check .",
+      "exit_code": 0,
+      "summary_line": "All checks passed!",
+      "duration_seconds": 0.296,
+      "output_log": "/artifacts/ruff.log"
+    },
+    {
+      "label": "unit_tests",
+      "command": "/usr/local/bin/python -m pytest -q tests -m not integration",
+      "exit_code": 0,
+      "summary_line": "50 passed, 24 deselected in 0.75s",
+      "duration_seconds": 1.183,
+      "output_log": "/artifacts/unit_tests.log"
+    },
+    {
+      "label": "dbt_parse",
+      "command": "dbt parse --project-dir dbt --profiles-dir dbt --target-path /tmp/dbt-target",
+      "exit_code": 0,
+      "summary_line": null,
+      "duration_seconds": 6.798,
+      "output_log": "/artifacts/dbt_parse.log"
+    },
+    {
+      "label": "compose_config",
+      "command": "docker compose --env-file .env.example config -q",
+      "exit_code": 0,
+      "summary_line": "Compose configuration valid",
+      "duration_seconds": null,
+      "output_log": "logs/phase7_compose_config.log"
+    }
+  ],
+  "tests": {
+    "passed": 50,
+    "skipped": 0,
+    "deselected_integration": 24,
+    "integration_reason": "tests/test_dagster_assets.py is marked integration because it queries the live Dagster GraphQL endpoint (with a saved-result fallback)."
+  },
+  "compose_config_execution": "host Docker CLI; Python image contains no Docker CLI and no Docker socket was mounted",
+  "artifacts": [
+    "logs/phase7_ci_artifacts/install.log",
+    "logs/phase7_ci_artifacts/ruff.log",
+    "logs/phase7_ci_artifacts/unit_tests.log",
+    "logs/phase7_ci_artifacts/dbt_parse.log"
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "container": "spikes-spark-1",
+    "image": "phase0-spark:3.5.6-pyspark3.5.6",
+    "state": "running",
+    "health": null,
+    "memory_limit_bytes": 3221225472
+  },
+  {
+    "container": "spikes-catalog-1",
+    "image": "apache/iceberg-rest-fixture:1.9.2",
+    "state": "running",
+    "health": "healthy",
+    "memory_limit_bytes": 805306368
+  },
+  {
+    "container": "spikes-kafka-1",
+    "image": "apache/kafka:4.1.0",
+    "state": "running",
+    "health": null,
+    "memory_limit_bytes": 1610612736
+  },
+  {
+    "container": "spikes-seaweedfs-1",
+    "image": "chrislusf/seaweedfs:4.48",
+    "state": "running",
+    "health": null,
+    "memory_limit_bytes": 1610612736
+  }
+]

@@ -1,0 +1,582 @@
+{
+  "actual_statuses": {
+    "checkpoint_initial": "passed",
+    "checkpoint_post_restart": "passed",
+    "cleanup": "passed",
+    "dagster_demo": "passed",
+    "health": "passed",
+    "matrix": "both_versions_complete",
+    "pytest": "passed",
+    "real_data": "passed",
+    "restart": "passed"
+  },
+  "checkpoint": {
+    "bronze_restart_count": 0,
+    "lag_by_partition": [
+      {
+        "lag": 0,
+        "partition": 0
+      },
+      {
+        "lag": 0,
+        "partition": 1
+      },
+      {
+        "lag": 0,
+        "partition": 2
+      }
+    ],
+    "owner": "185:0"
+  },
+  "dagster_demo": {
+    "runs": [
+      {
+        "after_rows": 39998,
+        "before_rows": 20000,
+        "case_id": "clean_control_seed_20270102",
+        "case_rows": 19998,
+        "gate_status": "passed",
+        "gold_updated": true,
+        "override_reason": null,
+        "run_id": "dedb83fc-be21-4010-97b5-79710e4113bb",
+        "success": true
+      },
+      {
+        "after_rows": 39998,
+        "before_rows": 39998,
+        "case_id": "row_loss_keep_50pct",
+        "case_rows": 0,
+        "gate_status": "blocked",
+        "gold_updated": false,
+        "override_reason": null,
+        "run_id": "a90b8ac0-a30f-4db7-a630-f81e26eb4e3f",
+        "success": true
+      },
+      {
+        "after_rows": 49998,
+        "before_rows": 39998,
+        "case_id": "row_loss_keep_50pct",
+        "case_rows": 10000,
+        "gate_status": "overridden",
+        "gold_updated": true,
+        "override_reason": "approved isolated Phase 5 demo override",
+        "run_id": "cb090579-eb16-4e2c-a632-6e8c07a48cc9",
+        "success": true
+      }
+    ],
+    "validations": {
+      "blocked_case": true,
+      "override_case": true,
+      "pass_case": true
+    }
+  },
+  "default_thresholds_unchanged": true,
+  "demo_cleanup": {
+    "namespace_count": 5,
+    "remaining": [],
+    "row_counts_file": "results/phase5_demo_counts_before_drop.json",
+    "table_count_before_drop": 15
+  },
+  "expectations_unchanged": true,
+  "health": {
+    "active_runs": 0,
+    "asset_count": 19,
+    "counts": [
+      {
+        "expected": 2964489,
+        "matches": true,
+        "observed": 2964489,
+        "table": "phase1.silver.silver_trips"
+      },
+      {
+        "expected": 135,
+        "matches": true,
+        "observed": 135,
+        "table": "phase1.silver.silver_trips_quarantine"
+      },
+      {
+        "expected": 2964489,
+        "matches": true,
+        "observed": 2964489,
+        "table": "phase1.gold.fact_trips"
+      },
+      {
+        "expected": 245,
+        "matches": true,
+        "observed": 245,
+        "table": "phase1.gold.mart_daily_revenue_by_borough"
+      },
+      {
+        "expected": 77517,
+        "matches": true,
+        "observed": 77517,
+        "table": "phase1.gold.mart_hourly_demand_by_zone"
+      },
+      {
+        "expected": 310,
+        "matches": true,
+        "observed": 310,
+        "table": "phase1.gold.mart_top_pickup_zones_daily"
+      }
+    ],
+    "location": "LOADED",
+    "services_not_running": [],
+    "ui": 200
+  },
+  "pytest": {
+    "command": "python -m pytest -q tests",
+    "environment": "Windows host",
+    "log": "results/phase5_pytest.log",
+    "python_version": "3.14.6",
+    "status": "passed",
+    "summary_line": "67 passed in 0.68s"
+  },
+  "real_data": {
+    "dq_metrics": {
+      "after_file": "results/phase5_dq_metrics_hash_after.json",
+      "before_file": "results/phase5_dq_metrics_hash_before.json",
+      "rows_after": 32,
+      "rows_before": 32,
+      "sha256_after": "caa44898c9fab736c816c0c416099fda4dfae3d060c1562821452423e6edb248",
+      "sha256_before": "caa44898c9fab736c816c0c416099fda4dfae3d060c1562821452423e6edb248",
+      "table": "phase1.staging.dq_partition_metrics",
+      "unchanged": true
+    },
+    "tables": {
+      "fact_trips": {
+        "business_columns": [
+          "event_id",
+          "pickup_date_key",
+          "pickup_zone_key",
+          "dropoff_zone_key",
+          "payment_type_key",
+          "rate_code_key",
+          "pickup_date",
+          "pickup_datetime",
+          "dropoff_datetime",
+          "pickup_hour",
+          "passenger_count",
+          "fare_amount",
+          "tip_amount",
+          "tolls_amount",
+          "total_amount",
+          "trip_distance",
+          "duration_minutes",
+          "tip_pct"
+        ],
+        "business_hash_sum": "-637214095305796457899",
+        "expected": {
+          "business_hash_sum": "-637214095305796457899",
+          "row_count": 2964489
+        },
+        "matches_baseline": true,
+        "row_count": 2964489,
+        "table": "gold.fact_trips"
+      },
+      "mart_daily_revenue_by_borough": {
+        "business_columns": [
+          "pickup_date",
+          "borough",
+          "trip_count",
+          "fare_revenue",
+          "tip_revenue",
+          "toll_revenue",
+          "total_revenue"
+        ],
+        "business_hash_sum": "-87064410002850733395",
+        "expected": {
+          "business_hash_sum": "-87064410002850733395",
+          "row_count": 245
+        },
+        "matches_baseline": true,
+        "row_count": 245,
+        "table": "gold.mart_daily_revenue_by_borough"
+      },
+      "mart_hourly_demand_by_zone": {
+        "business_columns": [
+          "pickup_date",
+          "pickup_hour",
+          "zone_id",
+          "borough",
+          "zone_name",
+          "trip_count"
+        ],
+        "business_hash_sum": "-1078461868708521105827",
+        "expected": {
+          "business_hash_sum": "-1078461868708521105827",
+          "row_count": 77517
+        },
+        "matches_baseline": true,
+        "row_count": 77517,
+        "table": "gold.mart_hourly_demand_by_zone"
+      },
+      "mart_top_pickup_zones_daily": {
+        "business_columns": [
+          "pickup_date",
+          "zone_id",
+          "borough",
+          "zone_name",
+          "trip_count",
+          "zone_rank"
+        ],
+        "business_hash_sum": "-9866529195604805354",
+        "expected": {
+          "business_hash_sum": "-9866529195604805354",
+          "row_count": 310
+        },
+        "matches_baseline": true,
+        "row_count": 310,
+        "table": "gold.mart_top_pickup_zones_daily"
+      },
+      "silver_trips": {
+        "business_columns": [
+          "event_id",
+          "vendor_id",
+          "pickup_datetime",
+          "dropoff_datetime",
+          "passenger_count",
+          "trip_distance",
+          "rate_code",
+          "store_and_fwd_flag",
+          "pickup_location_id",
+          "dropoff_location_id",
+          "payment_type",
+          "fare_amount",
+          "extra",
+          "mta_tax",
+          "tip_amount",
+          "tolls_amount",
+          "improvement_surcharge",
+          "total_amount",
+          "congestion_surcharge",
+          "airport_fee",
+          "event_time",
+          "schema_version",
+          "original_values_json",
+          "matched_pickup_location_id",
+          "matched_dropoff_location_id",
+          "rule_violations",
+          "quality_flags"
+        ],
+        "business_hash_sum": "22105507484327862508732",
+        "expected": {
+          "business_hash_sum": "22105507484327862508732",
+          "row_count": 2964489
+        },
+        "matches_baseline": true,
+        "row_count": 2964489,
+        "table": "silver.silver_trips"
+      },
+      "silver_trips_quarantine": {
+        "business_columns": [
+          "event_id",
+          "vendor_id",
+          "pickup_datetime",
+          "dropoff_datetime",
+          "passenger_count",
+          "trip_distance",
+          "rate_code",
+          "store_and_fwd_flag",
+          "pickup_location_id",
+          "dropoff_location_id",
+          "payment_type",
+          "fare_amount",
+          "extra",
+          "mta_tax",
+          "tip_amount",
+          "tolls_amount",
+          "improvement_surcharge",
+          "total_amount",
+          "congestion_surcharge",
+          "airport_fee",
+          "event_time",
+          "schema_version",
+          "original_values_json",
+          "matched_pickup_location_id",
+          "matched_dropoff_location_id",
+          "rule_violations",
+          "quality_flags"
+        ],
+        "business_hash_sum": "-1595560552976979781",
+        "expected": {
+          "business_hash_sum": "-1595560552976979781",
+          "row_count": 135
+        },
+        "matches_baseline": true,
+        "row_count": 135,
+        "table": "silver.silver_trips_quarantine"
+      }
+    }
+  },
+  "restart": {
+    "bronze_restart_count_before_after": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "status": "passed",
+  "v1": {
+    "detection_rate": 0.7741935483870968,
+    "expected_positive_cases": 31,
+    "false_negatives": [
+      "null_passenger_count_20pct",
+      "fare_scale_x1.5",
+      "distance_scale_x1.609",
+      "distance_scale_x2",
+      "distance_scale_x10",
+      "tip_scale_x2",
+      "tip_scale_x5"
+    ],
+    "false_positives": [
+      "negative_fare_amount_5pct",
+      "dropoff_before_pickup_1pct",
+      "invalid_location_id_1pct",
+      "pickup_shifted_out_of_month_1pct",
+      "null_pickup_datetime_1pct",
+      "null_payment_type_1pct"
+    ],
+    "scenario_summary": {
+      "clean_control": {
+        "blocked_case_count": 0,
+        "case_count": 3,
+        "smallest_severity_that_blocked": null
+      },
+      "distance_scale": {
+        "blocked_case_count": 0,
+        "case_count": 3,
+        "smallest_severity_that_blocked": null
+      },
+      "dropoff_before_pickup": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "empty_partition": {
+        "blocked_case_count": 1,
+        "case_count": 1,
+        "smallest_severity_that_blocked": {
+          "kind": "empty_partition",
+          "percent": 100
+        }
+      },
+      "fare_scale": {
+        "blocked_case_count": 2,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "factor": 2,
+          "kind": "whole_partition_factor"
+        }
+      },
+      "invalid_location_id": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "negative_fare_amount": {
+        "blocked_case_count": 3,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 5
+        }
+      },
+      "null_passenger_count": {
+        "blocked_case_count": 1,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 50
+        }
+      },
+      "null_payment_type": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "null_pickup_datetime": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "pickup_shifted_out_of_month": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "row_duplication": {
+        "blocked_case_count": 0,
+        "case_count": 1,
+        "smallest_severity_that_blocked": null
+      },
+      "row_loss": {
+        "blocked_case_count": 3,
+        "case_count": 3,
+        "smallest_severity_that_blocked": {
+          "kind": "retained_rows_percent",
+          "percent": 99
+        }
+      },
+      "tip_scale": {
+        "blocked_case_count": 0,
+        "case_count": 2,
+        "smallest_severity_that_blocked": null
+      }
+    },
+    "true_positives": 24
+  },
+  "v2": {
+    "detection_rate": 0.9032258064516129,
+    "expected_positive_cases": 31,
+    "false_negatives": [
+      "distance_scale_x1.609",
+      "distance_scale_x2",
+      "distance_scale_x10"
+    ],
+    "false_positives": [
+      "negative_fare_amount_5pct",
+      "dropoff_before_pickup_1pct",
+      "invalid_location_id_1pct",
+      "pickup_shifted_out_of_month_1pct",
+      "null_pickup_datetime_1pct",
+      "null_payment_type_1pct"
+    ],
+    "scenario_summary": {
+      "clean_control": {
+        "blocked_case_count": 0,
+        "case_count": 3,
+        "smallest_severity_that_blocked": null
+      },
+      "distance_scale": {
+        "blocked_case_count": 0,
+        "case_count": 3,
+        "smallest_severity_that_blocked": null
+      },
+      "dropoff_before_pickup": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "empty_partition": {
+        "blocked_case_count": 1,
+        "case_count": 1,
+        "smallest_severity_that_blocked": {
+          "kind": "empty_partition",
+          "percent": 100
+        }
+      },
+      "fare_scale": {
+        "blocked_case_count": 3,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "factor": 1.5,
+          "kind": "whole_partition_factor"
+        }
+      },
+      "invalid_location_id": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "negative_fare_amount": {
+        "blocked_case_count": 3,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 5
+        }
+      },
+      "null_passenger_count": {
+        "blocked_case_count": 2,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 20
+        }
+      },
+      "null_payment_type": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "null_pickup_datetime": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "pickup_shifted_out_of_month": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "row_duplication": {
+        "blocked_case_count": 0,
+        "case_count": 1,
+        "smallest_severity_that_blocked": null
+      },
+      "row_loss": {
+        "blocked_case_count": 3,
+        "case_count": 3,
+        "smallest_severity_that_blocked": {
+          "kind": "retained_rows_percent",
+          "percent": 99
+        }
+      },
+      "tip_scale": {
+        "blocked_case_count": 2,
+        "case_count": 2,
+        "smallest_severity_that_blocked": {
+          "factor": 2,
+          "kind": "whole_partition_factor"
+        }
+      }
+    },
+    "true_positives": 28
+  },
+  "validations": {
+    "checkpoint_initial": true,
+    "checkpoint_post_restart": true,
+    "cleanup": true,
+    "dagster_demo": true,
+    "health": true,
+    "matrix": true,
+    "pytest": true,
+    "real_data": true,
+    "restart": true
+  }
+}

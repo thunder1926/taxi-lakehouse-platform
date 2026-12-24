@@ -1,0 +1,12 @@
+phase0_spark:
+  target: dev
+  outputs:
+    dev:
+      type: spark
+      method: thrift
+      host: 127.0.0.1
+      port: 10000
+      user: spark
+      schema: phase0_dbt
+      auth: NONE
+      threads: 1

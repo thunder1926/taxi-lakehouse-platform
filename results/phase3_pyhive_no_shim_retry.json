@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "command": "docker compose --profile transform run --rm --no-deps dbt test --select test_type:unit --no-use-colors",
+  "exit_code": 1,
+  "log_path": "results/phase3_pyhive_no_shim_retry.log",
+  "finished_at_utc": "2026-11-02T15:24:58.4804842Z"
+}

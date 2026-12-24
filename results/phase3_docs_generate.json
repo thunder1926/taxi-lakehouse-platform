@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "command": "docker compose --profile transform run --rm dbt docs generate",
+  "captured_at_utc": "2026-11-03T14:48:53.7490900Z",
+  "output": " Container de-platform-spark-thrift-1 Running \r\n Container de-platform-catalog-1 Running \r\n Container de-platform-readiness-1 Running \r\n Container de-platform-kafka-1 Running \r\n Container de-platform-seaweedfs-1 Running \r\n Container de-platform-s3-config-1 Starting \r\n Container de-platform-s3-config-1 Started \r\n Container de-platform-s3-config-1 Waiting \r\n Container de-platform-s3-config-1 Exited \r\n Container de-platform-readiness-1 Waiting \r\n Container de-platform-readiness-1 Healthy \r\n Container de-platform-dbt-run-cc498153ab94 Creating \r\n Container de-platform-dbt-run-cc498153ab94 Created \r\n\u001b[0m14:48:34  Running with dbt=1.12.6\r\nWARNING:thrift.transport.sslcompat:using legacy validation callback\r\n\u001b[0m14:48:34  Registered adapter: spark=1.9.2\r\n\u001b[0m14:48:34  Found 12 models, 30 data tests, 3 seeds, 1 source, 516 macros, 1 unit test\r\n\u001b[0m14:48:34  \r\n\u001b[0m14:48:34  Concurrency: 1 threads (target='dev')\r\n\u001b[0m14:48:34  \r\n\u001b[0m14:48:45  Building catalog\r\n\u001b[0m14:48:46  Catalog written to /dbt/target/catalog.json\r\n"
+}

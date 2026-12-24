@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "table": "phase1.bronze.taxi_trips_raw",
+  "expected_rows": 3064624,
+  "started_at_utc": "2026-11-02T15:55:04.413Z",
+  "observations": [
+    {
+      "at_utc": "2026-11-02T15:55:24.058Z",
+      "bronze_rows": 2964624,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-02T15:55:36.346Z",
+      "bronze_rows": 2964624,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-02T15:55:47.390Z",
+      "bronze_rows": 2964624,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-02T15:55:59.674Z",
+      "bronze_rows": 2964624,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-02T15:56:10.955Z",
+      "bronze_rows": 2964624,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-02T15:56:21.828Z",
+      "bronze_rows": 2964624,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-02T15:56:33.010Z",
+      "bronze_rows": 3014623,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-02T15:56:44.991Z",
+      "bronze_rows": 3064621,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-02T15:56:56.451Z",
+      "bronze_rows": 3064621,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-02T15:57:06.774Z",
+      "bronze_rows": 3064624,
+      "table_exists": true
+    }
+  ],
+  "count_sample_count": 10,
+  "elapsed_seconds": 122.36950727900012,
+  "finished_at_utc": "2026-11-02T15:57:06.774Z"
+}

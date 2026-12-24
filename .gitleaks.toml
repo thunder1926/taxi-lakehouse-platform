@@ -1,0 +1,25 @@
+[extend]
+useDefault = true
+
+# Each reviewed generic-api-key match is an exact synthetic Phase 5 case identifier.
+# The anchored value regexes below do not exempt any path, type, directory, or other value.
+[[allowlists]]
+description = "Exact confirmed synthetic Phase 5 partition identifiers only."
+targetRules = ["generic-api-key"]
+regexes = [
+  "^distance_scale_x1\\.609$",
+  "^distance_scale_x10$",
+  "^fare_scale_x1\\.2$",
+  "^fare_scale_x1\\.5$",
+  "^negative_fare_amount_1pct$",
+  "^negative_fare_amount_20pct$",
+  "^negative_fare_amount_50pct$",
+  "^negative_fare_amount_5pct$",
+  "^null_passenger_count_1pct$",
+  "^null_passenger_count_20pct$",
+  "^null_passenger_count_50pct$",
+  "^null_passenger_count_5pct$",
+  "^row_duplication_2x$",
+  "^row_loss_keep_50pct$",
+  "^row_loss_keep_90pct$"
+]

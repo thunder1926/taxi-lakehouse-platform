@@ -1,0 +1,6 @@
+dbt-core==1.12.6
+dbt-spark==1.9.2
+PyHive==0.7.0
+thrift==0.16.0
+thrift-sasl==0.4.3
+pure-sasl==0.6.2

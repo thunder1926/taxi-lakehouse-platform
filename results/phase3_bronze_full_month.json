@@ -1,0 +1,89 @@
+﻿{
+    "status":  "passed",
+    "source":  "data/raw/yellow_tripdata_2024-01.parquet",
+    "producer_result_files":  [
+                                  "producer_20261027T163235_191334269.json",
+                                  "producer_20261028T150948_232717890.json"
+                              ],
+    "expected_source_rows":  2964624,
+    "kafka_record_count":  2964624,
+    "kafka_partition_count":  3,
+    "drain_seconds":  740.593,
+    "progress_samples":  60,
+    "invariants":  {
+                       "status":  "passed",
+                       "run":  {
+                                   "stage":  "clean_rerun",
+                                   "status":  "passed",
+                                   "checks":  {
+                                                  "bronze_row_count":  {
+                                                                           "status":  "passed",
+                                                                           "observed":  2964624,
+                                                                           "expected":  2964624
+                                                                       },
+                                                  "distinct_kafka_coordinates":  {
+                                                                                     "status":  "passed",
+                                                                                     "observed":  2964624,
+                                                                                     "bronze_rows":  2964624
+                                                                                 },
+                                                  "no_offset_gaps_per_partition":  {
+                                                                                       "status":  "passed",
+                                                                                       "coordinate_rows_across_bronze_and_rejects":  2964624,
+                                                                                       "distinct_coordinates_across_bronze_and_rejects":  2964624,
+                                                                                       "all_coordinates_unique":  true,
+                                                                                       "partitions":  [
+                                                                                                          {
+                                                                                                              "kafka_partition":  1,
+                                                                                                              "offset_count":  987865,
+                                                                                                              "min_offset":  0,
+                                                                                                              "max_offset":  987864
+                                                                                                          },
+                                                                                                          {
+                                                                                                              "kafka_partition":  2,
+                                                                                                              "offset_count":  987815,
+                                                                                                              "min_offset":  0,
+                                                                                                              "max_offset":  987814
+                                                                                                          },
+                                                                                                          {
+                                                                                                              "kafka_partition":  0,
+                                                                                                              "offset_count":  988944,
+                                                                                                              "min_offset":  0,
+                                                                                                              "max_offset":  988943
+                                                                                                          }
+                                                                                                      ]
+                                                                                   },
+                                                  "distinct_event_ids":  {
+                                                                             "status":  "passed",
+                                                                             "observed":  2964624,
+                                                                             "expected":  2964624
+                                                                         },
+                                                  "source_sample_row_for_row":  {
+                                                                                    "status":  "passed",
+                                                                                    "sample_size":  200,
+                                                                                    "seed":  20261023,
+                                                                                    "mismatch_count":  0,
+                                                                                    "first_mismatches":  [
+
+                                                                                                         ]
+                                                                                },
+                                                  "reject_count":  {
+                                                                       "status":  "passed",
+                                                                       "observed":  0,
+                                                                       "expected":  0
+                                                                   },
+                                                  "injected_messages_in_rejects":  {
+                                                                                       "status":  "not_applicable"
+                                                                                   },
+                                                  "injected_messages_absent_from_bronze":  {
+                                                                                               "status":  "not_applicable"
+                                                                                           },
+                                                  "reject_reasons_sensible":  {
+                                                                                  "status":  "not_applicable"
+                                                                              }
+                                              }
+                               }
+                   },
+    "verification_exit_code":  0,
+    "verification_output_tail":  "26/10/28 15:23:19 INFO CodecPool: Got brand-new decompressor [.zstd]\n26/10/28 15:23:19 INFO TaskSetManager: Finished task 28.0 in stage 36.0 (TID 257) in 497 ms on 95d240ed7b8b (executor driver) (29/32)\n26/10/28 15:23:19 INFO CodecPool: Got brand-new decompressor [.zstd]\n26/10/28 15:23:19 INFO CodecPool: Got brand-new decompressor [.zstd]\n26/10/28 15:23:19 INFO CodecPool: Got brand-new decompressor [.zstd]\n26/10/28 15:23:19 INFO Executor: Finished task 29.0 in stage 36.0 (TID 258). 5893 bytes result sent to driver\n26/10/28 15:23:19 INFO TaskSetManager: Finished task 29.0 in stage 36.0 (TID 258) in 399 ms on 95d240ed7b8b (executor driver) (30/32)\n26/10/28 15:23:19 INFO CodecPool: Got brand-new decompressor [.zstd]\n26/10/28 15:23:19 INFO Executor: Finished task 31.0 in stage 36.0 (TID 260). 5742 bytes result sent to driver\n26/10/28 15:23:19 INFO TaskSetManager: Finished task 31.0 in stage 36.0 (TID 260) in 332 ms on 95d240ed7b8b (executor driver) (31/32)\n26/10/28 15:23:19 INFO CodecPool: Got brand-new decompressor [.zstd]\n26/10/28 15:23:19 INFO Executor: Finished task 30.0 in stage 36.0 (TID 259). 5684 bytes result sent to driver\n26/10/28 15:23:19 INFO TaskSetManager: Finished task 30.0 in stage 36.0 (TID 259) in 397 ms on 95d240ed7b8b (executor driver) (32/32)\n26/10/28 15:23:19 INFO TaskSchedulerImpl: Removed TaskSet 36.0, whose tasks have all completed, from pool \n26/10/28 15:23:19 INFO DAGScheduler: ResultStage 36 (collect at /workspace/scripts/verify_bronze.py:97) finished in 2.245 s\n26/10/28 15:23:19 INFO DAGScheduler: Job 21 is finished. Cancelling potential speculative or zombie tasks for this job\n26/10/28 15:23:19 INFO TaskSchedulerImpl: Killing all running tasks in stage 36: Stage finished\n26/10/28 15:23:19 INFO DAGScheduler: Job 21 finished: collect at /workspace/scripts/verify_bronze.py:97, took 2.249648 s\n26/10/28 15:23:19 INFO SparkContext: SparkContext is stopping with exitCode 0.\n26/10/28 15:23:19 INFO SparkUI: Stopped Spark web UI at http://95d240ed7b8b:4040\n26/10/28 15:23:19 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!\n26/10/28 15:23:19 INFO MemoryStore: MemoryStore cleared\n26/10/28 15:23:19 INFO BlockManager: BlockManager stopped\n26/10/28 15:23:19 INFO BlockManagerMaster: BlockManagerMaster stopped\n26/10/28 15:23:19 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!\n26/10/28 15:23:19 INFO SparkContext: Successfully stopped SparkContext\n26/10/28 15:23:20 INFO ShutdownHookManager: Shutdown hook called\n26/10/28 15:23:20 INFO ShutdownHookManager: Deleting directory /tmp/spark-4f640227-a7ed-4eec-af8e-81ce3c289eb9/pyspark-ee33b8ee-e991-437d-b217-a369421b4338\n26/10/28 15:23:20 INFO ShutdownHookManager: Deleting directory /tmp/spark-4f640227-a7ed-4eec-af8e-81ce3c289eb9\n26/10/28 15:23:20 INFO ShutdownHookManager: Deleting directory /tmp/spark-767757c7-6ab4-4022-bde0-c0a5fc821842",
+    "stream_stopped_while_dbt_runs":  true
+}

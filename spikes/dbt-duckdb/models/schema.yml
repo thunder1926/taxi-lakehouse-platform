@@ -1,0 +1,7 @@
+version: 2
+models:
+  - name: yellow_trip_sample
+    columns:
+      - name: VendorID
+        data_tests:
+          - not_null

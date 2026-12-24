@@ -1,0 +1,9 @@
+name: phase0_duckdb_probe
+version: 1.0.0
+config-version: 2
+profile: phase0_duckdb
+model-paths: [models]
+test-paths: [tests]
+models:
+  phase0_duckdb_probe:
+    +materialized: table

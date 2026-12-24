@@ -1,0 +1,111 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-11-14T08:39:00.659Z",
+  "task": "Phase 4.5a-d",
+  "docker_vm_mem_total_bytes": 10430865408,
+  "docker_vm_gib": 9.715,
+  "baseline_path": "results/phase4_baseline.json",
+  "backfill_method": "Sequential Dagster API runs; selected because required reverse order with outliers in the middle must be deterministic.",
+  "partition_order": [
+    "2024-01-31",
+    "2024-01-30",
+    "2024-01-29",
+    "2024-01-28",
+    "2024-01-27",
+    "2024-01-26",
+    "2024-01-25",
+    "2024-01-24",
+    "2024-01-23",
+    "2024-01-22",
+    "2024-01-21",
+    "2024-01-20",
+    "2024-01-19",
+    "2024-01-18",
+    "2024-01-17",
+    "outliers",
+    "2024-01-16",
+    "2024-01-15",
+    "2024-01-14",
+    "2024-01-13",
+    "2024-01-12",
+    "2024-01-11",
+    "2024-01-10",
+    "2024-01-09",
+    "2024-01-08",
+    "2024-01-07",
+    "2024-01-06",
+    "2024-01-05",
+    "2024-01-04",
+    "2024-01-03",
+    "2024-01-02",
+    "2024-01-01"
+  ],
+  "configured_replay_rate_events_per_second": 4000.0,
+  "resets": [
+    {
+      "action": "Dagster containers detached from checkpoint volume after earlier reset failure",
+      "result_path": "results/phase4_checkpoint_volume_release.json"
+    },
+    {
+      "action": "docker compose --profile ingest stop bronze-stream",
+      "at_utc": "2026-11-14T08:39:00.660Z"
+    },
+    {
+      "action": "Spark PURGE of Phase 4 Bronze, silver, gold, and seed tables",
+      "exit_code": 0,
+      "result_path": "results/phase4_layer_reset.json",
+      "stdout_tail": "{\n  \"status\": \"passed\",\n  \"timestamp_utc\": \"2026-11-14T08:39:08.978306+00:00\",\n  \"action\": \"DROP TABLE IF EXISTS ... PURGE for explicitly requested Phase 4 clean backfill\",\n  \"tables_reset\": [\n    \"phase1.bronze.taxi_trips_raw\",\n    \"phase1.bronze.taxi_trips_rejects\",\n    \"phase1.staging.stg_trips\",\n    \"phase1.staging.trip_quality_rules\",\n    \"phase1.silver.silver_trips\",\n    \"phase1.silver.silver_trips_quarantine\",\n    \"phase1.gold.fact_trips\",\n    \"phase1.gold.dim_date\",\n    \"phase1.gold.dim_payment_type\",\n    \"phase1.gold.dim_rate_code\",\n    \"phase1.gold.dim_zone\",\n    \"phase1.gold.mart_daily_revenue_by_borough\",\n    \"phase1.gold.mart_hourly_demand_by_zone\",\n    \"phase1.gold.mart_top_pickup_zones_daily\",\n    \"phase1.default.payment_type\",\n    \"phase1.default.rate_code\",\n    \"phase1.default.taxi_zone_lookup\"\n  ]\n}\n"
+    },
+    {
+      "action": "checkpoint volume reset started using phase4_full_month_reload.reset_checkpoint",
+      "at_utc": "2026-11-14T08:39:09.781Z"
+    },
+    {
+      "action": "phase4_full_month_reload.reset_checkpoint: stop/remove bronze-stream and checkpoint-init, remove bronze-checkpoints volume, recreate via checkpoint-init",
+      "at_utc": "2026-11-14T08:39:23.314Z"
+    },
+    {
+      "action": "Kafka topic reset started using phase4_full_month_reload.reset_topic",
+      "at_utc": "2026-11-14T08:39:23.314Z"
+    },
+    {
+      "action": "phase4_full_month_reload.reset_topic: delete/wait-gone/recreate taxi.trips.raw with 3 partitions and verify all end offsets zero",
+      "result": {
+        "create": {
+          "command": [
+            "docker",
+            "exec",
+            "de-platform-kafka-1",
+            "/opt/kafka/bin/kafka-topics.sh",
+            "--bootstrap-server",
+            "kafka:29092",
+            "--create",
+            "--topic",
+            "taxi.trips.raw",
+            "--partitions",
+            "3",
+            "--replication-factor",
+            "1"
+          ],
+          "exit_code": 0,
+          "stdout": "WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.\nCreated topic taxi.trips.raw.\n",
+          "stderr": ""
+        },
+        "verified_offsets": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        }
+      },
+      "at_utc": "2026-11-14T08:39:32.192Z"
+    }
+  ],
+  "resume_attempts": [
+    {
+      "at_utc": "2026-11-14T08:52:35.640Z",
+      "action": "Resume after completed 4.5 reset; no additional table/topic/checkpoint reset"
+    }
+  ],
+  "error": "RuntimeError: Dagster run failed: {\"runId\": \"335a1400-98c2-48c6-9821-d2387bcfdce2\", \"status\": \"FAILURE\", \"startTime\": 1794646395.345273, \"endTime\": 1794646469.408278, \"stepStats\": [{\"stepKey\": \"dbt_taxi_assets\", \"status\": \"FAILURE\"}], \"assetMaterializations\": [{\"assetKey\": {\"path\": [\"gold\", \"dim_date\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.876088}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_date\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"85333821-153f-440d-a5cc-db79b687b617\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}, {\"assetKey\": {\"path\": [\"gold\", \"dim_payment_type\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.960746}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_payment_type\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"85333821-153f-440d-a5cc-db79b687b617\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}, {\"assetKey\": {\"path\": [\"gold\", \"dim_rate_code\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.443621}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_rate_code\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"85333821-153f-440d-a5cc-db79b687b617\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}, {\"assetKey\": {\"path\": [\"gold\", \"dim_zone\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.432668}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_zone\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"85333821-153f-440d-a5cc-db79b687b617\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}, {\"assetKey\": {\"path\": [\"gold\", \"dim_date\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.48525}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_date\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"882e8346-db5a-4846-a777-ebdbc61d3fa6\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}, {\"assetKey\": {\"path\": [\"gold\", \"dim_payment_type\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.313974}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_payment_type\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"882e8346-db5a-4846-a777-ebdbc61d3fa6\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}, {\"assetKey\": {\"path\": [\"gold\", \"dim_rate_code\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.300524}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_rate_code\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"882e8346-db5a-4846-a777-ebdbc61d3fa6\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}, {\"assetKey\": {\"path\": [\"gold\", \"dim_zone\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.330929}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_zone\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"882e8346-db5a-4846-a777-ebdbc61d3fa6\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}, {\"assetKey\": {\"path\": [\"gold\", \"dim_date\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.430247}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_date\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"277534f3-c671-47ae-914e-253fee2a2e37\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}, {\"assetKey\": {\"path\": [\"gold\", \"dim_payment_type\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.272403}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_payment_type\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"277534f3-c671-47ae-914e-253fee2a2e37\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}, {\"assetKey\": {\"path\": [\"gold\", \"dim_rate_code\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.280085}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_rate_code\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"277534f3-c671-47ae-914e-253fee2a2e37\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}, {\"assetKey\": {\"path\": [\"gold\", \"dim_zone\"]}, \"partition\": null, \"metadataEntries\": [{\"label\": \"Execution Duration\", \"__typename\": \"FloatMetadataEntry\", \"floatValue\": 0.365515}, {\"label\": \"unique_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"model.phase3_taxi.dim_zone\"}, {\"label\": \"invocation_id\", \"__typename\": \"TextMetadataEntry\", \"text\": \"277534f3-c671-47ae-914e-253fee2a2e37\"}, {\"label\": \"status\", \"__typename\": \"TextMetadataEntry\", \"text\": \"success\"}]}], \"eventConnection\": {\"events\": [{\"__typename\": \"AssetMaterializationPlannedEvent\"}, {\"__typename\": \"AssetMaterializationPlannedEvent\"}, {\"__typename\": \"AssetMaterializationPlannedEvent\"}, {\"__typename\": \"AssetMaterializationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"AssetCheckEvaluationPlannedEvent\"}, {\"__typename\": \"RunEnqueuedEvent\"}, {\"__typename\": \"RunStartingEvent\"}, {\"__typename\": \"EngineEvent\"}, {\"__typename\": \"RunStartEvent\"}, {\"__typename\": \"EngineEvent\"}, {\"__typename\": \"StepWorkerStartingEvent\"}, {\"__typename\": \"StepWorkerStartedEvent\"}, {\"__typename\": \"ResourceInitStartedEvent\"}, {\"__typename\": \"ResourceInitSuccessEvent\"}, {\"__typename\": \"LogsCapturedEvent\"}, {\"__typename\": \"ExecutionStepStartEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ExecutionStepUpForRetryEvent\", \"message\": \"Execution of step \\\"dbt_taxi_assets\\\" failed and has requested a retry in 5 seconds.\", \"stepKey\": \"dbt_taxi_assets\", \"secondsToWait\": 5.0}, {\"__typename\": \"StepWorkerStartingEvent\"}, {\"__typename\": \"StepWorkerStartedEvent\"}, {\"__typename\": \"ResourceInitStartedEvent\"}, {\"__typename\": \"ResourceInitSuccessEvent\"}, {\"__typename\": \"LogsCapturedEvent\"}, {\"__typename\": \"ExecutionStepRestartEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ExecutionStepUpForRetryEvent\", \"message\": \"Execution of step \\\"dbt_taxi_assets\\\" failed and has requested a retry in 5 seconds.\", \"stepKey\": \"dbt_taxi_assets\", \"secondsToWait\": 5.0}, {\"__typename\": \"StepWorkerStartingEvent\"}, {\"__typename\": \"StepWorkerStartedEvent\"}, {\"__typename\": \"ResourceInitStartedEvent\"}, {\"__typename\": \"ResourceInitSuccessEvent\"}, {\"__typename\": \"LogsCapturedEvent\"}, {\"__typename\": \"ExecutionStepRestartEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"MaterializationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"ExecutionStepOutputEvent\"}, {\"__typename\": \"AssetCheckEvaluationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"ObservationEvent\"}, {\"__typename\": \"LogMessageEvent\"}, {\"__typename\": \"ExecutionStepFailureEvent\", \"message\": \"Execution of step \\\"dbt_taxi_assets\\\" failed.\", \"stepKey\": \"dbt_taxi_assets\"}, {\"__typename\": \"EngineEvent\"}, {\"__typename\": \"RunFailureEvent\"}, {\"__typename\": \"EngineEvent\"}]}}",
+  "failed_at_utc": "2026-11-14T08:54:38.415Z"
+}

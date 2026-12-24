@@ -1,0 +1,62 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-11-14T08:27:37.975Z",
+  "task": "Phase 4.5a-d",
+  "docker_vm_mem_total_bytes": 10430865408,
+  "docker_vm_gib": 9.715,
+  "baseline_path": "results/phase4_baseline.json",
+  "backfill_method": "Sequential Dagster API runs; selected because required reverse order with outliers in the middle must be deterministic.",
+  "partition_order": [
+    "2024-01-31",
+    "2024-01-30",
+    "2024-01-29",
+    "2024-01-28",
+    "2024-01-27",
+    "2024-01-26",
+    "2024-01-25",
+    "2024-01-24",
+    "2024-01-23",
+    "2024-01-22",
+    "2024-01-21",
+    "2024-01-20",
+    "2024-01-19",
+    "2024-01-18",
+    "2024-01-17",
+    "outliers",
+    "2024-01-16",
+    "2024-01-15",
+    "2024-01-14",
+    "2024-01-13",
+    "2024-01-12",
+    "2024-01-11",
+    "2024-01-10",
+    "2024-01-09",
+    "2024-01-08",
+    "2024-01-07",
+    "2024-01-06",
+    "2024-01-05",
+    "2024-01-04",
+    "2024-01-03",
+    "2024-01-02",
+    "2024-01-01"
+  ],
+  "configured_replay_rate_events_per_second": 4000.0,
+  "resets": [
+    {
+      "action": "docker compose --profile ingest stop bronze-stream",
+      "at_utc": "2026-11-14T08:27:37.977Z"
+    },
+    {
+      "action": "Spark PURGE of Phase 4 Bronze, silver, gold, and seed tables",
+      "exit_code": 0,
+      "result_path": "results/phase4_layer_reset.json",
+      "stdout_tail": "{\n  \"status\": \"passed\",\n  \"timestamp_utc\": \"2026-11-14T08:27:46.200765+00:00\",\n  \"action\": \"DROP TABLE IF EXISTS ... PURGE for explicitly requested Phase 4 clean backfill\",\n  \"tables_reset\": [\n    \"phase1.bronze.taxi_trips_raw\",\n    \"phase1.bronze.taxi_trips_rejects\",\n    \"phase1.staging.stg_trips\",\n    \"phase1.staging.trip_quality_rules\",\n    \"phase1.silver.silver_trips\",\n    \"phase1.silver.silver_trips_quarantine\",\n    \"phase1.gold.fact_trips\",\n    \"phase1.gold.dim_date\",\n    \"phase1.gold.dim_payment_type\",\n    \"phase1.gold.dim_rate_code\",\n    \"phase1.gold.dim_zone\",\n    \"phase1.gold.mart_daily_revenue_by_borough\",\n    \"phase1.gold.mart_hourly_demand_by_zone\",\n    \"phase1.gold.mart_top_pickup_zones_daily\",\n    \"phase1.default.payment_type\",\n    \"phase1.default.rate_code\",\n    \"phase1.default.taxi_zone_lookup\"\n  ]\n}\n"
+    },
+    {
+      "action": "checkpoint volume reset started using phase4_full_month_reload.reset_checkpoint",
+      "at_utc": "2026-11-14T08:27:46.777Z"
+    }
+  ],
+  "error": "RuntimeError: {\"command\": [\"docker\", \"volume\", \"rm\", \"de-platform_bronze-checkpoints\"], \"exit_code\": 1, \"stdout\": \"\", \"stderr\": \"Error response from daemon: remove de-platform_bronze-checkpoints: volume is in use - [f2ebbba6feaf03769891ced5362cdf504be4d05dd8f40d62655fcca5e8b11f44, 45ef51f8922d6e9c29e3e25b1c1ebc439e3968983761c9d19163e95dc1009016]\\n\"}",
+  "failed_at_utc": "2026-11-14T08:27:47.266Z"
+}

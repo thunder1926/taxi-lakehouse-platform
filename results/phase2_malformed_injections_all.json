@@ -1,0 +1,58 @@
+{
+  "status": "combined",
+  "test_inputs": "hand-made malformed messages",
+  "attempt_files": [
+    "results/phase2_malformed_injection.json",
+    "results/phase2_malformed_injection_retry.json"
+  ],
+  "messages": [
+    {
+      "label": "invalid_json",
+      "topic": "taxi.trips.raw",
+      "partition": 1,
+      "offset": 132472
+    },
+    {
+      "label": "missing_required_field",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134454
+    },
+    {
+      "label": "wrong_type",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134455
+    },
+    {
+      "label": "empty_value",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134456
+    },
+    {
+      "label": "invalid_json",
+      "topic": "taxi.trips.raw",
+      "partition": 1,
+      "offset": 132473
+    },
+    {
+      "label": "missing_required_field",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134457
+    },
+    {
+      "label": "wrong_type",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134458
+    },
+    {
+      "label": "empty_value",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134459
+    }
+  ]
+}

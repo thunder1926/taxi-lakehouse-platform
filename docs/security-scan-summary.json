@@ -1,0 +1,96 @@
+{
+  "scanner_image": "zricethezav/gitleaks:v8.30.1",
+  "scanner_version": "8.30.1",
+  "date": "2026-12-29",
+  "private_repository_triage": {
+    "finding_count": 375,
+    "counts_by_rule": [
+      {
+        "rule_id": "generic-api-key",
+        "count": 375
+      }
+    ],
+    "counts_by_path_category": [
+      {
+        "path_category": "metastore_db/Derby",
+        "count": 0
+      },
+      {
+        "path_category": "results JSON/evidence",
+        "count": 363
+      },
+      {
+        "path_category": "dbt/target, logs, or other ignored",
+        "count": 8
+      },
+      {
+        "path_category": "docs",
+        "count": 0
+      },
+      {
+        "path_category": "source code",
+        "count": 4
+      },
+      {
+        "path_category": "compose/env",
+        "count": 0
+      },
+      {
+        "path_category": "other",
+        "count": 0
+      }
+    ],
+    "real_secrets": 0,
+    "unknown": 0,
+    "classification": "All findings were confirmed false positives: synthetic Phase 5 partition identifiers in partition_key/demo_partition_key fields."
+  },
+  "export_pre_allowlist_review": {
+    "finding_count": 183,
+    "counts_by_rule": {
+      "generic-api-key": 183
+    },
+    "counts_by_path_category": {
+      "results JSON/evidence": 181,
+      "source code": 2
+    },
+    "classification": "All pre-allowlist findings were confirmed false positives after inspection of the match context; values are synthetic demo partition identifiers.",
+    "allowlist_file": ".gitleaks.toml"
+  },
+  "export_final_scans": {
+    "working_tree": {
+      "command": "gitleaks dir --config=.gitleaks.toml",
+      "exit_code": 0,
+      "finding_count": 0,
+      "counts_by_rule": {},
+      "counts_by_path_category": {}
+    },
+    "full_history": {
+      "command": "gitleaks git --config=.gitleaks.toml",
+      "commits_scanned": 1,
+      "exit_code": 0,
+      "finding_count": 0,
+      "counts_by_rule": {},
+      "counts_by_path_category": {}
+    },
+    "residual_findings": 0,
+    "statement": "No residual findings in the export working tree or its one-commit Git history (re-verified 2026-12-29 after removing dead producer service, replacing s3-config env_file with environment, adding offline compose reference test, CI workflow update, and README accuracy update). Commit author uses the GitHub noreply address."
+  },
+  "reviewed_allowlist_scope": {
+    "rule_ids": [
+      "generic-api-key"
+    ],
+    "path_regexes": [],
+    "value_regex_count": 15,
+    "allowlist_strategy": "Anchored exact-value regexes matching only the 15 confirmed synthetic Phase 5 partition identifiers. No path, directory, or file-type exemptions.",
+    "canary_verification": {
+      "scanner_image": "zricethezav/gitleaks:v8.30.1",
+      "canary_lines_planted": 2,
+      "canary_lines_flagged": 2,
+      "rule_ids": {
+        "generic-api-key": 2
+      },
+      "throwaway_copy_deleted": true
+    },
+    "unreviewed_groups_allowlisted": false
+  }
+}

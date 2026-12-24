@@ -1,0 +1,1095 @@
+{
+  "status": "passed",
+  "audited_tracked_file_count": 665,
+  "runtime_or_oversized_file_count": 181,
+  "runtime_artifact_count": 181,
+  "over_5mb_count": 0,
+  "files": [
+    {
+      "path": "metastore_db/README_DO_NOT_TOUCH_FILES.txt",
+      "size_bytes": 608,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/db.lck",
+      "size_bytes": 38,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/dbex.lck",
+      "size_bytes": 4,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/log/README_DO_NOT_TOUCH_FILES.txt",
+      "size_bytes": 532,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/log/log.ctrl",
+      "size_bytes": 48,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/log/log1.dat",
+      "size_bytes": 1048576,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/log/logmirror.ctrl",
+      "size_bytes": 48,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/README_DO_NOT_TOUCH_FILES.txt",
+      "size_bytes": 533,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c10.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c101.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c111.dat",
+      "size_bytes": 16384,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c121.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c130.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c141.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c150.dat",
+      "size_bytes": 20480,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c161.dat",
+      "size_bytes": 20480,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c171.dat",
+      "size_bytes": 16384,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c180.dat",
+      "size_bytes": 77824,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c191.dat",
+      "size_bytes": 16384,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c1a1.dat",
+      "size_bytes": 16384,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c1b1.dat",
+      "size_bytes": 16384,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c1c0.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c1d1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c1e0.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c1f1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c20.dat",
+      "size_bytes": 106496,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c200.dat",
+      "size_bytes": 12288,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c211.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c221.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c230.dat",
+      "size_bytes": 323584,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c241.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c251.dat",
+      "size_bytes": 16384,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c260.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c271.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c281.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c290.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c2a1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c2b1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c2c1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c2d0.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c2e1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c2f0.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c300.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c31.dat",
+      "size_bytes": 24576,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c311.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c321.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c331.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c340.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c351.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c361.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c371.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c380.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c391.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c3a1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c3b1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c3c0.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c3d1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c3e1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c3f1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c400.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c41.dat",
+      "size_bytes": 36864,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c411.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c421.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c430.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c441.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c451.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c461.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c470.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c481.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c490.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c4a1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c4b0.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c4c1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c4d1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c4e1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c4f0.dat",
+      "size_bytes": 12288,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c501.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c51.dat",
+      "size_bytes": 24576,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c510.dat",
+      "size_bytes": 98304,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c521.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c530.dat",
+      "size_bytes": 98304,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c541.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c550.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c561.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c570.dat",
+      "size_bytes": 98304,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c581.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c590.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c5a1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c5b0.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c5c1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c5d0.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c5e1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c5f0.dat",
+      "size_bytes": 98304,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c60.dat",
+      "size_bytes": 16384,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c601.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c610.dat",
+      "size_bytes": 98304,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c621.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c630.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c641.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c650.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c661.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c670.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c681.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c690.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c6a1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c6b0.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c6c1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c6d0.dat",
+      "size_bytes": 98304,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c6e1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c6f0.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c701.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c71.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c711.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c721.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c731.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c741.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c751.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c761.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c771.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c781.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c791.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c7a1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c7b1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c7c1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c7d1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c7e1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c7f1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c801.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c81.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c811.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c821.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c831.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c840.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c851.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c860.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c871.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c880.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c891.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c8a0.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c8b1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c8c1.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c8d1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c8e1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c8f1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c90.dat",
+      "size_bytes": 77824,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c901.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c911.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c920.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c931.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c941.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c951.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c961.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c971.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c980.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c991.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c9a0.dat",
+      "size_bytes": 12288,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c9b1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c9c0.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c9d1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c9e1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/c9f0.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ca01.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ca1.dat",
+      "size_bytes": 69632,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ca11.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ca20.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ca31.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ca41.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ca51.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ca60.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ca71.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ca80.dat",
+      "size_bytes": 65536,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ca91.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/caa1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/cab1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/cac1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/cb1.dat",
+      "size_bytes": 16384,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/cc0.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/cd1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/ce1.dat",
+      "size_bytes": 8192,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/seg0/cf0.dat",
+      "size_bytes": 20480,
+      "runtime_artifact": true,
+      "over_5mb": false
+    },
+    {
+      "path": "metastore_db/service.properties",
+      "size_bytes": 902,
+      "runtime_artifact": true,
+      "over_5mb": false
+    }
+  ]
+}

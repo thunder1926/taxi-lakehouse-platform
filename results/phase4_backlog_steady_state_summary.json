@@ -1,0 +1,42 @@
+{
+  "status": "verified_summary",
+  "purpose": "Compact publication evidence summarized from the omitted raw backlog-drain result and retained per-run count summaries.",
+  "source_file": "results/phase4_backlog_drain_merge.json (omitted from export)",
+  "source_sha256": "608c0d3e85837c13c39cd1240375049bc868bcbf320364c7c26a5c83584fb501",
+  "source_status": "passed",
+  "steady_state_selection_rule": "saturated batches with >= 49998 Kafka offset delta; first full batch excluded; final partial trigger excluded",
+  "runs": [
+    {
+      "run": 1,
+      "expected_rows": 1000000,
+      "total_drain_seconds": 243.16862766999998,
+      "total_rate_rows_per_second": 4112.372593380273,
+      "steady_state_rows": 949971,
+      "steady_state_seconds": 187.77500009536743,
+      "steady_state_rows_per_second": 5059.091995832924
+    },
+    {
+      "run": 2,
+      "expected_rows": 1000000,
+      "total_drain_seconds": 241.25177331000032,
+      "total_rate_rows_per_second": 4145.047252005207,
+      "steady_state_rows": 949971,
+      "steady_state_seconds": 187.481999874115,
+      "steady_state_rows_per_second": 5066.998435251699
+    },
+    {
+      "run": 3,
+      "expected_rows": 1000000,
+      "total_drain_seconds": 251.3707311750004,
+      "total_rate_rows_per_second": 3978.187895327462,
+      "steady_state_rows": 949971,
+      "steady_state_seconds": 192.41499996185303,
+      "steady_state_rows_per_second": 4937.094302358627
+    }
+  ],
+  "median_steady_state_rows_per_second": 5059.091995832924,
+  "append_based_median_rows_per_second": 4950.163,
+  "append_source_file": "results/phase2_backlog_drain.json (omitted from export; median also retained in phase3_bottleneck_evidence.json)",
+  "append_source_sha256": "7324a919dfbd9cf67a42f173ee11037b1ccb67bea218324d716032661331e028",
+  "limitations": "Rates summarize one laptop benchmark. Raw per-batch sample files are omitted; the total drain seconds are cross-checked against the retained phase4_backlog_merge_count_run_N.json files."
+}

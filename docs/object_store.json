@@ -1,0 +1,17 @@
+{
+  "endpoint": "http://localhost:8333",
+  "bucket_created": "phase0-smoke",
+  "small_object_put_get_equal": true,
+  "multipart_fixture_bytes": 62914560,
+  "multipart_fixture_greater_than_50_MiB": true,
+  "multipart_put_get_sha256_equal": true,
+  "listed_objects_before_batch_delete": [
+    "large/multipart-fixture.bin",
+    "small/marker.txt"
+  ],
+  "deleted_objects_in_batch": [
+    "large/multipart-fixture.bin",
+    "small/marker.txt"
+  ],
+  "bucket_deleted": true
+}

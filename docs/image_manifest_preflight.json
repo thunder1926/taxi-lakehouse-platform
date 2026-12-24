@@ -1,0 +1,60 @@
+[
+  {
+    "image": "apache/kafka:4.1.0",
+    "found": true,
+    "platforms": [
+      "linux/amd64",
+      "linux/arm64"
+    ],
+    "digests": [
+      "sha256:bce21a1a56707320ce239d743143bf4359ba45da27d31a5236f2169001eec751",
+      "sha256:f4bfdb00461d99937af292ea26c50cd76c26d5172e7bf561c51aa24d1a900735",
+      "sha256:97dda198430e822f504d9cc76fc4061752fefc9660235c8d5eb33eb5ad5de9f6",
+      "sha256:5ae40a20b2e058d8f31794749316d304e776e9f7ddcf40fc5130d8455967e429"
+    ]
+  },
+  {
+    "image": "chrislusf/seaweedfs:4.48",
+    "found": true,
+    "platforms": [
+      "linux/386",
+      "linux/amd64",
+      "linux/arm",
+      "linux/arm64"
+    ],
+    "digests": [
+      "sha256:3498e39f8f3e32eaaebc6e8c9c4b0084be3839e614d410b741a6784b77d04a52",
+      "sha256:aba492e2a4e4c90bff795745e8e660affa1f09e7650f5981bd7bccd1a06cd931",
+      "sha256:eb1b81730aaed7369ee0a9535c039436565be67d58030ec981a2401e8620802b",
+      "sha256:f1f303474940e9e088edbd2c1658f7ac38cb0dd90f91a2b0a51916d74b8575a1"
+    ]
+  },
+  {
+    "image": "apache/iceberg-rest-fixture:1.9.2",
+    "found": true,
+    "platforms": [
+      "linux/amd64",
+      "linux/arm64"
+    ],
+    "digests": [
+      "sha256:4d085796f47eb0e68fa846475b79683e53ef2e7f1fb9a95800b57b0b20e0a165",
+      "sha256:08029c8c067cddfca8e31822d63682a6da2500424b719dd63f4f5b13c6b30f8c",
+      "sha256:8c0e2836bacda3ce8c78427aa211d04e1a4142847bb5a62e7cbbd8f2701e8aa9",
+      "sha256:f7475408f4f164f34c5dfed1065735cec8e50924e72b71ae6a558c9c52d6e39f"
+    ]
+  },
+  {
+    "image": "apache/spark:3.5.6",
+    "found": true,
+    "platforms": [
+      "linux/amd64",
+      "linux/arm64"
+    ],
+    "digests": [
+      "sha256:fa57f9c2714b54b9bb16a59563ad6662ecd2d81ac2b3a642a1a80bf11248401b",
+      "sha256:66c9d4b75b92d6ea46a28333256e40f3fb2aac3a63613323fab2cceef062a21a",
+      "sha256:7b57a7fe637889c2fe090f9d87163e3422faff226461ad1d4f863b7506a8c78a",
+      "sha256:847f31da25bcb7dc2ad16d973c647e35a667f0cab61ef83310d9d16fb3002706"
+    ]
+  }
+]

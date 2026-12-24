@@ -1,0 +1,1 @@
+`yellow_tripdata_2024-01-first-100.parquet` is a 100-row fixture extracted from the real NYC TLC January 2024 yellow taxi Parquet at `data/raw/yellow_tripdata_2024-01.parquet`. It is test data only, not a cleaned or representative production sample.

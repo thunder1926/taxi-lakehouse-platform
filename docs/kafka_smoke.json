@@ -1,0 +1,34 @@
+{
+  "topic": "phase0-smoke",
+  "created_output": "Created topic phase0-smoke.",
+  "produced": 10,
+  "consumed": 10,
+  "messages_match": true,
+  "consumed_messages": [
+    "phase0-message-1",
+    "phase0-message-2",
+    "phase0-message-3",
+    "phase0-message-4",
+    "phase0-message-5",
+    "phase0-message-6",
+    "phase0-message-7",
+    "phase0-message-8",
+    "phase0-message-9",
+    "phase0-message-10"
+  ],
+  "consumer_summary": "Processed a total of 10 messages",
+  "stream_topic": "phase0-stream",
+  "stream_records_produced": 10,
+  "stream_records": [
+    "structured-message-1",
+    "structured-message-2",
+    "structured-message-3",
+    "structured-message-4",
+    "structured-message-5",
+    "structured-message-6",
+    "structured-message-7",
+    "structured-message-8",
+    "structured-message-9",
+    "structured-message-10"
+  ]
+}

@@ -1,0 +1,30 @@
+﻿{
+    "status":  "stream_caught_up",
+    "started_at_utc":  "2026-10-28T15:09:52.4113961Z",
+    "expected_rows":  2964624,
+    "progress_samples":  60,
+    "stream_state_before_load":  "",
+    "producer_result_files_before":  [
+                                         "producer_20261027T163235_191334269.json",
+                                         "producer_20261028T150948_232717890.json"
+                                     ],
+    "topic_end_offsets_before_stream":  {
+                                            "2":  987815,
+                                            "1":  987865,
+                                            "0":  988944
+                                        },
+    "topic_offset_count":  2964624,
+    "topic_partition_count":  3,
+    "drain_started_at_utc":  "2026-10-28T15:09:55.7655123Z",
+    "stream_up_output":  "\n Container de-platform-seaweedfs-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-readiness-1 Running \n Container de-platform-checkpoint-init-1 Creating \n Container de-platform-checkpoint-init-1 Created \n Container de-platform-bronze-stream-1 Creating \n Container de-platform-bronze-stream-1 Created \n Container de-platform-s3-config-1 Starting \n Container de-platform-checkpoint-init-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-checkpoint-init-1 Started \n Container de-platform-s3-config-1 Exited \n Container de-platform-checkpoint-init-1 Waiting \n Container de-platform-readiness-1 Waiting \n Container de-platform-checkpoint-init-1 Exited \n Container de-platform-readiness-1 Healthy \n Container de-platform-bronze-stream-1 Starting \n Container de-platform-bronze-stream-1 Started \n",
+    "drain_finished_at_utc":  "2026-10-28T15:22:16.3582960Z",
+    "drain_seconds":  740.593,
+    "last_progress_event":  {
+                                "timestamp":  "2026-10-28T15:22:10.001Z",
+                                "batchId":  59,
+                                "numInputRows":  14709
+                            },
+    "stop_stream_output":  "\n Container de-platform-bronze-stream-1 Stopping \n Container de-platform-bronze-stream-1 Stopped \n",
+    "stream_stopped_for_dbt":  true,
+    "finished_at_utc":  "2026-10-28T15:22:19.4191292Z"
+}

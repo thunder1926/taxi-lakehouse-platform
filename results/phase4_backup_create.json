@@ -1,0 +1,22 @@
+{
+  "action": "backup",
+  "status": "passed",
+  "created_at_utc": "2026-11-07T08:11:18.032004+00:00",
+  "tables": {
+    "silver_trips": {
+      "source_table": "silver.silver_trips",
+      "backup_table": "backup_phase4.silver_trips",
+      "row_count": 2964489
+    },
+    "silver_trips_quarantine": {
+      "source_table": "silver.silver_trips_quarantine",
+      "backup_table": "backup_phase4.silver_trips_quarantine",
+      "row_count": 135
+    },
+    "fact_trips": {
+      "source_table": "gold.fact_trips",
+      "backup_table": "backup_phase4.fact_trips",
+      "row_count": 2964489
+    }
+  }
+}

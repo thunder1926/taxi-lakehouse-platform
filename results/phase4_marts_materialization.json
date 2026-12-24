@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "run": {
+    "runId": "891aa5b0-20a5-4886-a815-c348f08d2c6c",
+    "status": "SUCCESS",
+    "startTime": 1794755790.502724,
+    "endTime": 1794755840.964656,
+    "assetMaterializations": [
+      {
+        "assetKey": {
+          "path": [
+            "gold",
+            "mart_daily_revenue_by_borough"
+          ]
+        }
+      },
+      {
+        "assetKey": {
+          "path": [
+            "gold",
+            "mart_hourly_demand_by_zone"
+          ]
+        }
+      },
+      {
+        "assetKey": {
+          "path": [
+            "gold",
+            "mart_top_pickup_zones_daily"
+          ]
+        }
+      }
+    ]
+  },
+  "last_partition_run": {
+    "runId": "e763b04d-debd-4c05-9d4f-059e30570aa0",
+    "status": "SUCCESS",
+    "startTime": 1794733618.102053,
+    "endTime": 1794733821.129543,
+    "assetMaterializations": [
+      {
+        "assetKey": {
+          "path": [
+            "bronze",
+            "taxi_trips_raw"
+          ]
+        }
+      },
+      {
+        "assetKey": {
+          "path": [
+            "staging",
+            "trip_quality_rules"
+          ]
+        }
+      },
+      {
+        "assetKey": {
+          "path": [
+            "staging",
+            "stg_trips"
+          ]
+        }
+      },
+      {
+        "assetKey": {
+          "path": [
+            "silver",
+            "silver_trips"
+          ]
+        }
+      },
+      {
+        "assetKey": {
+          "path": [
+            "silver",
+            "silver_trips_quarantine"
+          ]
+        }
+      },
+      {
+        "assetKey": {
+          "path": [
+            "gold",
+            "fact_trips"
+          ]
+        }
+      }
+    ]
+  },
+  "marts_started_after_last_partition": true,
+  "all_three_marts_materialized": true
+}

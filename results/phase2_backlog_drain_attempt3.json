@@ -1,0 +1,3660 @@
+{
+  "status": "running",
+  "started_at_utc": "2026-10-25T16:58:11.746Z",
+  "environment": "Docker Desktop laptop; benchmark runs are not production capacity figures",
+  "machine": {
+    "captured_at": "2026-10-23T15:31:43.6190254Z",
+    "host_logical_cpu_cores": 8.0,
+    "host_installed_ram_bytes": 16952647680,
+    "docker_engine_cpu_cores": 8,
+    "docker_engine_memory_bytes": 8214212608,
+    "docker_engine_os": "Docker Desktop (containerized)",
+    "docker_compose_service_memory_limits": {
+      "bronze-stream": "3221225472",
+      "catalog": "805306368",
+      "checkpoint-init": "134217728",
+      "init": "536870912",
+      "kafka": "1610612736",
+      "producer": "1073741824",
+      "readiness": "536870912",
+      "s3-config": "536870912",
+      "seaweedfs": "1610612736",
+      "spark": "3221225472",
+      "spark-thrift": "3221225472"
+    }
+  },
+  "runs": [
+    {
+      "run": 1,
+      "status": "failed",
+      "started_at_utc": "2026-10-25T16:58:13.604Z",
+      "steps": {
+        "tables_drop": {
+          "command": [
+            "powershell",
+            "-NoProfile",
+            "-File",
+            "scripts/run_spark_job.ps1",
+            "scripts/reset_bronze_tables.py"
+          ],
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": " Container de-platform-kafka-1 Running \n Container de-platform-readiness-1 Running \n Container de-platform-seaweedfs-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n Container de-platform-spark-run-0f178452c2da Creating \n Container de-platform-spark-run-0f178452c2da Created \n26/10/25 16:58:17 INFO SparkContext: Running Spark version 3.5.6\n26/10/25 16:58:17 INFO SparkContext: OS info Linux, 6.18.54.1-microsoft-standard-WSL2, amd64\n26/10/25 16:58:17 INFO SparkContext: Java version 11.0.27\n26/10/25 16:58:17 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable\n26/10/25 16:58:18 INFO ResourceUtils: ==============================================================\n26/10/25 16:58:18 INFO ResourceUtils: No custom resources configured for spark.driver.\n26/10/25 16:58:18 INFO ResourceUtils: ==============================================================\n26/10/25 16:58:18 INFO SparkContext: Submitted application: reset-phase2-bronze\n26/10/25 16:58:18 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)\n26/10/25 16:58:18 INFO ResourceProfile: Limiting resource is cpu\n26/10/25 16:58:18 INFO ResourceProfileManager: Added ResourceProfile id: 0\n26/10/25 16:58:18 INFO SecurityManager: Changing view acls to: spark\n26/10/25 16:58:18 INFO SecurityManager: Changing modify acls to: spark\n26/10/25 16:58:18 INFO SecurityManager: Changing view acls groups to: \n26/10/25 16:58:18 INFO SecurityManager: Changing modify acls groups to: \n26/10/25 16:58:18 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY\n26/10/25 16:58:18 INFO Utils: Successfully started service 'sparkDriver' on port 32935.\n26/10/25 16:58:18 INFO SparkEnv: Registering MapOutputTracker\n26/10/25 16:58:18 INFO SparkEnv: Registering BlockManagerMaster\n26/10/25 16:58:18 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information\n26/10/25 16:58:18 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up\n26/10/25 16:58:18 INFO SparkEnv: Registering BlockManagerMasterHeartbeat\n26/10/25 16:58:18 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-4320c763-fcdb-48a2-a315-7c9624abec5b\n26/10/25 16:58:18 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB\n26/10/25 16:58:18 INFO SparkEnv: Registering OutputCommitCoordinator\n26/10/25 16:58:18 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI\n26/10/25 16:58:18 INFO Utils: Successfully started service 'SparkUI' on port 4040.\n26/10/25 16:58:18 INFO Executor: Starting executor ID driver on host 508dfb72e766\n26/10/25 16:58:18 INFO Executor: OS info Linux, 6.18.54.1-microsoft-standard-WSL2, amd64\n26/10/25 16:58:18 INFO Executor: Java version 11.0.27\n26/10/25 16:58:18 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''\n26/10/25 16:58:18 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@6da569b7 for default.\n26/10/25 16:58:18 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33601.\n26/10/25 16:58:18 INFO NettyBlockTransferService: Server created on 508dfb72e766:33601\n26/10/25 16:58:18 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy\n26/10/25 16:58:18 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 508dfb72e766, 33601, None)\n26/10/25 16:58:18 INFO BlockManagerMasterEndpoint: Registering block manager 508dfb72e766:33601 with 434.4 MiB RAM, BlockManagerId(driver, 508dfb72e766, 33601, None)\n26/10/25 16:58:18 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 508dfb72e766, 33601, None)\n26/10/25 16:58:18 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 508dfb72e766, 33601, None)\n26/10/25 16:58:19 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.\n26/10/25 16:58:19 INFO SharedState: Warehouse path is 'file:/workspace/spark-warehouse'.\n26/10/25 16:58:20 INFO AuthManagers: Loading AuthManager implementation: org.apache.iceberg.rest.auth.NoopAuthManager\n26/10/25 16:58:20 INFO CatalogUtil: Loading custom FileIO implementation: org.apache.iceberg.aws.s3.S3FileIO\n26/10/25 16:58:21 INFO SparkContext: SparkContext is stopping with exitCode 0.\n26/10/25 16:58:21 INFO SparkUI: Stopped Spark web UI at http://508dfb72e766:4040\n26/10/25 16:58:21 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!\n26/10/25 16:58:21 INFO MemoryStore: MemoryStore cleared\n26/10/25 16:58:21 INFO BlockManager: BlockManager stopped\n26/10/25 16:58:21 INFO BlockManagerMaster: BlockManagerMaster stopped\n26/10/25 16:58:21 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!\n26/10/25 16:58:21 INFO SparkContext: Successfully stopped SparkContext\n26/10/25 16:58:22 INFO ShutdownHookManager: Shutdown hook called\n26/10/25 16:58:22 INFO ShutdownHookManager: Deleting directory /tmp/spark-54ec8eba-c000-4553-b59f-e4244e6c17f9\n26/10/25 16:58:22 INFO ShutdownHookManager: Deleting directory /tmp/spark-a44c1256-7d30-4cfe-9a46-26fc92c4f988\n26/10/25 16:58:22 INFO ShutdownHookManager: Deleting directory /tmp/spark-a44c1256-7d30-4cfe-9a46-26fc92c4f988/pyspark-75328fe3-7718-403e-ae3c-a25ac44a2bff\n"
+        },
+        "checkpoint_init": "",
+        "topic_create": {
+          "command": [
+            "docker",
+            "exec",
+            "de-platform-kafka-1",
+            "/opt/kafka/bin/kafka-topics.sh",
+            "--bootstrap-server",
+            "kafka:29092",
+            "--create",
+            "--topic",
+            "taxi.trips.raw",
+            "--partitions",
+            "3",
+            "--replication-factor",
+            "1"
+          ],
+          "exit_code": 0,
+          "stdout": "WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.\nCreated topic taxi.trips.raw.\n",
+          "stderr": ""
+        },
+        "stream_up": {
+          "command": [
+            "docker",
+            "compose",
+            "--profile",
+            "ingest",
+            "up",
+            "-d",
+            "bronze-stream"
+          ],
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": " Container de-platform-seaweedfs-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-readiness-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-checkpoint-init-1 Creating \n Container de-platform-checkpoint-init-1 Created \n Container de-platform-bronze-stream-1 Creating \n Container de-platform-bronze-stream-1 Created \n Container de-platform-s3-config-1 Starting \n Container de-platform-checkpoint-init-1 Starting \n Container de-platform-checkpoint-init-1 Started \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-checkpoint-init-1 Waiting \n Container de-platform-checkpoint-init-1 Exited \n Container de-platform-readiness-1 Healthy \n Container de-platform-bronze-stream-1 Starting \n Container de-platform-bronze-stream-1 Started \n"
+        }
+      },
+      "producer": {
+        "status": "sent",
+        "rows_sent": 1000000,
+        "elapsed_seconds": 298.313336533,
+        "achieved_rate_rows_per_second": 3352.179998460706,
+        "arguments": {
+          "file": "/data/yellow_tripdata_2024-01.parquet",
+          "rate": 20000.0,
+          "max_rows": 1000000,
+          "start_row": 0,
+          "end_row": 1000000,
+          "bootstrap_servers": "kafka:29092",
+          "topic": "taxi.trips.raw"
+        },
+        "result_file": "results/producer_20261025T170331_929091098.json"
+      },
+      "producer_start_offsets": {
+        "1": 0,
+        "0": 0,
+        "2": 0
+      },
+      "produced_end_offsets": {
+        "1": 332725,
+        "0": 333860,
+        "2": 333415
+      },
+      "produced_offset_delta": 1000000,
+      "kafka_state_before_drain": {
+        "oom_killed": false,
+        "restart_count": 0,
+        "status": "running"
+      },
+      "error": "RuntimeError: {\"command\": [\"powershell\", \"-NoProfile\", \"-File\", \"scripts/run_spark_job.ps1\", \"scripts/wait_bronze_count.py\", \"--expected\", \"1000000\", \"--timeout\", \"3600\", \"--output\", \"/workspace/results/phase2_backlog_count_run_1.json\"], \"exit_code\": 2, \"stdout\": \"{\\n  \\\"status\\\": \\\"failed\\\",\\n  \\\"table\\\": \\\"phase1.bronze.taxi_trips_raw\\\",\\n  \\\"expected_rows\\\": 1000000,\\n  \\\"started_at_utc\\\": \\\"2026-10-25T17:03:41.524Z\\\",\\n  \\\"observations\\\": [],\\n  \\\"error\\\": \\\"AnalysisException: [TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\\\\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\\\\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\\\\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\\\\n\\\",\\n  \\\"elapsed_seconds\\\": 8.257730720000382,\\n  \\\"finished_at_utc\\\": \\\"2026-10-25T17:03:49.781Z\\\"\\n}\\n\", \"stderr\": \" Container de-platform-readiness-1 Running \\n Container de-platform-catalog-1 Running \\n Container de-platform-seaweedfs-1 Running \\n Container de-platform-kafka-1 Running \\n Container de-platform-s3-config-1 Starting \\n Container de-platform-s3-config-1 Started \\n Container de-platform-s3-config-1 Waiting \\n Container de-platform-s3-config-1 Exited \\n Container de-platform-readiness-1 Waiting \\n Container de-platform-readiness-1 Healthy \\n Container de-platform-spark-run-9be5de1c750c Creating \\n Container de-platform-spark-run-9be5de1c750c Created \\n26/10/25 17:03:41 INFO SparkContext: Running Spark version 3.5.6\\n26/10/25 17:03:41 INFO SparkContext: OS info Linux, 6.18.54.1-microsoft-standard-WSL2, amd64\\n26/10/25 17:03:41 INFO SparkContext: Java version 11.0.27\\n26/10/25 17:03:41 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable\\n26/10/25 17:03:41 INFO ResourceUtils: ==============================================================\\n26/10/25 17:03:41 INFO ResourceUtils: No custom resources configured for spark.driver.\\n26/10/25 17:03:41 INFO ResourceUtils: ==============================================================\\n26/10/25 17:03:41 INFO SparkContext: Submitted application: wait-bronze-count\\n26/10/25 17:03:41 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)\\n26/10/25 17:03:41 INFO ResourceProfile: Limiting resource is cpu\\n26/10/25 17:03:41 INFO ResourceProfileManager: Added ResourceProfile id: 0\\n26/10/25 17:03:42 INFO SecurityManager: Changing view acls to: spark\\n26/10/25 17:03:42 INFO SecurityManager: Changing modify acls to: spark\\n26/10/25 17:03:42 INFO SecurityManager: Changing view acls groups to: \\n26/10/25 17:03:42 INFO SecurityManager: Changing modify acls groups to: \\n26/10/25 17:03:42 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY\\n26/10/25 17:03:42 INFO Utils: Successfully started service 'sparkDriver' on port 35985.\\n26/10/25 17:03:42 INFO SparkEnv: Registering MapOutputTracker\\n26/10/25 17:03:42 INFO SparkEnv: Registering BlockManagerMaster\\n26/10/25 17:03:42 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information\\n26/10/25 17:03:42 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up\\n26/10/25 17:03:42 INFO SparkEnv: Registering BlockManagerMasterHeartbeat\\n26/10/25 17:03:42 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-94097daa-3f89-443a-a911-6602dea87dfc\\n26/10/25 17:03:42 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB\\n26/10/25 17:03:42 INFO SparkEnv: Registering OutputCommitCoordinator\\n26/10/25 17:03:42 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI\\n26/10/25 17:03:42 INFO Utils: Successfully started service 'SparkUI' on port 4040.\\n26/10/25 17:03:43 INFO Executor: Starting executor ID driver on host 0b6707783658\\n26/10/25 17:03:43 INFO Executor: OS info Linux, 6.18.54.1-microsoft-standard-WSL2, amd64\\n26/10/25 17:03:43 INFO Executor: Java version 11.0.27\\n26/10/25 17:03:43 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''\\n26/10/25 17:03:43 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@35835ce2 for default.\\n26/10/25 17:03:43 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43059.\\n26/10/25 17:03:43 INFO NettyBlockTransferService: Server created on 0b6707783658:43059\\n26/10/25 17:03:43 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy\\n26/10/25 17:03:43 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 0b6707783658, 43059, None)\\n26/10/25 17:03:43 INFO BlockManagerMasterEndpoint: Registering block manager 0b6707783658:43059 with 434.4 MiB RAM, BlockManagerId(driver, 0b6707783658, 43059, None)\\n26/10/25 17:03:43 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 0b6707783658, 43059, None)\\n26/10/25 17:03:43 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 0b6707783658, 43059, None)\\n26/10/25 17:03:43 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.\\n26/10/25 17:03:43 INFO SharedState: Warehouse path is 'file:/workspace/spark-warehouse'.\\n26/10/25 17:03:45 INFO AuthManagers: Loading AuthManager implementation: org.apache.iceberg.rest.auth.NoopAuthManager\\n26/10/25 17:03:47 INFO CatalogUtil: Loading custom FileIO implementation: org.apache.iceberg.aws.s3.S3FileIO\\n26/10/25 17:03:49 INFO SparkContext: SparkContext is stopping with exitCode 0.\\n26/10/25 17:03:49 INFO SparkUI: Stopped Spark web UI at http://0b6707783658:4040\\n26/10/25 17:03:49 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!\\n26/10/25 17:03:49 INFO MemoryStore: MemoryStore cleared\\n26/10/25 17:03:49 INFO BlockManager: BlockManager stopped\\n26/10/25 17:03:49 INFO BlockManagerMaster: BlockManagerMaster stopped\\n26/10/25 17:03:49 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!\\n26/10/25 17:03:49 INFO SparkContext: Successfully stopped SparkContext\\n26/10/25 17:03:50 INFO ShutdownHookManager: Shutdown hook called\\n26/10/25 17:03:50 INFO ShutdownHookManager: Deleting directory /tmp/spark-ec2bfb96-efa2-444c-91f7-bfd38738c80c\\n26/10/25 17:03:50 INFO ShutdownHookManager: Deleting directory /tmp/spark-1be4eb4f-e8ea-4c2c-bb8b-91ffaab9ae97\\n26/10/25 17:03:50 INFO ShutdownHookManager: Deleting directory /tmp/spark-ec2bfb96-efa2-444c-91f7-bfd38738c80c/pyspark-2d742879-f449-42c0-8daa-6bebe2150c12\\n\\n\"}",
+      "cpu_samples": [
+        {
+          "sampled_at_utc": "2026-10-25T16:58:34.533Z",
+          "containers": {
+            "de-platform-readiness-1": {
+              "cpu_percent": 42.09,
+              "memory_usage": "7.133MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.61,
+              "memory_usage": "146.6MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.45,
+              "memory_usage": "224MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 2.31,
+              "memory_usage": "513.6MiB / 1.5GiB"
+            },
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 89.16,
+              "memory_usage": "111.2MiB / 1GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:58:37.563Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.98,
+              "memory_usage": "113.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.855MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.27,
+              "memory_usage": "146.8MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.29,
+              "memory_usage": "225MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 15.63,
+              "memory_usage": "536.3MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:58:40.767Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.71,
+              "memory_usage": "115.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.578MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.37,
+              "memory_usage": "147MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.29,
+              "memory_usage": "224.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 12.59,
+              "memory_usage": "519.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:58:43.961Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.31,
+              "memory_usage": "116.4MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 5.67,
+              "memory_usage": "16.72MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.26,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.36,
+              "memory_usage": "224.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 9.21,
+              "memory_usage": "520.2MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:58:47.155Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.58,
+              "memory_usage": "116.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.363MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.24,
+              "memory_usage": "147.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.23,
+              "memory_usage": "225.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 10.26,
+              "memory_usage": "520MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:58:50.352Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.09,
+              "memory_usage": "116.3MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.93MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.45,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.33,
+              "memory_usage": "224.6MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 10.97,
+              "memory_usage": "520.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:58:53.542Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.27,
+              "memory_usage": "116.7MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.137MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.4,
+              "memory_usage": "146.7MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.27,
+              "memory_usage": "225.1MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 8.4,
+              "memory_usage": "521.1MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:58:56.748Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.21,
+              "memory_usage": "116.8MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 84.17,
+              "memory_usage": "8.051MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.2,
+              "memory_usage": "146.6MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.62,
+              "memory_usage": "225.1MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 17.82,
+              "memory_usage": "525.9MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:58:59.940Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.0,
+              "memory_usage": "116.6MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.848MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.47,
+              "memory_usage": "147MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.26,
+              "memory_usage": "224.1MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.49,
+              "memory_usage": "541.5MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:03.145Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.34,
+              "memory_usage": "116.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 47.4,
+              "memory_usage": "7.57MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.37,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 2.19,
+              "memory_usage": "221.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 9.98,
+              "memory_usage": "543MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:06.354Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.51,
+              "memory_usage": "116MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.477MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.59,
+              "memory_usage": "146.9MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.36,
+              "memory_usage": "157MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 8.47,
+              "memory_usage": "551.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:09.381Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.53,
+              "memory_usage": "116MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 20.55,
+              "memory_usage": "7.293MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.09,
+              "memory_usage": "146.6MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.44,
+              "memory_usage": "157.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 7.47,
+              "memory_usage": "559.3MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:12.573Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.16,
+              "memory_usage": "116.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.086MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.36,
+              "memory_usage": "147MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.38,
+              "memory_usage": "156.8MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 8.02,
+              "memory_usage": "565.5MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:15.773Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.8,
+              "memory_usage": "116.3MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.387MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.66,
+              "memory_usage": "146.8MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.44,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 10.52,
+              "memory_usage": "563.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:18.804Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.3,
+              "memory_usage": "118.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.941MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.33,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.31,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 11.06,
+              "memory_usage": "570.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:22.013Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.83,
+              "memory_usage": "119.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.074MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.35,
+              "memory_usage": "147MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.35,
+              "memory_usage": "157MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.63,
+              "memory_usage": "565MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:25.225Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.58,
+              "memory_usage": "118.6MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.941MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.27,
+              "memory_usage": "146.8MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.24,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.94,
+              "memory_usage": "565.6MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:28.254Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.45,
+              "memory_usage": "119.8MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.16MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.26,
+              "memory_usage": "146.8MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.33,
+              "memory_usage": "156.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 14.99,
+              "memory_usage": "569.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:31.447Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.98,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.949MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.3,
+              "memory_usage": "146.8MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.28,
+              "memory_usage": "156.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.1,
+              "memory_usage": "566.3MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:34.645Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.85,
+              "memory_usage": "120.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.738MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.61,
+              "memory_usage": "146.7MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.31,
+              "memory_usage": "156.8MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.15,
+              "memory_usage": "566.6MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:37.680Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.86,
+              "memory_usage": "120.3MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 9.24,
+              "memory_usage": "16.2MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.58,
+              "memory_usage": "147.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.34,
+              "memory_usage": "156.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 7.05,
+              "memory_usage": "583.9MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:40.881Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.83,
+              "memory_usage": "120.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.922MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.27,
+              "memory_usage": "147MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.26,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 9.88,
+              "memory_usage": "571.8MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:44.100Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 96.64,
+              "memory_usage": "119.8MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.922MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.53,
+              "memory_usage": "147.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.39,
+              "memory_usage": "157MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 8.49,
+              "memory_usage": "584.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:47.332Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.57,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.16MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.69,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.29,
+              "memory_usage": "157.8MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 8.2,
+              "memory_usage": "571.3MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:50.524Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.0,
+              "memory_usage": "120.3MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 86.98,
+              "memory_usage": "42.13MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.25,
+              "memory_usage": "146.8MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.62,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.99,
+              "memory_usage": "572.5MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:53.716Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.74,
+              "memory_usage": "120.3MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.461MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.66,
+              "memory_usage": "146.8MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.39,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.53,
+              "memory_usage": "580MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T16:59:56.950Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.2,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 74.46,
+              "memory_usage": "6.969MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.61,
+              "memory_usage": "147.4MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 1.38,
+              "memory_usage": "157.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 183.16,
+              "memory_usage": "663.2MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:00.180Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.83,
+              "memory_usage": "119.8MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.754MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.69,
+              "memory_usage": "146.6MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.38,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.2,
+              "memory_usage": "579.3MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:03.411Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.24,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 69.22,
+              "memory_usage": "8.219MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.81,
+              "memory_usage": "146.8MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.75,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.19,
+              "memory_usage": "587.3MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:06.662Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.84,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.879MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 4.55,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.52,
+              "memory_usage": "156.8MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.66,
+              "memory_usage": "575.2MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:09.905Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 96.6,
+              "memory_usage": "119.8MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 54.75,
+              "memory_usage": "7.902MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 4.46,
+              "memory_usage": "147.3MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.35,
+              "memory_usage": "156.8MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.19,
+              "memory_usage": "575.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:13.220Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.91,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.656MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 4.35,
+              "memory_usage": "147.3MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.37,
+              "memory_usage": "156.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.32,
+              "memory_usage": "575.6MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:16.521Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 102.18,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 95.06,
+              "memory_usage": "50.4MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.61,
+              "memory_usage": "147.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 2.12,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 22.72,
+              "memory_usage": "583.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:19.584Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 101.21,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.395MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 6.21,
+              "memory_usage": "147.6MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.49,
+              "memory_usage": "157MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 8.96,
+              "memory_usage": "575.9MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:22.854Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.11,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 14.38,
+              "memory_usage": "16.29MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 4.96,
+              "memory_usage": "146.7MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.45,
+              "memory_usage": "156.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.37,
+              "memory_usage": "577.9MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:26.066Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.49,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.559MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.66,
+              "memory_usage": "147.3MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.74,
+              "memory_usage": "157MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 3.77,
+              "memory_usage": "576.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:29.125Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.01,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 80.56,
+              "memory_usage": "29.34MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 4.53,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.38,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.38,
+              "memory_usage": "576.8MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:32.394Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 101.36,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.445MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 5.67,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.96,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.19,
+              "memory_usage": "577.1MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:35.825Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 102.61,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 59.69,
+              "memory_usage": "16.73MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 8.64,
+              "memory_usage": "147MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 1.8,
+              "memory_usage": "157MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 7.49,
+              "memory_usage": "577MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:38.902Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.54,
+              "memory_usage": "119.4MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 11.89,
+              "memory_usage": "7.535MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 6.84,
+              "memory_usage": "147MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.74,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 9.92,
+              "memory_usage": "579.3MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:42.234Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.1,
+              "memory_usage": "120.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.223MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 5.19,
+              "memory_usage": "147.3MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.6,
+              "memory_usage": "157MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.17,
+              "memory_usage": "577.6MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:45.582Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 102.56,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 90.87,
+              "memory_usage": "39.7MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 8.73,
+              "memory_usage": "147.3MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 1.39,
+              "memory_usage": "157.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 8.13,
+              "memory_usage": "577.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:48.663Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 103.12,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.32MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 9.43,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 1.1,
+              "memory_usage": "157MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 116.92,
+              "memory_usage": "595.6MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:52.295Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.89,
+              "memory_usage": "119.8MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 91.88,
+              "memory_usage": "32.69MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 6.99,
+              "memory_usage": "147MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.95,
+              "memory_usage": "156.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 142.42,
+              "memory_usage": "659.6MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:55.712Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 102.58,
+              "memory_usage": "120.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.871MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 8.55,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.91,
+              "memory_usage": "157.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.48,
+              "memory_usage": "577.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:00:58.758Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.57,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 42.57,
+              "memory_usage": "18.43MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 6.02,
+              "memory_usage": "147.3MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.72,
+              "memory_usage": "157.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.82,
+              "memory_usage": "578.2MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:02.121Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.98,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.168MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 5.21,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 5.67,
+              "memory_usage": "146.2MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 8.23,
+              "memory_usage": "578.1MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:05.434Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.23,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.051MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 5.55,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.6,
+              "memory_usage": "146.7MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 7.81,
+              "memory_usage": "579.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:08.502Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 101.64,
+              "memory_usage": "119.8MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 65.11,
+              "memory_usage": "7.715MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 6.85,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 1.44,
+              "memory_usage": "146MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.82,
+              "memory_usage": "578.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:11.811Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.69,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.34MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 5.22,
+              "memory_usage": "147.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.69,
+              "memory_usage": "146MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.17,
+              "memory_usage": "579.3MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:15.111Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.81,
+              "memory_usage": "120.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 90.43,
+              "memory_usage": "49.62MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 7.26,
+              "memory_usage": "146.8MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.9,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.9,
+              "memory_usage": "582.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:18.173Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.67,
+              "memory_usage": "120.5MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.199MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 5.96,
+              "memory_usage": "146.7MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 1.25,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.36,
+              "memory_usage": "582.9MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:21.476Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.98,
+              "memory_usage": "120.3MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.098MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 5.15,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.66,
+              "memory_usage": "146MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.45,
+              "memory_usage": "583.1MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:24.779Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 101.27,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.387MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 4.89,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.68,
+              "memory_usage": "146MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 11.95,
+              "memory_usage": "583.3MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:27.850Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.74,
+              "memory_usage": "119.8MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 17.08,
+              "memory_usage": "16.62MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 5.77,
+              "memory_usage": "147MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 1.05,
+              "memory_usage": "146.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.47,
+              "memory_usage": "583.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:31.156Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.61,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.949MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 4.93,
+              "memory_usage": "147.6MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.7,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 17.79,
+              "memory_usage": "584MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:34.438Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.39,
+              "memory_usage": "120.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.332MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 4.43,
+              "memory_usage": "147.9MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.81,
+              "memory_usage": "146.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.71,
+              "memory_usage": "583.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:37.819Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.44,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 58.21,
+              "memory_usage": "7.59MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 5.5,
+              "memory_usage": "147.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 1.27,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.65,
+              "memory_usage": "588.2MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:41.134Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.59,
+              "memory_usage": "120.5MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.242MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 7.69,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.34,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.4,
+              "memory_usage": "584MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:44.364Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 96.86,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 35.12,
+              "memory_usage": "7.434MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.51,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.42,
+              "memory_usage": "146MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.86,
+              "memory_usage": "584.5MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:47.474Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.8,
+              "memory_usage": "120.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.305MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.49,
+              "memory_usage": "147.4MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.33,
+              "memory_usage": "146MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.72,
+              "memory_usage": "588.2MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:50.690Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 96.9,
+              "memory_usage": "120.3MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 20.26,
+              "memory_usage": "7.484MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.99,
+              "memory_usage": "147.7MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.47,
+              "memory_usage": "145.8MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 3.99,
+              "memory_usage": "585.2MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:53.883Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.9,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.918MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.74,
+              "memory_usage": "147.7MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.38,
+              "memory_usage": "146.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 3.6,
+              "memory_usage": "585MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:01:57.113Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.08,
+              "memory_usage": "120.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 12.18,
+              "memory_usage": "7.805MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.1,
+              "memory_usage": "147.6MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.4,
+              "memory_usage": "146MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.77,
+              "memory_usage": "585.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:00.320Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.2,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.562MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.52,
+              "memory_usage": "147.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.37,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 3.94,
+              "memory_usage": "586MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:03.538Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.04,
+              "memory_usage": "119.6MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.66MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.56,
+              "memory_usage": "147MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.76,
+              "memory_usage": "146.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.46,
+              "memory_usage": "586MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:06.760Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.41,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.965MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.02,
+              "memory_usage": "147.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.39,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 8.43,
+              "memory_usage": "589.8MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:10.051Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.7,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 11.84,
+              "memory_usage": "7.371MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.94,
+              "memory_usage": "147.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.56,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 170.58,
+              "memory_usage": "676MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:13.260Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.02,
+              "memory_usage": "119.8MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.129MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.7,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.39,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.22,
+              "memory_usage": "594.5MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:16.483Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.33,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 76.22,
+              "memory_usage": "8.094MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.0,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.8,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 7.51,
+              "memory_usage": "588.3MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:19.514Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.85,
+              "memory_usage": "120.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.07MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.83,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.31,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.06,
+              "memory_usage": "587.9MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:22.732Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.91,
+              "memory_usage": "120.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "8.098MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.6,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.34,
+              "memory_usage": "145.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.33,
+              "memory_usage": "590.3MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:25.939Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.01,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "8.02MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.73,
+              "memory_usage": "147.4MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.97,
+              "memory_usage": "146.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.82,
+              "memory_usage": "590.5MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:29.016Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.28,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.531MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 5.88,
+              "memory_usage": "147.6MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.4,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.6,
+              "memory_usage": "592.2MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:32.280Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.73,
+              "memory_usage": "119.8MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.289MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.93,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.52,
+              "memory_usage": "146MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.31,
+              "memory_usage": "590.6MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:35.532Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.62,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "8.09MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 3.43,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.31,
+              "memory_usage": "145.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.03,
+              "memory_usage": "591.1MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:38.561Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.33,
+              "memory_usage": "120.4MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.898MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.53,
+              "memory_usage": "146.9MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.39,
+              "memory_usage": "145.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 3.94,
+              "memory_usage": "591.2MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:41.800Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.28,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "8.129MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.56,
+              "memory_usage": "147.7MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.59,
+              "memory_usage": "146MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 3.69,
+              "memory_usage": "591.8MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:45.005Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.63,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.391MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.7,
+              "memory_usage": "147.6MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.34,
+              "memory_usage": "146.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 3.7,
+              "memory_usage": "591.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:48.041Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.78,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.82MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.62,
+              "memory_usage": "147.3MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.43,
+              "memory_usage": "146.8MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.36,
+              "memory_usage": "594.9MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:51.262Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.52,
+              "memory_usage": "120.1MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.129MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.46,
+              "memory_usage": "147.7MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.4,
+              "memory_usage": "146.5MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.46,
+              "memory_usage": "592MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:54.468Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.64,
+              "memory_usage": "119.8MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.734MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.54,
+              "memory_usage": "147.4MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.37,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 3.97,
+              "memory_usage": "592.2MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:02:57.541Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.46,
+              "memory_usage": "120MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 14.05,
+              "memory_usage": "16.98MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.82,
+              "memory_usage": "149.4MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.34,
+              "memory_usage": "145.8MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.96,
+              "memory_usage": "593.5MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:00.820Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.22,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.672MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.99,
+              "memory_usage": "147.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.34,
+              "memory_usage": "146.3MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 3.83,
+              "memory_usage": "592.5MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:04.023Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.0,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 43.02,
+              "memory_usage": "27.82MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.85,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.4,
+              "memory_usage": "145.6MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.02,
+              "memory_usage": "593.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:07.227Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 99.3,
+              "memory_usage": "120.3MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.742MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.83,
+              "memory_usage": "147.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.25,
+              "memory_usage": "145.8MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 3.6,
+              "memory_usage": "593.9MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:10.485Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 101.29,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 78.21,
+              "memory_usage": "21.21MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 6.18,
+              "memory_usage": "147.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.85,
+              "memory_usage": "145.6MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 6.73,
+              "memory_usage": "593.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:13.861Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 103.94,
+              "memory_usage": "120.4MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.102MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 1.09,
+              "memory_usage": "147.3MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.82,
+              "memory_usage": "146.1MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 219.41,
+              "memory_usage": "644MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:17.347Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 103.51,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.926MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 0.2,
+              "memory_usage": "147.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.54,
+              "memory_usage": "146.1MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 58.52,
+              "memory_usage": "594.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:20.687Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.28,
+              "memory_usage": "120.2MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.504MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.58,
+              "memory_usage": "148.6MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.43,
+              "memory_usage": "146.1MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.71,
+              "memory_usage": "594.1MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:23.919Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 98.23,
+              "memory_usage": "119.9MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.23MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 0.11,
+              "memory_usage": "151.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.47,
+              "memory_usage": "145.8MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.71,
+              "memory_usage": "594.4MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:27.200Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 100.57,
+              "memory_usage": "120.3MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 96.16,
+              "memory_usage": "49.84MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 0.83,
+              "memory_usage": "152.3MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.47,
+              "memory_usage": "145.9MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.38,
+              "memory_usage": "595.6MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:30.418Z",
+          "containers": {
+            "de-platform-producer-run-c35078c1321c": {
+              "cpu_percent": 97.99,
+              "memory_usage": "119.6MiB / 1GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "7.066MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.03,
+              "memory_usage": "152.7MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.49,
+              "memory_usage": "145.9MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 4.9,
+              "memory_usage": "596.2MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:34.677Z",
+          "containers": {
+            "de-platform-readiness-1": {
+              "cpu_percent": 74.83,
+              "memory_usage": "7.52MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 4.75,
+              "memory_usage": "151.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.54,
+              "memory_usage": "144.9MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 2.12,
+              "memory_usage": "598.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:37.943Z",
+          "containers": {
+            "de-platform-bronze-stream-1": {
+              "cpu_percent": 212.07,
+              "memory_usage": "179MiB / 3GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 39.73,
+              "memory_usage": "18.96MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 5.33,
+              "memory_usage": "150.5MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.58,
+              "memory_usage": "145.1MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 1.52,
+              "memory_usage": "595.1MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:41.238Z",
+          "containers": {
+            "de-platform-spark-run-9be5de1c750c": {
+              "cpu_percent": 167.33,
+              "memory_usage": "187MiB / 3GiB"
+            },
+            "de-platform-bronze-stream-1": {
+              "cpu_percent": 48.99,
+              "memory_usage": "191.9MiB / 3GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.934MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 4.48,
+              "memory_usage": "151MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.43,
+              "memory_usage": "145.1MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 2.73,
+              "memory_usage": "595.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:44.572Z",
+          "containers": {
+            "de-platform-spark-run-9be5de1c750c": {
+              "cpu_percent": 179.92,
+              "memory_usage": "297.6MiB / 3GiB"
+            },
+            "de-platform-bronze-stream-1": {
+              "cpu_percent": 66.54,
+              "memory_usage": "207.4MiB / 3GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.691MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 2.78,
+              "memory_usage": "153.2MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.59,
+              "memory_usage": "145.4MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 1.57,
+              "memory_usage": "596.7MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:48.346Z",
+          "containers": {
+            "de-platform-spark-run-9be5de1c750c": {
+              "cpu_percent": 200.07,
+              "memory_usage": "355.1MiB / 3GiB"
+            },
+            "de-platform-bronze-stream-1": {
+              "cpu_percent": 151.05,
+              "memory_usage": "242.8MiB / 3GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 56.97,
+              "memory_usage": "7.047MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 10.66,
+              "memory_usage": "151.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 1.77,
+              "memory_usage": "145.4MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 5.0,
+              "memory_usage": "595.9MiB / 1.5GiB"
+            }
+          }
+        },
+        {
+          "sampled_at_utc": "2026-10-25T17:03:51.937Z",
+          "containers": {
+            "de-platform-bronze-stream-1": {
+              "cpu_percent": 178.21,
+              "memory_usage": "236.1MiB / 3GiB"
+            },
+            "de-platform-readiness-1": {
+              "cpu_percent": 0.0,
+              "memory_usage": "6.676MiB / 512MiB"
+            },
+            "de-platform-catalog-1": {
+              "cpu_percent": 12.08,
+              "memory_usage": "151.1MiB / 768MiB"
+            },
+            "de-platform-seaweedfs-1": {
+              "cpu_percent": 0.85,
+              "memory_usage": "144.9MiB / 1.5GiB"
+            },
+            "de-platform-kafka-1": {
+              "cpu_percent": 3.42,
+              "memory_usage": "595.1MiB / 1.5GiB"
+            }
+          }
+        }
+      ],
+      "cpu_summary_by_container": {
+        "de-platform-readiness-1": {
+          "cpu_percent_samples": [
+            42.09,
+            0.0,
+            0.0,
+            5.67,
+            0.0,
+            0.0,
+            0.0,
+            84.17,
+            0.0,
+            47.4,
+            0.0,
+            20.55,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            9.24,
+            0.0,
+            0.0,
+            0.0,
+            86.98,
+            0.0,
+            74.46,
+            0.0,
+            69.22,
+            0.0,
+            54.75,
+            0.0,
+            95.06,
+            0.0,
+            14.38,
+            0.0,
+            80.56,
+            0.0,
+            59.69,
+            11.89,
+            0.0,
+            90.87,
+            0.0,
+            91.88,
+            0.0,
+            42.57,
+            0.0,
+            0.0,
+            65.11,
+            0.0,
+            90.43,
+            0.0,
+            0.0,
+            0.0,
+            17.08,
+            0.0,
+            0.0,
+            58.21,
+            0.0,
+            35.12,
+            0.0,
+            20.26,
+            0.0,
+            12.18,
+            0.0,
+            0.0,
+            0.0,
+            11.84,
+            0.0,
+            76.22,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            14.05,
+            0.0,
+            43.02,
+            0.0,
+            78.21,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            96.16,
+            0.0,
+            74.83,
+            39.73,
+            0.0,
+            0.0,
+            56.97,
+            0.0
+          ],
+          "memory_samples": [
+            "7.133MiB / 512MiB",
+            "6.855MiB / 512MiB",
+            "7.578MiB / 512MiB",
+            "16.72MiB / 512MiB",
+            "7.363MiB / 512MiB",
+            "6.93MiB / 512MiB",
+            "7.137MiB / 512MiB",
+            "8.051MiB / 512MiB",
+            "7.848MiB / 512MiB",
+            "7.57MiB / 512MiB",
+            "7.477MiB / 512MiB",
+            "7.293MiB / 512MiB",
+            "7.086MiB / 512MiB",
+            "7.387MiB / 512MiB",
+            "6.941MiB / 512MiB",
+            "7.074MiB / 512MiB",
+            "6.941MiB / 512MiB",
+            "7.16MiB / 512MiB",
+            "6.949MiB / 512MiB",
+            "6.738MiB / 512MiB",
+            "16.2MiB / 512MiB",
+            "6.922MiB / 512MiB",
+            "6.922MiB / 512MiB",
+            "7.16MiB / 512MiB",
+            "42.13MiB / 512MiB",
+            "7.461MiB / 512MiB",
+            "6.969MiB / 512MiB",
+            "6.754MiB / 512MiB",
+            "8.219MiB / 512MiB",
+            "7.879MiB / 512MiB",
+            "7.902MiB / 512MiB",
+            "7.656MiB / 512MiB",
+            "50.4MiB / 512MiB",
+            "7.395MiB / 512MiB",
+            "16.29MiB / 512MiB",
+            "7.559MiB / 512MiB",
+            "29.34MiB / 512MiB",
+            "7.445MiB / 512MiB",
+            "16.73MiB / 512MiB",
+            "7.535MiB / 512MiB",
+            "7.223MiB / 512MiB",
+            "39.7MiB / 512MiB",
+            "7.32MiB / 512MiB",
+            "32.69MiB / 512MiB",
+            "6.871MiB / 512MiB",
+            "18.43MiB / 512MiB",
+            "7.168MiB / 512MiB",
+            "7.051MiB / 512MiB",
+            "7.715MiB / 512MiB",
+            "7.34MiB / 512MiB",
+            "49.62MiB / 512MiB",
+            "7.199MiB / 512MiB",
+            "7.098MiB / 512MiB",
+            "7.387MiB / 512MiB",
+            "16.62MiB / 512MiB",
+            "7.949MiB / 512MiB",
+            "7.332MiB / 512MiB",
+            "7.59MiB / 512MiB",
+            "7.242MiB / 512MiB",
+            "7.434MiB / 512MiB",
+            "7.305MiB / 512MiB",
+            "7.484MiB / 512MiB",
+            "6.918MiB / 512MiB",
+            "7.805MiB / 512MiB",
+            "7.562MiB / 512MiB",
+            "7.66MiB / 512MiB",
+            "6.965MiB / 512MiB",
+            "7.371MiB / 512MiB",
+            "7.129MiB / 512MiB",
+            "8.094MiB / 512MiB",
+            "7.07MiB / 512MiB",
+            "8.098MiB / 512MiB",
+            "8.02MiB / 512MiB",
+            "7.531MiB / 512MiB",
+            "7.289MiB / 512MiB",
+            "8.09MiB / 512MiB",
+            "7.898MiB / 512MiB",
+            "8.129MiB / 512MiB",
+            "7.391MiB / 512MiB",
+            "7.82MiB / 512MiB",
+            "7.129MiB / 512MiB",
+            "7.734MiB / 512MiB",
+            "16.98MiB / 512MiB",
+            "7.672MiB / 512MiB",
+            "27.82MiB / 512MiB",
+            "7.742MiB / 512MiB",
+            "21.21MiB / 512MiB",
+            "7.102MiB / 512MiB",
+            "6.926MiB / 512MiB",
+            "7.504MiB / 512MiB",
+            "7.23MiB / 512MiB",
+            "49.84MiB / 512MiB",
+            "7.066MiB / 512MiB",
+            "7.52MiB / 512MiB",
+            "18.96MiB / 512MiB",
+            "6.934MiB / 512MiB",
+            "6.691MiB / 512MiB",
+            "7.047MiB / 512MiB",
+            "6.676MiB / 512MiB"
+          ],
+          "peak_cpu_percent": 96.16,
+          "mean_cpu_percent": 17.887373737373736,
+          "sample_count": 99
+        },
+        "de-platform-catalog-1": {
+          "cpu_percent_samples": [
+            2.61,
+            2.27,
+            2.37,
+            2.26,
+            2.24,
+            2.45,
+            2.4,
+            3.2,
+            2.47,
+            3.37,
+            2.59,
+            3.09,
+            2.36,
+            3.66,
+            2.33,
+            2.35,
+            2.27,
+            2.26,
+            2.3,
+            2.61,
+            2.58,
+            2.27,
+            2.53,
+            2.69,
+            3.25,
+            2.66,
+            3.61,
+            2.69,
+            3.81,
+            4.55,
+            4.46,
+            4.35,
+            3.61,
+            6.21,
+            4.96,
+            2.66,
+            4.53,
+            5.67,
+            8.64,
+            6.84,
+            5.19,
+            8.73,
+            9.43,
+            6.99,
+            8.55,
+            6.02,
+            5.21,
+            5.55,
+            6.85,
+            5.22,
+            7.26,
+            5.96,
+            5.15,
+            4.89,
+            5.77,
+            4.93,
+            4.43,
+            5.5,
+            7.69,
+            3.51,
+            2.49,
+            2.99,
+            2.74,
+            3.1,
+            2.52,
+            2.56,
+            3.02,
+            3.94,
+            2.7,
+            3.0,
+            2.83,
+            2.6,
+            2.73,
+            5.88,
+            2.93,
+            3.43,
+            2.53,
+            2.56,
+            2.7,
+            2.62,
+            2.46,
+            2.54,
+            2.82,
+            2.99,
+            2.85,
+            2.83,
+            6.18,
+            1.09,
+            0.2,
+            2.58,
+            0.11,
+            0.83,
+            2.03,
+            4.75,
+            5.33,
+            4.48,
+            2.78,
+            10.66,
+            12.08
+          ],
+          "memory_samples": [
+            "146.6MiB / 768MiB",
+            "146.8MiB / 768MiB",
+            "147MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "147.2MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "146.7MiB / 768MiB",
+            "146.6MiB / 768MiB",
+            "147MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "146.9MiB / 768MiB",
+            "146.6MiB / 768MiB",
+            "147MiB / 768MiB",
+            "146.8MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "147MiB / 768MiB",
+            "146.8MiB / 768MiB",
+            "146.8MiB / 768MiB",
+            "146.8MiB / 768MiB",
+            "146.7MiB / 768MiB",
+            "147.2MiB / 768MiB",
+            "147MiB / 768MiB",
+            "147.2MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "146.8MiB / 768MiB",
+            "146.8MiB / 768MiB",
+            "147.4MiB / 768MiB",
+            "146.6MiB / 768MiB",
+            "146.8MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "147.3MiB / 768MiB",
+            "147.3MiB / 768MiB",
+            "147.2MiB / 768MiB",
+            "147.6MiB / 768MiB",
+            "146.7MiB / 768MiB",
+            "147.3MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "147MiB / 768MiB",
+            "147MiB / 768MiB",
+            "147.3MiB / 768MiB",
+            "147.3MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "147.3MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "147.1MiB / 768MiB",
+            "146.8MiB / 768MiB",
+            "146.7MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147MiB / 768MiB",
+            "147.6MiB / 768MiB",
+            "147.9MiB / 768MiB",
+            "147.2MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147.4MiB / 768MiB",
+            "147.7MiB / 768MiB",
+            "147.7MiB / 768MiB",
+            "147.6MiB / 768MiB",
+            "147.2MiB / 768MiB",
+            "147MiB / 768MiB",
+            "147.2MiB / 768MiB",
+            "147.2MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147.4MiB / 768MiB",
+            "147.6MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "146.9MiB / 768MiB",
+            "147.7MiB / 768MiB",
+            "147.6MiB / 768MiB",
+            "147.3MiB / 768MiB",
+            "147.7MiB / 768MiB",
+            "147.4MiB / 768MiB",
+            "149.4MiB / 768MiB",
+            "147.2MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147.2MiB / 768MiB",
+            "147.5MiB / 768MiB",
+            "147.3MiB / 768MiB",
+            "147.2MiB / 768MiB",
+            "148.6MiB / 768MiB",
+            "151.1MiB / 768MiB",
+            "152.3MiB / 768MiB",
+            "152.7MiB / 768MiB",
+            "151.2MiB / 768MiB",
+            "150.5MiB / 768MiB",
+            "151MiB / 768MiB",
+            "153.2MiB / 768MiB",
+            "151.1MiB / 768MiB",
+            "151.1MiB / 768MiB"
+          ],
+          "peak_cpu_percent": 12.08,
+          "mean_cpu_percent": 3.902222222222222,
+          "sample_count": 99
+        },
+        "de-platform-seaweedfs-1": {
+          "cpu_percent_samples": [
+            0.45,
+            0.29,
+            0.29,
+            0.36,
+            0.23,
+            0.33,
+            0.27,
+            0.62,
+            0.26,
+            2.19,
+            0.36,
+            0.44,
+            0.38,
+            0.44,
+            0.31,
+            0.35,
+            0.24,
+            0.33,
+            0.28,
+            0.31,
+            0.34,
+            0.26,
+            0.39,
+            0.29,
+            0.62,
+            0.39,
+            1.38,
+            0.38,
+            0.75,
+            0.52,
+            0.35,
+            0.37,
+            2.12,
+            0.49,
+            0.45,
+            0.74,
+            0.38,
+            0.96,
+            1.8,
+            0.74,
+            0.6,
+            1.39,
+            1.1,
+            0.95,
+            0.91,
+            0.72,
+            5.67,
+            0.6,
+            1.44,
+            0.69,
+            0.9,
+            1.25,
+            0.66,
+            0.68,
+            1.05,
+            0.7,
+            0.81,
+            1.27,
+            0.34,
+            0.42,
+            0.33,
+            0.47,
+            0.38,
+            0.4,
+            0.37,
+            0.76,
+            0.39,
+            0.56,
+            0.39,
+            0.8,
+            0.31,
+            0.34,
+            0.97,
+            0.4,
+            0.52,
+            0.31,
+            0.39,
+            0.59,
+            0.34,
+            0.43,
+            0.4,
+            0.37,
+            0.34,
+            0.34,
+            0.4,
+            0.25,
+            0.85,
+            0.82,
+            0.54,
+            0.43,
+            0.47,
+            0.47,
+            0.49,
+            0.54,
+            0.58,
+            0.43,
+            0.59,
+            1.77,
+            0.85
+          ],
+          "memory_samples": [
+            "224MiB / 1.5GiB",
+            "225MiB / 1.5GiB",
+            "224.3MiB / 1.5GiB",
+            "224.5MiB / 1.5GiB",
+            "225.3MiB / 1.5GiB",
+            "224.6MiB / 1.5GiB",
+            "225.1MiB / 1.5GiB",
+            "225.1MiB / 1.5GiB",
+            "224.1MiB / 1.5GiB",
+            "221.5MiB / 1.5GiB",
+            "157MiB / 1.5GiB",
+            "157.5MiB / 1.5GiB",
+            "156.8MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "157MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "156.5MiB / 1.5GiB",
+            "156.5MiB / 1.5GiB",
+            "156.8MiB / 1.5GiB",
+            "156.5MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "157MiB / 1.5GiB",
+            "157.8MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "157.5MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "156.8MiB / 1.5GiB",
+            "156.8MiB / 1.5GiB",
+            "156.3MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "157MiB / 1.5GiB",
+            "156.5MiB / 1.5GiB",
+            "157MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "157MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "157MiB / 1.5GiB",
+            "157.5MiB / 1.5GiB",
+            "157MiB / 1.5GiB",
+            "156.3MiB / 1.5GiB",
+            "157.5MiB / 1.5GiB",
+            "157.3MiB / 1.5GiB",
+            "146.2MiB / 1.5GiB",
+            "146.7MiB / 1.5GiB",
+            "146MiB / 1.5GiB",
+            "146MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "146MiB / 1.5GiB",
+            "146MiB / 1.5GiB",
+            "146.5MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "146.5MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "146MiB / 1.5GiB",
+            "146MiB / 1.5GiB",
+            "145.8MiB / 1.5GiB",
+            "146.5MiB / 1.5GiB",
+            "146MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "146.5MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "145.5MiB / 1.5GiB",
+            "146.5MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "146MiB / 1.5GiB",
+            "145.5MiB / 1.5GiB",
+            "145.5MiB / 1.5GiB",
+            "146MiB / 1.5GiB",
+            "146.5MiB / 1.5GiB",
+            "146.8MiB / 1.5GiB",
+            "146.5MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "145.8MiB / 1.5GiB",
+            "146.3MiB / 1.5GiB",
+            "145.6MiB / 1.5GiB",
+            "145.8MiB / 1.5GiB",
+            "145.6MiB / 1.5GiB",
+            "146.1MiB / 1.5GiB",
+            "146.1MiB / 1.5GiB",
+            "146.1MiB / 1.5GiB",
+            "145.8MiB / 1.5GiB",
+            "145.9MiB / 1.5GiB",
+            "145.9MiB / 1.5GiB",
+            "144.9MiB / 1.5GiB",
+            "145.1MiB / 1.5GiB",
+            "145.1MiB / 1.5GiB",
+            "145.4MiB / 1.5GiB",
+            "145.4MiB / 1.5GiB",
+            "144.9MiB / 1.5GiB"
+          ],
+          "peak_cpu_percent": 5.67,
+          "mean_cpu_percent": 0.6563636363636364,
+          "sample_count": 99
+        },
+        "de-platform-kafka-1": {
+          "cpu_percent_samples": [
+            2.31,
+            15.63,
+            12.59,
+            9.21,
+            10.26,
+            10.97,
+            8.4,
+            17.82,
+            6.49,
+            9.98,
+            8.47,
+            7.47,
+            8.02,
+            10.52,
+            11.06,
+            5.63,
+            6.94,
+            14.99,
+            6.1,
+            6.15,
+            7.05,
+            9.88,
+            8.49,
+            8.2,
+            5.99,
+            5.53,
+            183.16,
+            5.2,
+            5.19,
+            4.66,
+            5.19,
+            4.32,
+            22.72,
+            8.96,
+            6.37,
+            3.77,
+            4.38,
+            5.19,
+            7.49,
+            9.92,
+            6.17,
+            8.13,
+            116.92,
+            142.42,
+            6.48,
+            5.82,
+            8.23,
+            7.81,
+            6.82,
+            6.17,
+            6.9,
+            6.36,
+            6.45,
+            11.95,
+            5.47,
+            17.79,
+            5.71,
+            6.65,
+            4.4,
+            4.86,
+            5.72,
+            3.99,
+            3.6,
+            4.77,
+            3.94,
+            4.46,
+            8.43,
+            170.58,
+            4.22,
+            7.51,
+            4.06,
+            5.33,
+            4.82,
+            4.6,
+            4.31,
+            4.03,
+            3.94,
+            3.69,
+            3.7,
+            4.36,
+            4.46,
+            3.97,
+            4.96,
+            3.83,
+            4.02,
+            3.6,
+            6.73,
+            219.41,
+            58.52,
+            4.71,
+            4.71,
+            4.38,
+            4.9,
+            2.12,
+            1.52,
+            2.73,
+            1.57,
+            5.0,
+            3.42
+          ],
+          "memory_samples": [
+            "513.6MiB / 1.5GiB",
+            "536.3MiB / 1.5GiB",
+            "519.4MiB / 1.5GiB",
+            "520.2MiB / 1.5GiB",
+            "520MiB / 1.5GiB",
+            "520.7MiB / 1.5GiB",
+            "521.1MiB / 1.5GiB",
+            "525.9MiB / 1.5GiB",
+            "541.5MiB / 1.5GiB",
+            "543MiB / 1.5GiB",
+            "551.7MiB / 1.5GiB",
+            "559.3MiB / 1.5GiB",
+            "565.5MiB / 1.5GiB",
+            "563.4MiB / 1.5GiB",
+            "570.7MiB / 1.5GiB",
+            "565MiB / 1.5GiB",
+            "565.6MiB / 1.5GiB",
+            "569.4MiB / 1.5GiB",
+            "566.3MiB / 1.5GiB",
+            "566.6MiB / 1.5GiB",
+            "583.9MiB / 1.5GiB",
+            "571.8MiB / 1.5GiB",
+            "584.7MiB / 1.5GiB",
+            "571.3MiB / 1.5GiB",
+            "572.5MiB / 1.5GiB",
+            "580MiB / 1.5GiB",
+            "663.2MiB / 1.5GiB",
+            "579.3MiB / 1.5GiB",
+            "587.3MiB / 1.5GiB",
+            "575.2MiB / 1.5GiB",
+            "575.4MiB / 1.5GiB",
+            "575.6MiB / 1.5GiB",
+            "583.4MiB / 1.5GiB",
+            "575.9MiB / 1.5GiB",
+            "577.9MiB / 1.5GiB",
+            "576.4MiB / 1.5GiB",
+            "576.8MiB / 1.5GiB",
+            "577.1MiB / 1.5GiB",
+            "577MiB / 1.5GiB",
+            "579.3MiB / 1.5GiB",
+            "577.6MiB / 1.5GiB",
+            "577.7MiB / 1.5GiB",
+            "595.6MiB / 1.5GiB",
+            "659.6MiB / 1.5GiB",
+            "577.7MiB / 1.5GiB",
+            "578.2MiB / 1.5GiB",
+            "578.1MiB / 1.5GiB",
+            "579.7MiB / 1.5GiB",
+            "578.4MiB / 1.5GiB",
+            "579.3MiB / 1.5GiB",
+            "582.4MiB / 1.5GiB",
+            "582.9MiB / 1.5GiB",
+            "583.1MiB / 1.5GiB",
+            "583.3MiB / 1.5GiB",
+            "583.4MiB / 1.5GiB",
+            "584MiB / 1.5GiB",
+            "583.4MiB / 1.5GiB",
+            "588.2MiB / 1.5GiB",
+            "584MiB / 1.5GiB",
+            "584.5MiB / 1.5GiB",
+            "588.2MiB / 1.5GiB",
+            "585.2MiB / 1.5GiB",
+            "585MiB / 1.5GiB",
+            "585.4MiB / 1.5GiB",
+            "586MiB / 1.5GiB",
+            "586MiB / 1.5GiB",
+            "589.8MiB / 1.5GiB",
+            "676MiB / 1.5GiB",
+            "594.5MiB / 1.5GiB",
+            "588.3MiB / 1.5GiB",
+            "587.9MiB / 1.5GiB",
+            "590.3MiB / 1.5GiB",
+            "590.5MiB / 1.5GiB",
+            "592.2MiB / 1.5GiB",
+            "590.6MiB / 1.5GiB",
+            "591.1MiB / 1.5GiB",
+            "591.2MiB / 1.5GiB",
+            "591.8MiB / 1.5GiB",
+            "591.7MiB / 1.5GiB",
+            "594.9MiB / 1.5GiB",
+            "592MiB / 1.5GiB",
+            "592.2MiB / 1.5GiB",
+            "593.5MiB / 1.5GiB",
+            "592.5MiB / 1.5GiB",
+            "593.4MiB / 1.5GiB",
+            "593.9MiB / 1.5GiB",
+            "593.7MiB / 1.5GiB",
+            "644MiB / 1.5GiB",
+            "594.7MiB / 1.5GiB",
+            "594.1MiB / 1.5GiB",
+            "594.4MiB / 1.5GiB",
+            "595.6MiB / 1.5GiB",
+            "596.2MiB / 1.5GiB",
+            "598.7MiB / 1.5GiB",
+            "595.1MiB / 1.5GiB",
+            "595.7MiB / 1.5GiB",
+            "596.7MiB / 1.5GiB",
+            "595.9MiB / 1.5GiB",
+            "595.1MiB / 1.5GiB"
+          ],
+          "peak_cpu_percent": 219.41,
+          "mean_cpu_percent": 15.22020202020202,
+          "sample_count": 99
+        },
+        "de-platform-producer-run-c35078c1321c": {
+          "cpu_percent_samples": [
+            89.16,
+            98.98,
+            97.71,
+            99.31,
+            100.58,
+            98.09,
+            99.27,
+            99.21,
+            98.0,
+            98.34,
+            98.51,
+            98.53,
+            99.16,
+            100.8,
+            98.3,
+            97.83,
+            98.58,
+            99.45,
+            98.98,
+            97.85,
+            97.86,
+            97.83,
+            96.64,
+            98.57,
+            97.0,
+            97.74,
+            99.2,
+            97.83,
+            98.24,
+            98.84,
+            96.6,
+            98.91,
+            102.18,
+            101.21,
+            97.11,
+            100.49,
+            97.01,
+            101.36,
+            102.61,
+            100.54,
+            100.1,
+            102.56,
+            103.12,
+            97.89,
+            102.58,
+            99.57,
+            100.98,
+            100.23,
+            101.64,
+            99.69,
+            99.81,
+            100.67,
+            98.98,
+            101.27,
+            100.74,
+            99.61,
+            99.39,
+            98.44,
+            98.59,
+            96.86,
+            97.8,
+            96.9,
+            98.9,
+            98.08,
+            98.2,
+            98.04,
+            100.41,
+            99.7,
+            98.02,
+            100.33,
+            97.85,
+            97.91,
+            99.01,
+            100.28,
+            97.73,
+            97.62,
+            98.33,
+            97.28,
+            97.63,
+            98.78,
+            97.52,
+            98.64,
+            98.46,
+            97.22,
+            97.0,
+            99.3,
+            101.29,
+            103.94,
+            103.51,
+            98.28,
+            98.23,
+            100.57,
+            97.99
+          ],
+          "memory_samples": [
+            "111.2MiB / 1GiB",
+            "113.1MiB / 1GiB",
+            "115.9MiB / 1GiB",
+            "116.4MiB / 1GiB",
+            "116.2MiB / 1GiB",
+            "116.3MiB / 1GiB",
+            "116.7MiB / 1GiB",
+            "116.8MiB / 1GiB",
+            "116.6MiB / 1GiB",
+            "116.9MiB / 1GiB",
+            "116MiB / 1GiB",
+            "116MiB / 1GiB",
+            "116.2MiB / 1GiB",
+            "116.3MiB / 1GiB",
+            "118.1MiB / 1GiB",
+            "119.1MiB / 1GiB",
+            "118.6MiB / 1GiB",
+            "119.8MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "120.1MiB / 1GiB",
+            "120.3MiB / 1GiB",
+            "120.1MiB / 1GiB",
+            "119.8MiB / 1GiB",
+            "120MiB / 1GiB",
+            "120.3MiB / 1GiB",
+            "120.3MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "119.8MiB / 1GiB",
+            "120MiB / 1GiB",
+            "120MiB / 1GiB",
+            "119.8MiB / 1GiB",
+            "120MiB / 1GiB",
+            "120MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "120MiB / 1GiB",
+            "119.4MiB / 1GiB",
+            "120.1MiB / 1GiB",
+            "120MiB / 1GiB",
+            "120MiB / 1GiB",
+            "119.8MiB / 1GiB",
+            "120.1MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "119.8MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "120.1MiB / 1GiB",
+            "120.5MiB / 1GiB",
+            "120.3MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "119.8MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "120.1MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "120.5MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "120.1MiB / 1GiB",
+            "120.3MiB / 1GiB",
+            "120MiB / 1GiB",
+            "120.1MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "119.6MiB / 1GiB",
+            "120MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "119.8MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "120.1MiB / 1GiB",
+            "120.1MiB / 1GiB",
+            "120MiB / 1GiB",
+            "120MiB / 1GiB",
+            "119.8MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "120.4MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "120.1MiB / 1GiB",
+            "119.8MiB / 1GiB",
+            "120MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "120.3MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "120.4MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "120.2MiB / 1GiB",
+            "119.9MiB / 1GiB",
+            "120.3MiB / 1GiB",
+            "119.6MiB / 1GiB"
+          ],
+          "peak_cpu_percent": 103.94,
+          "mean_cpu_percent": 99.00946236559139,
+          "sample_count": 93
+        },
+        "de-platform-bronze-stream-1": {
+          "cpu_percent_samples": [
+            212.07,
+            48.99,
+            66.54,
+            151.05,
+            178.21
+          ],
+          "memory_samples": [
+            "179MiB / 3GiB",
+            "191.9MiB / 3GiB",
+            "207.4MiB / 3GiB",
+            "242.8MiB / 3GiB",
+            "236.1MiB / 3GiB"
+          ],
+          "peak_cpu_percent": 212.07,
+          "mean_cpu_percent": 131.372,
+          "sample_count": 5
+        },
+        "de-platform-spark-run-9be5de1c750c": {
+          "cpu_percent_samples": [
+            167.33,
+            179.92,
+            200.07
+          ],
+          "memory_samples": [
+            "187MiB / 3GiB",
+            "297.6MiB / 3GiB",
+            "355.1MiB / 3GiB"
+          ],
+          "peak_cpu_percent": 200.07,
+          "mean_cpu_percent": 182.43999999999997,
+          "sample_count": 3
+        }
+      },
+      "finished_at_utc": "2026-10-25T17:03:51.939Z"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+﻿{
+    "status":  "passed",
+    "topic":  "taxi.trips.scratch",
+    "started_at_utc":  "2026-11-23T15:31:41.9668700Z",
+    "finished_at_utc":  "2026-11-23T15:32:41.6957130Z",
+    "topic_partitions":  3,
+    "prior_scratch_topic_deleted":  true,
+    "initial_end_offsets":  [
+                                "taxi.trips.scratch:0:0",
+                                "taxi.trips.scratch:1:0",
+                                "taxi.trips.scratch:2:0"
+                            ],
+    "producer_exit_code":  0,
+    "producer_status":  "sent",
+    "rows_sent":  18,
+    "producer_elapsed_seconds":  46.18443444800005,
+    "producer_rate_events_per_second":  0.38974170010172043,
+    "producer_result_path":  "/tmp/results/producer_20261123T153239_417970241.json",
+    "result_file_written":  true,
+    "final_end_offsets":  [
+                              "taxi.trips.scratch:0:5",
+                              "taxi.trips.scratch:1:9",
+                              "taxi.trips.scratch:2:4"
+                          ],
+    "sum_end_offsets":  18,
+    "raw_topic_published":  false,
+    "result_json":  "results/phase4_producer_scratch_topic_result.json",
+    "stdout_log":  "logs/phase4_producer_scratch.stdout.log",
+    "stderr_log":  "logs/phase4_producer_scratch.stderr.log",
+    "scratch_topic_deleted":  true
+}

@@ -1,0 +1,8 @@
+﻿{
+    "captured_at":  "2026-10-22T21:46:59.1204148+05:30",
+    "docker_desktop_running":  true,
+    "docker_desktop_process_count":  6,
+    "docker_version_exit_code":  0,
+    "server_section_present":  true,
+    "docker_version_output":  "Client:\r\n Version:           29.6.2\r\n API version:       1.55\r\n Go version:        go1.26.5\r\n Git commit:        dfc4efb\r\n Built:             Thu Jul 16 16:14:59 2026\r\n OS/Arch:           windows/amd64\r\n Context:           desktop-linux\r\n\r\nServer: Docker Desktop 4.85.0 (235549)\r\n Engine:\r\n  Version:          29.6.2\r\n  API version:      1.55 (minimum version 1.40)\r\n  Go version:       go1.26.5\r\n  Git commit:       3d80467\r\n  Built:            Thu Jul 16 16:12:20 2026\r\n  OS/Arch:          linux/amd64\r\n  Experimental:     false\r\n containerd:\r\n  Version:          v2.2.5\r\n  GitCommit:        e53c7c1516c3b2bff98eb76f1f4117477e6f4e66\r\n runc:\r\n  Version:          1.3.6\r\n  GitCommit:        v1.3.6-0-g491b69ba\r\n docker-init:\r\n  Version:          0.19.0\r\n  GitCommit:        de40ad0"
+}

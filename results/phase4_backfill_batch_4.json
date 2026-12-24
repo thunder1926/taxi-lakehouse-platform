@@ -1,0 +1,2357 @@
+{
+  "batch": 4,
+  "status": "passed",
+  "started_at_utc": "2026-11-15T08:45:35.612Z",
+  "partitions": [
+    {
+      "job": "partition_pipeline_job",
+      "partition": "2024-01-08",
+      "run_id": "e4bc890f-51b9-4127-b8a6-55711a19af2c",
+      "status": "SUCCESS",
+      "duration_seconds": 176.507,
+      "checks": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ],
+      "all_checks_passed": true,
+      "step_stats": [
+        {
+          "stepKey": "bronze__taxi_trips_raw",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "bronze__taxi_trips_raw_stream_lag_check",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "dbt_taxi_assets",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "silver__silver_trips_partition_reconciliation_check",
+          "status": "SUCCESS"
+        }
+      ],
+      "bronze_distinct_event_ids": 80034,
+      "silver_rows": 80028,
+      "quarantine_rows": 6,
+      "wall_duration_seconds": 177.788,
+      "rows_published": 80034,
+      "asset_metadata": [
+        {
+          "asset_key": "bronze/taxi_trips_raw",
+          "partition": "2024-01-08",
+          "metadata": {
+            "partition_key": "2024-01-08",
+            "configured_replay_rate_events_per_second": 4000.0,
+            "rows_published": 80034,
+            "producer_rate_rows_per_second": 833.537882320498,
+            "wait_time_seconds": 12.008,
+            "stream_caught_up": true,
+            "bronze_distinct_event_ids": 80034,
+            "expected_rows": 80034,
+            "path": null
+          }
+        },
+        {
+          "asset_key": "staging/trip_quality_rules",
+          "partition": "2024-01-08",
+          "metadata": {
+            "Execution Duration": 3.779152,
+            "unique_id": "model.phase3_taxi.trip_quality_rules",
+            "invocation_id": "28ae647e-f61c-4dca-9401-b46eba3369e7",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "staging/stg_trips",
+          "partition": "2024-01-08",
+          "metadata": {
+            "Execution Duration": 4.335793,
+            "unique_id": "model.phase3_taxi.stg_trips",
+            "invocation_id": "28ae647e-f61c-4dca-9401-b46eba3369e7",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips",
+          "partition": "2024-01-08",
+          "metadata": {
+            "Execution Duration": 3.113089,
+            "unique_id": "model.phase3_taxi.silver_trips",
+            "invocation_id": "28ae647e-f61c-4dca-9401-b46eba3369e7",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips_quarantine",
+          "partition": "2024-01-08",
+          "metadata": {
+            "Execution Duration": 1.046656,
+            "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+            "invocation_id": "28ae647e-f61c-4dca-9401-b46eba3369e7",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "gold/fact_trips",
+          "partition": "2024-01-08",
+          "metadata": {
+            "Execution Duration": 3.869827,
+            "unique_id": "model.phase3_taxi.fact_trips",
+            "invocation_id": "28ae647e-f61c-4dca-9401-b46eba3369e7",
+            "status": "success"
+          }
+        }
+      ],
+      "check_results": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ]
+    },
+    {
+      "job": "partition_pipeline_job",
+      "partition": "2024-01-07",
+      "run_id": "8b611de9-72e9-4f6e-95b5-b79b41dbc67f",
+      "status": "SUCCESS",
+      "duration_seconds": 161.265,
+      "checks": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ],
+      "all_checks_passed": true,
+      "step_stats": [
+        {
+          "stepKey": "bronze__taxi_trips_raw",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "bronze__taxi_trips_raw_stream_lag_check",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "dbt_taxi_assets",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "silver__silver_trips_partition_reconciliation_check",
+          "status": "SUCCESS"
+        }
+      ],
+      "bronze_distinct_event_ids": 67543,
+      "silver_rows": 67543,
+      "quarantine_rows": 0,
+      "wall_duration_seconds": 162.519,
+      "rows_published": 67543,
+      "asset_metadata": [
+        {
+          "asset_key": "bronze/taxi_trips_raw",
+          "partition": "2024-01-07",
+          "metadata": {
+            "partition_key": "2024-01-07",
+            "configured_replay_rate_events_per_second": 4000.0,
+            "rows_published": 67543,
+            "producer_rate_rows_per_second": 775.5676856329096,
+            "wait_time_seconds": 6.005,
+            "stream_caught_up": true,
+            "bronze_distinct_event_ids": 67543,
+            "expected_rows": 67543,
+            "path": null
+          }
+        },
+        {
+          "asset_key": "staging/trip_quality_rules",
+          "partition": "2024-01-07",
+          "metadata": {
+            "Execution Duration": 2.843462,
+            "unique_id": "model.phase3_taxi.trip_quality_rules",
+            "invocation_id": "bd916acd-2589-4206-bef3-ba1faa9f182e",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "staging/stg_trips",
+          "partition": "2024-01-07",
+          "metadata": {
+            "Execution Duration": 4.584305,
+            "unique_id": "model.phase3_taxi.stg_trips",
+            "invocation_id": "bd916acd-2589-4206-bef3-ba1faa9f182e",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips",
+          "partition": "2024-01-07",
+          "metadata": {
+            "Execution Duration": 3.016956,
+            "unique_id": "model.phase3_taxi.silver_trips",
+            "invocation_id": "bd916acd-2589-4206-bef3-ba1faa9f182e",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips_quarantine",
+          "partition": "2024-01-07",
+          "metadata": {
+            "Execution Duration": 0.932175,
+            "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+            "invocation_id": "bd916acd-2589-4206-bef3-ba1faa9f182e",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "gold/fact_trips",
+          "partition": "2024-01-07",
+          "metadata": {
+            "Execution Duration": 4.478738,
+            "unique_id": "model.phase3_taxi.fact_trips",
+            "invocation_id": "bd916acd-2589-4206-bef3-ba1faa9f182e",
+            "status": "success"
+          }
+        }
+      ],
+      "check_results": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ]
+    },
+    {
+      "job": "partition_pipeline_job",
+      "partition": "2024-01-06",
+      "run_id": "7ee5d41b-9133-4de7-a015-171b208c0abf",
+      "status": "SUCCESS",
+      "duration_seconds": 186.582,
+      "checks": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ],
+      "all_checks_passed": true,
+      "step_stats": [
+        {
+          "stepKey": "bronze__taxi_trips_raw",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "bronze__taxi_trips_raw_stream_lag_check",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "dbt_taxi_assets",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "silver__silver_trips_partition_reconciliation_check",
+          "status": "SUCCESS"
+        }
+      ],
+      "bronze_distinct_event_ids": 97117,
+      "silver_rows": 97114,
+      "quarantine_rows": 3,
+      "wall_duration_seconds": 187.958,
+      "rows_published": 97117,
+      "asset_metadata": [
+        {
+          "asset_key": "bronze/taxi_trips_raw",
+          "partition": "2024-01-06",
+          "metadata": {
+            "partition_key": "2024-01-06",
+            "configured_replay_rate_events_per_second": 4000.0,
+            "rows_published": 97117,
+            "producer_rate_rows_per_second": 868.2425727080168,
+            "wait_time_seconds": 12.006,
+            "stream_caught_up": true,
+            "bronze_distinct_event_ids": 97117,
+            "expected_rows": 97117,
+            "path": null
+          }
+        },
+        {
+          "asset_key": "staging/trip_quality_rules",
+          "partition": "2024-01-06",
+          "metadata": {
+            "Execution Duration": 3.900438,
+            "unique_id": "model.phase3_taxi.trip_quality_rules",
+            "invocation_id": "e3a11abf-43a1-438e-897c-abc7fb124471",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "staging/stg_trips",
+          "partition": "2024-01-06",
+          "metadata": {
+            "Execution Duration": 5.152536,
+            "unique_id": "model.phase3_taxi.stg_trips",
+            "invocation_id": "e3a11abf-43a1-438e-897c-abc7fb124471",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips",
+          "partition": "2024-01-06",
+          "metadata": {
+            "Execution Duration": 3.325843,
+            "unique_id": "model.phase3_taxi.silver_trips",
+            "invocation_id": "e3a11abf-43a1-438e-897c-abc7fb124471",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips_quarantine",
+          "partition": "2024-01-06",
+          "metadata": {
+            "Execution Duration": 1.397486,
+            "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+            "invocation_id": "e3a11abf-43a1-438e-897c-abc7fb124471",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "gold/fact_trips",
+          "partition": "2024-01-06",
+          "metadata": {
+            "Execution Duration": 4.3999,
+            "unique_id": "model.phase3_taxi.fact_trips",
+            "invocation_id": "e3a11abf-43a1-438e-897c-abc7fb124471",
+            "status": "success"
+          }
+        }
+      ],
+      "check_results": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ]
+    },
+    {
+      "job": "partition_pipeline_job",
+      "partition": "2024-01-05",
+      "run_id": "53788320-0a42-4645-a9ee-25de6a5eb641",
+      "status": "SUCCESS",
+      "duration_seconds": 201.723,
+      "checks": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ],
+      "all_checks_passed": true,
+      "step_stats": [
+        {
+          "stepKey": "bronze__taxi_trips_raw",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "dbt_taxi_assets",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "bronze__taxi_trips_raw_stream_lag_check",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "silver__silver_trips_partition_reconciliation_check",
+          "status": "SUCCESS"
+        }
+      ],
+      "bronze_distinct_event_ids": 103178,
+      "silver_rows": 103173,
+      "quarantine_rows": 5,
+      "wall_duration_seconds": 203.014,
+      "rows_published": 103178,
+      "asset_metadata": [
+        {
+          "asset_key": "bronze/taxi_trips_raw",
+          "partition": "2024-01-05",
+          "metadata": {
+            "partition_key": "2024-01-05",
+            "configured_replay_rate_events_per_second": 4000.0,
+            "rows_published": 103178,
+            "producer_rate_rows_per_second": 870.56545518102,
+            "wait_time_seconds": 14.01,
+            "stream_caught_up": true,
+            "bronze_distinct_event_ids": 103178,
+            "expected_rows": 103178,
+            "path": null
+          }
+        },
+        {
+          "asset_key": "staging/trip_quality_rules",
+          "partition": "2024-01-05",
+          "metadata": {
+            "Execution Duration": 5.052733,
+            "unique_id": "model.phase3_taxi.trip_quality_rules",
+            "invocation_id": "771f11f2-4e9b-4758-bf31-814027026010",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "staging/stg_trips",
+          "partition": "2024-01-05",
+          "metadata": {
+            "Execution Duration": 5.985456,
+            "unique_id": "model.phase3_taxi.stg_trips",
+            "invocation_id": "771f11f2-4e9b-4758-bf31-814027026010",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips",
+          "partition": "2024-01-05",
+          "metadata": {
+            "Execution Duration": 4.184944,
+            "unique_id": "model.phase3_taxi.silver_trips",
+            "invocation_id": "771f11f2-4e9b-4758-bf31-814027026010",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips_quarantine",
+          "partition": "2024-01-05",
+          "metadata": {
+            "Execution Duration": 1.187316,
+            "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+            "invocation_id": "771f11f2-4e9b-4758-bf31-814027026010",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "gold/fact_trips",
+          "partition": "2024-01-05",
+          "metadata": {
+            "Execution Duration": 4.351088,
+            "unique_id": "model.phase3_taxi.fact_trips",
+            "invocation_id": "771f11f2-4e9b-4758-bf31-814027026010",
+            "status": "success"
+          }
+        }
+      ],
+      "check_results": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ]
+    },
+    {
+      "job": "partition_pipeline_job",
+      "partition": "2024-01-04",
+      "run_id": "31250aab-cf12-4c17-a203-38e89c338e0a",
+      "status": "SUCCESS",
+      "duration_seconds": 186.434,
+      "checks": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ],
+      "all_checks_passed": true,
+      "step_stats": [
+        {
+          "stepKey": "bronze__taxi_trips_raw",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "bronze__taxi_trips_raw_stream_lag_check",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "dbt_taxi_assets",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "silver__silver_trips_partition_reconciliation_check",
+          "status": "SUCCESS"
+        }
+      ],
+      "bronze_distinct_event_ids": 102901,
+      "silver_rows": 102899,
+      "quarantine_rows": 2,
+      "wall_duration_seconds": 187.895,
+      "rows_published": 102901,
+      "asset_metadata": [
+        {
+          "asset_key": "bronze/taxi_trips_raw",
+          "partition": "2024-01-04",
+          "metadata": {
+            "partition_key": "2024-01-04",
+            "configured_replay_rate_events_per_second": 4000.0,
+            "rows_published": 102901,
+            "producer_rate_rows_per_second": 918.583049681152,
+            "wait_time_seconds": 10.005,
+            "stream_caught_up": true,
+            "bronze_distinct_event_ids": 102901,
+            "expected_rows": 102901,
+            "path": null
+          }
+        },
+        {
+          "asset_key": "staging/trip_quality_rules",
+          "partition": "2024-01-04",
+          "metadata": {
+            "Execution Duration": 3.879728,
+            "unique_id": "model.phase3_taxi.trip_quality_rules",
+            "invocation_id": "5a257318-69c1-4a1a-81c1-39481a0708bf",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "staging/stg_trips",
+          "partition": "2024-01-04",
+          "metadata": {
+            "Execution Duration": 5.040577,
+            "unique_id": "model.phase3_taxi.stg_trips",
+            "invocation_id": "5a257318-69c1-4a1a-81c1-39481a0708bf",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips",
+          "partition": "2024-01-04",
+          "metadata": {
+            "Execution Duration": 3.669862,
+            "unique_id": "model.phase3_taxi.silver_trips",
+            "invocation_id": "5a257318-69c1-4a1a-81c1-39481a0708bf",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips_quarantine",
+          "partition": "2024-01-04",
+          "metadata": {
+            "Execution Duration": 1.239604,
+            "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+            "invocation_id": "5a257318-69c1-4a1a-81c1-39481a0708bf",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "gold/fact_trips",
+          "partition": "2024-01-04",
+          "metadata": {
+            "Execution Duration": 4.382937,
+            "unique_id": "model.phase3_taxi.fact_trips",
+            "invocation_id": "5a257318-69c1-4a1a-81c1-39481a0708bf",
+            "status": "success"
+          }
+        }
+      ],
+      "check_results": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ]
+    },
+    {
+      "job": "partition_pipeline_job",
+      "partition": "2024-01-03",
+      "run_id": "c12a3e75-3612-490e-a4bd-08dc21322fbd",
+      "status": "SUCCESS",
+      "duration_seconds": 181.453,
+      "checks": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ],
+      "all_checks_passed": true,
+      "step_stats": [
+        {
+          "stepKey": "bronze__taxi_trips_raw",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "bronze__taxi_trips_raw_stream_lag_check",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "dbt_taxi_assets",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "silver__silver_trips_partition_reconciliation_check",
+          "status": "SUCCESS"
+        }
+      ],
+      "bronze_distinct_event_ids": 82427,
+      "silver_rows": 82422,
+      "quarantine_rows": 5,
+      "wall_duration_seconds": 182.649,
+      "rows_published": 82427,
+      "asset_metadata": [
+        {
+          "asset_key": "bronze/taxi_trips_raw",
+          "partition": "2024-01-03",
+          "metadata": {
+            "partition_key": "2024-01-03",
+            "configured_replay_rate_events_per_second": 4000.0,
+            "rows_published": 82427,
+            "producer_rate_rows_per_second": 843.0211395163068,
+            "wait_time_seconds": 14.01,
+            "stream_caught_up": true,
+            "bronze_distinct_event_ids": 82427,
+            "expected_rows": 82427,
+            "path": null
+          }
+        },
+        {
+          "asset_key": "staging/trip_quality_rules",
+          "partition": "2024-01-03",
+          "metadata": {
+            "Execution Duration": 3.641319,
+            "unique_id": "model.phase3_taxi.trip_quality_rules",
+            "invocation_id": "ae7b6164-87de-4183-ad6d-1c535c93b5ed",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "staging/stg_trips",
+          "partition": "2024-01-03",
+          "metadata": {
+            "Execution Duration": 5.754681,
+            "unique_id": "model.phase3_taxi.stg_trips",
+            "invocation_id": "ae7b6164-87de-4183-ad6d-1c535c93b5ed",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips",
+          "partition": "2024-01-03",
+          "metadata": {
+            "Execution Duration": 3.358254,
+            "unique_id": "model.phase3_taxi.silver_trips",
+            "invocation_id": "ae7b6164-87de-4183-ad6d-1c535c93b5ed",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips_quarantine",
+          "partition": "2024-01-03",
+          "metadata": {
+            "Execution Duration": 1.055596,
+            "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+            "invocation_id": "ae7b6164-87de-4183-ad6d-1c535c93b5ed",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "gold/fact_trips",
+          "partition": "2024-01-03",
+          "metadata": {
+            "Execution Duration": 4.3972,
+            "unique_id": "model.phase3_taxi.fact_trips",
+            "invocation_id": "ae7b6164-87de-4183-ad6d-1c535c93b5ed",
+            "status": "success"
+          }
+        }
+      ],
+      "check_results": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ]
+    },
+    {
+      "job": "partition_pipeline_job",
+      "partition": "2024-01-02",
+      "run_id": "ca273933-f5b1-49b4-886b-f0d05a265060",
+      "status": "SUCCESS",
+      "duration_seconds": 171.301,
+      "checks": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ],
+      "all_checks_passed": true,
+      "step_stats": [
+        {
+          "stepKey": "bronze__taxi_trips_raw",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "bronze__taxi_trips_raw_stream_lag_check",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "dbt_taxi_assets",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "silver__silver_trips_partition_reconciliation_check",
+          "status": "SUCCESS"
+        }
+      ],
+      "bronze_distinct_event_ids": 75519,
+      "silver_rows": 75512,
+      "quarantine_rows": 7,
+      "wall_duration_seconds": 172.472,
+      "rows_published": 75519,
+      "asset_metadata": [
+        {
+          "asset_key": "bronze/taxi_trips_raw",
+          "partition": "2024-01-02",
+          "metadata": {
+            "partition_key": "2024-01-02",
+            "configured_replay_rate_events_per_second": 4000.0,
+            "rows_published": 75519,
+            "producer_rate_rows_per_second": 829.0826440237831,
+            "wait_time_seconds": 10.006,
+            "stream_caught_up": true,
+            "bronze_distinct_event_ids": 75519,
+            "expected_rows": 75519,
+            "path": null
+          }
+        },
+        {
+          "asset_key": "staging/trip_quality_rules",
+          "partition": "2024-01-02",
+          "metadata": {
+            "Execution Duration": 4.189319,
+            "unique_id": "model.phase3_taxi.trip_quality_rules",
+            "invocation_id": "b1df8040-7ef7-4a87-ae03-5d8695b7efbf",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "staging/stg_trips",
+          "partition": "2024-01-02",
+          "metadata": {
+            "Execution Duration": 5.498761,
+            "unique_id": "model.phase3_taxi.stg_trips",
+            "invocation_id": "b1df8040-7ef7-4a87-ae03-5d8695b7efbf",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips",
+          "partition": "2024-01-02",
+          "metadata": {
+            "Execution Duration": 3.350374,
+            "unique_id": "model.phase3_taxi.silver_trips",
+            "invocation_id": "b1df8040-7ef7-4a87-ae03-5d8695b7efbf",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips_quarantine",
+          "partition": "2024-01-02",
+          "metadata": {
+            "Execution Duration": 1.079076,
+            "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+            "invocation_id": "b1df8040-7ef7-4a87-ae03-5d8695b7efbf",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "gold/fact_trips",
+          "partition": "2024-01-02",
+          "metadata": {
+            "Execution Duration": 4.634753,
+            "unique_id": "model.phase3_taxi.fact_trips",
+            "invocation_id": "b1df8040-7ef7-4a87-ae03-5d8695b7efbf",
+            "status": "success"
+          }
+        }
+      ],
+      "check_results": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ]
+    },
+    {
+      "job": "partition_pipeline_job",
+      "partition": "2024-01-01",
+      "run_id": "e763b04d-debd-4c05-9d4f-059e30570aa0",
+      "status": "SUCCESS",
+      "duration_seconds": 212.271,
+      "checks": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ],
+      "all_checks_passed": true,
+      "step_stats": [
+        {
+          "stepKey": "bronze__taxi_trips_raw",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "bronze__taxi_trips_raw_stream_lag_check",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "dbt_taxi_assets",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "silver__silver_trips_partition_reconciliation_check",
+          "status": "SUCCESS"
+        }
+      ],
+      "bronze_distinct_event_ids": 81013,
+      "silver_rows": 81010,
+      "quarantine_rows": 3,
+      "wall_duration_seconds": 213.489,
+      "rows_published": 81013,
+      "asset_metadata": [
+        {
+          "asset_key": "bronze/taxi_trips_raw",
+          "partition": "2024-01-01",
+          "metadata": {
+            "partition_key": "2024-01-01",
+            "configured_replay_rate_events_per_second": 4000.0,
+            "rows_published": 81013,
+            "producer_rate_rows_per_second": 626.742593437103,
+            "wait_time_seconds": 8.006,
+            "stream_caught_up": true,
+            "bronze_distinct_event_ids": 81013,
+            "expected_rows": 81013,
+            "path": null
+          }
+        },
+        {
+          "asset_key": "staging/trip_quality_rules",
+          "partition": "2024-01-01",
+          "metadata": {
+            "Execution Duration": 4.558003,
+            "unique_id": "model.phase3_taxi.trip_quality_rules",
+            "invocation_id": "cef9425b-5214-4764-a509-201e8ed26412",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "staging/stg_trips",
+          "partition": "2024-01-01",
+          "metadata": {
+            "Execution Duration": 4.803089,
+            "unique_id": "model.phase3_taxi.stg_trips",
+            "invocation_id": "cef9425b-5214-4764-a509-201e8ed26412",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips",
+          "partition": "2024-01-01",
+          "metadata": {
+            "Execution Duration": 4.217313,
+            "unique_id": "model.phase3_taxi.silver_trips",
+            "invocation_id": "cef9425b-5214-4764-a509-201e8ed26412",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "silver/silver_trips_quarantine",
+          "partition": "2024-01-01",
+          "metadata": {
+            "Execution Duration": 1.11046,
+            "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+            "invocation_id": "cef9425b-5214-4764-a509-201e8ed26412",
+            "status": "success"
+          }
+        },
+        {
+          "asset_key": "gold/fact_trips",
+          "partition": "2024-01-01",
+          "metadata": {
+            "Execution Duration": 4.654228,
+            "unique_id": "model.phase3_taxi.fact_trips",
+            "invocation_id": "cef9425b-5214-4764-a509-201e8ed26412",
+            "status": "success"
+          }
+        }
+      ],
+      "check_results": [
+        {
+          "name": "accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "not_null_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "partition_reconciliation_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "stream_lag_check",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_fact_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_silver_trips_quarantine_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_stg_trips_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        },
+        {
+          "name": "unique_trip_quality_rules_event_id",
+          "passed": true,
+          "severity": "ERROR"
+        }
+      ]
+    }
+  ],
+  "requested_partitions": [
+    "2024-01-08",
+    "2024-01-07",
+    "2024-01-06",
+    "2024-01-05",
+    "2024-01-04",
+    "2024-01-03",
+    "2024-01-02",
+    "2024-01-01"
+  ],
+  "vm_mem_total_bytes": 10430873600,
+  "finished_at_utc": "2026-11-15T09:10:24.536Z",
+  "memory_samples": 729,
+  "memory_sampler_errors": []
+}

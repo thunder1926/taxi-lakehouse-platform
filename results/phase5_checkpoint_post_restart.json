@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-28T14:59:10.2981007Z",
+  "volume": "de-platform_bronze-checkpoints",
+  "inspection": "read-only mount",
+  "owners": {
+    "top_level": "185:0",
+    "bronze": "185:0",
+    "offsets": "185:0",
+    "commits": "185:0",
+    "sources": "185:0",
+    "sources_partition": "185:0",
+    "offset_batch_279": "185:0",
+    "commit_batch_279": "185:0",
+    "source_file": "185:0"
+  },
+  "offset_batch": 279,
+  "commit_batch": 279,
+  "checkpoint_latest_offsets": [
+    {
+      "partition": 0,
+      "end_offset": 1014571
+    },
+    {
+      "partition": 1,
+      "end_offset": 1013823
+    },
+    {
+      "partition": 2,
+      "end_offset": 1013263
+    }
+  ],
+  "kafka_end_offsets": [
+    {
+      "partition": 0,
+      "end_offset": 1014571
+    },
+    {
+      "partition": 1,
+      "end_offset": 1013823
+    },
+    {
+      "partition": 2,
+      "end_offset": 1013263
+    }
+  ],
+  "lag_by_partition": [
+    {
+      "partition": 0,
+      "lag": 0
+    },
+    {
+      "partition": 1,
+      "lag": 0
+    },
+    {
+      "partition": 2,
+      "lag": 0
+    }
+  ],
+  "bronze_stream": {
+    "status": "running",
+    "restart_count": 0,
+    "started_at": "2026-11-28T14:51:21.035135473Z",
+    "spark_query_start_observed": true
+  },
+  "prior_owner_check": "results/phase5_checkpoint_ownership_check.json",
+  "prior_note": "No earlier record of numeric UID:GID 185:0."
+}

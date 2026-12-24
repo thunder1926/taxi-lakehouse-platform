@@ -1,0 +1,10 @@
+{
+  "command": [
+    "<local path redacted>",
+    "-m",
+    "pytest"
+  ],
+  "exit_code": 0,
+  "summary_line": "============================== 8 passed in 0.70s ==============================",
+  "output_file": "results/pytest.log"
+}

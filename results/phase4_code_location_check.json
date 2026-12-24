@@ -1,0 +1,231 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-14T07:10:04.644691+00:00",
+  "endpoint": "http://localhost:3000/graphql",
+  "location_name": "taxi_pipeline",
+  "load_status": "LOADED",
+  "location_type": "RepositoryLocation",
+  "has_load_errors": false,
+  "asset_keys_count": 18,
+  "asset_keys": [
+    "bronze/taxi_trips_raw",
+    "default/payment_type",
+    "default/rate_code",
+    "default/taxi_zone_lookup",
+    "gold/dim_date",
+    "gold/dim_payment_type",
+    "gold/dim_rate_code",
+    "gold/dim_zone",
+    "gold/fact_trips",
+    "gold/mart_daily_revenue_by_borough",
+    "gold/mart_hourly_demand_by_zone",
+    "gold/mart_top_pickup_zones_daily",
+    "silver/silver_trips",
+    "silver/silver_trips_quarantine",
+    "staging/stg_trips",
+    "staging/trip_quality_rules",
+    "taxi_zone_lookup_source",
+    "yellow_tripdata_source"
+  ],
+  "raw_response": {
+    "data": {
+      "workspaceOrError": {
+        "__typename": "Workspace",
+        "locationEntries": [
+          {
+            "name": "taxi_pipeline",
+            "loadStatus": "LOADED",
+            "locationOrLoadError": {
+              "__typename": "RepositoryLocation",
+              "repositories": [
+                {
+                  "name": "__repository__",
+                  "assetNodes": [
+                    {
+                      "assetKey": {
+                        "path": [
+                          "bronze",
+                          "taxi_trips_raw"
+                        ]
+                      },
+                      "description": "Replays a partition's TLC taxi trips to Kafka and waits for bronze streaming ingestion catch-up.",
+                      "isPartitioned": true
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "default",
+                          "payment_type"
+                        ]
+                      },
+                      "description": "dbt seed payment_type\n\n#### Raw SQL:\n```sql\n\n```",
+                      "isPartitioned": false
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "default",
+                          "rate_code"
+                        ]
+                      },
+                      "description": "dbt seed rate_code\n\n#### Raw SQL:\n```sql\n\n```",
+                      "isPartitioned": false
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "default",
+                          "taxi_zone_lookup"
+                        ]
+                      },
+                      "description": "dbt seed taxi_zone_lookup\n\n#### Raw SQL:\n```sql\n\n```",
+                      "isPartitioned": false
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "gold",
+                          "dim_date"
+                        ]
+                      },
+                      "description": "Daily calendar spine for the documented data period: 2024-01-01 through 2024-01-31 (derived from pickup_month_start / pickup_month_end vars in dbt_project.yml, 31 rows). The original Phase 3 implementation derived bounds from stg_trips.pickup_datetime and produced 7,703 rows spanning ~21 years because outlier rows with junk pickup dates (quarantined for pickup_outside_january_2024) were included before quarantine routing. Fixed in Phase 4.0d.\n\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='table', file_format='iceberg') }}\n\n    -- dim_date spine is bounded by the documented data period from dbt_project.yml vars\n    -- (pickup_month_start = 2024-01-01, pickup_month_end = 2024-02-01 exclusive).\n    -- The previous version derived bounds from stg_trips.pickup_datetime, which included\n    -- outlier rows whose pickup date was far outside January 2024 (quarantined for\n    -- pickup_outside_january_2024 but still present in stg_trips before quarantine routing).\n    -- That produced a ~21-year / 7,703-row spine. The correct spine is 31 rows: 2024-01-01\n    -- through 2024-01-31. See docs/DECISIONS.md, Phase 4 section, dim_date fix.\n    with date_spine as (\n        select explode(\n            sequence(\n                to_date('{{ var(\"pickup_month_start\") }}'),\n                date_sub(to_date('{{ var(\"pickup_month_end\") }}'), 1),\n                interval 1 day\n            )\n        ) as date_day\n    )\n    select\n        cast(date_format(date_day, 'yyyyMMdd') as int) as date_key,\n        date_day,\n        year(date_day) as year,\n        quarter(date_day) as quarter,\n        month(date_day) as month,\n        dayofmonth(date_day) as day_of_month,\n        dayofweek(date_day) as day_of_week,\n        date_format(date_day, 'EEEE') as day_name,\n        date_format(date_day, 'MMMM') as month_name,\n        case when dayofweek(date_day) in (1, 7) then true else false end as is_weekend\n    from date_spine\n```",
+                      "isPartitioned": false
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "gold",
+                          "dim_payment_type"
+                        ]
+                      },
+                      "description": "Payment type codes and official TLC descriptions.\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='table', file_format='iceberg') }}\n\n    select cast(payment_type as bigint) as payment_type_key, description\n    from {{ ref('payment_type') }}\n```",
+                      "isPartitioned": false
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "gold",
+                          "dim_rate_code"
+                        ]
+                      },
+                      "description": "Rate code values and official TLC descriptions.\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='table', file_format='iceberg') }}\n\n    select cast(rate_code as bigint) as rate_code_key, description\n    from {{ ref('rate_code') }}\n```",
+                      "isPartitioned": false
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "gold",
+                          "dim_zone"
+                        ]
+                      },
+                      "description": "TLC taxi zone lookup dimension.\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='table', file_format='iceberg') }}\n\n    select\n        cast(LocationID as int) as zone_id,\n        Borough as borough,\n        Zone as zone_name,\n        service_zone\n    from {{ ref('taxi_zone_lookup') }}\n```",
+                      "isPartitioned": false
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "gold",
+                          "fact_trips"
+                        ]
+                      },
+                      "description": "Valid trip fact table partitioned by pickup date and keyed by event_id.\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='incremental', incremental_strategy='merge', unique_key='event_id', file_format='iceberg', partition_by=['pickup_date']) }}\n\n    select\n        trips.event_id,\n        dates.date_key as pickup_date_key,\n        pickup_zone.zone_id as pickup_zone_key,\n        dropoff_zone.zone_id as dropoff_zone_key,\n        payment.payment_type_key,\n        rate.rate_code_key,\n        to_date(trips.pickup_datetime) as pickup_date,\n        trips.pickup_datetime,\n        trips.dropoff_datetime,\n        hour(trips.pickup_datetime) as pickup_hour,\n        trips.passenger_count,\n        trips.fare_amount,\n        trips.tip_amount,\n        trips.tolls_amount,\n        trips.total_amount,\n        trips.trip_distance,\n        (unix_timestamp(trips.dropoff_datetime) - unix_timestamp(trips.pickup_datetime)) / 60.0 as duration_minutes,\n        case when trips.fare_amount > 0 then trips.tip_amount / trips.fare_amount else cast(null as double) end as tip_pct,\n        trips.ingested_at\n    from {{ ref('silver_trips') }} trips\n    left join {{ ref('dim_date') }} dates on to_date(trips.pickup_datetime) = dates.date_day\n    left join {{ ref('dim_zone') }} pickup_zone on trips.pickup_location_id = pickup_zone.zone_id\n    left join {{ ref('dim_zone') }} dropoff_zone on trips.dropoff_location_id = dropoff_zone.zone_id\n    left join {{ ref('dim_payment_type') }} payment on trips.payment_type = payment.payment_type_key\n    left join {{ ref('dim_rate_code') }} rate on trips.rate_code = rate.rate_code_key\n    {% if is_incremental() %}\n      {% if var('window_start', none) and var('window_end', none) %}\n        {% if var('window_start') == 'outliers' %}\n          where (to_date(trips.pickup_datetime) < date '2024-01-01' or to_date(trips.pickup_datetime) > date '2024-01-31' or trips.pickup_datetime is null)\n        {% else %}\n          where to_date(trips.pickup_datetime) >= date '{{ var(\"window_start\") }}'\n            and to_date(trips.pickup_datetime) <= date '{{ var(\"window_end\") }}'\n        {% endif %}\n      {% else %}\n        where trips.ingested_at >= (select max(ingested_at) - interval 7 days from {{ this }})\n      {% endif %}\n    {% endif %}\n```",
+                      "isPartitioned": true
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "gold",
+                          "mart_daily_revenue_by_borough"
+                        ]
+                      },
+                      "description": "Daily trip counts and revenue measures grouped by pickup borough.\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='table', file_format='iceberg') }}\n\n    select\n        fact.pickup_date,\n        zone.borough,\n        count(*) as trip_count,\n        cast(sum(cast(fact.fare_amount as decimal(20, 2))) as decimal(30, 2)) as fare_revenue,\n        cast(sum(cast(fact.tip_amount as decimal(20, 2))) as decimal(30, 2)) as tip_revenue,\n        cast(sum(cast(fact.tolls_amount as decimal(20, 2))) as decimal(30, 2)) as toll_revenue,\n        cast(sum(cast(fact.total_amount as decimal(20, 2))) as decimal(30, 2)) as total_revenue\n    from {{ ref('fact_trips') }} fact\n    left join {{ ref('dim_zone') }} zone on fact.pickup_zone_key = zone.zone_id\n    group by fact.pickup_date, zone.borough\n```",
+                      "isPartitioned": false
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "gold",
+                          "mart_hourly_demand_by_zone"
+                        ]
+                      },
+                      "description": "Valid trip counts by date, pickup hour, and pickup taxi zone.\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='table', file_format='iceberg') }}\n\n    select\n        fact.pickup_date,\n        fact.pickup_hour,\n        fact.pickup_zone_key as zone_id,\n        zone.borough,\n        zone.zone_name,\n        count(*) as trip_count\n    from {{ ref('fact_trips') }} fact\n    left join {{ ref('dim_zone') }} zone on fact.pickup_zone_key = zone.zone_id\n    group by fact.pickup_date, fact.pickup_hour, fact.pickup_zone_key, zone.borough, zone.zone_name\n```",
+                      "isPartitioned": false
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "gold",
+                          "mart_top_pickup_zones_daily"
+                        ]
+                      },
+                      "description": "Ten highest-volume pickup zones per date, ordered by trip count then zone ID.\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='table', file_format='iceberg') }}\n\n    with daily as (\n        select\n            fact.pickup_date,\n            fact.pickup_zone_key as zone_id,\n            zone.borough,\n            zone.zone_name,\n            count(*) as trip_count\n        from {{ ref('fact_trips') }} fact\n        left join {{ ref('dim_zone') }} zone on fact.pickup_zone_key = zone.zone_id\n        group by fact.pickup_date, fact.pickup_zone_key, zone.borough, zone.zone_name\n    ), ranked as (\n        select *, row_number() over (partition by pickup_date order by trip_count desc, zone_id asc) as zone_rank\n        from daily\n    )\n    select pickup_date, zone_id, borough, zone_name, trip_count, zone_rank\n    from ranked where zone_rank <= 10\n```",
+                      "isPartitioned": false
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "silver",
+                          "silver_trips"
+                        ]
+                      },
+                      "description": "Valid deduplicated trip events; merge key is event_id.\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='incremental', incremental_strategy='merge', unique_key='event_id', file_format='iceberg') }}\n\n    select *\n    from {{ ref('stg_trips') }}\n    where size(rule_violations) = 0\n    {% if is_incremental() %}\n      {% if var('window_start', none) and var('window_end', none) %}\n        -- window vars provided: stg_trips already carries only the windowed rows to merge\n      {% else %}\n        and ingested_at >= (select max(ingested_at) - interval 7 days from {{ this }})\n      {% endif %}\n    {% endif %}\n```",
+                      "isPartitioned": true
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "silver",
+                          "silver_trips_quarantine"
+                        ]
+                      },
+                      "description": "Invalid deduplicated trip events, retaining original values and all violated rule codes.\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='incremental', incremental_strategy='merge', unique_key='event_id', file_format='iceberg') }}\n\n    select *\n    from {{ ref('stg_trips') }}\n    where size(rule_violations) > 0\n    {% if is_incremental() %}\n      {% if var('window_start', none) and var('window_end', none) %}\n        -- window vars provided: stg_trips already carries only the windowed rows to merge\n      {% else %}\n        and ingested_at >= (select max(ingested_at) - interval 7 days from {{ this }})\n      {% endif %}\n    {% endif %}\n```",
+                      "isPartitioned": true
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "staging",
+                          "stg_trips"
+                        ]
+                      },
+                      "description": "One deterministic row per Bronze event with normalized columns, original payload values, quarantine rule codes, and flag-only observations.\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='table', file_format='iceberg') }}\n\n    with ranked as (\n        select\n            *,\n            row_number() over (partition by event_id order by kafka_partition asc, kafka_offset asc) as _event_rank\n        from {{ source('bronze', 'taxi_trips_raw') }}\n        {% if var('window_start', none) and var('window_end', none) %}\n          {% if var('window_start') == 'outliers' %}\n            where (to_date(tpep_pickup_datetime) < date '2024-01-01' or to_date(tpep_pickup_datetime) > date '2024-01-31' or tpep_pickup_datetime is null)\n          {% else %}\n            where to_date(tpep_pickup_datetime) >= date '{{ var(\"window_start\") }}'\n              and to_date(tpep_pickup_datetime) <= date '{{ var(\"window_end\") }}'\n          {% endif %}\n        {% endif %}\n    ), deduplicated as (\n        select * from ranked where _event_rank = 1\n    ), typed as (\n        select\n            event_id,\n            cast(VendorID as int) as vendor_id,\n            cast(tpep_pickup_datetime as timestamp) as pickup_datetime,\n            cast(tpep_dropoff_datetime as timestamp) as dropoff_datetime,\n            cast(passenger_count as bigint) as passenger_count,\n            cast(trip_distance as double) as trip_distance,\n            coalesce(cast(RatecodeID as bigint), 99) as rate_code,\n            store_and_fwd_flag,\n            cast(PULocationID as int) as pickup_location_id,\n            cast(DOLocationID as int) as dropoff_location_id,\n            cast(payment_type as bigint) as payment_type,\n            cast(fare_amount as double) as fare_amount,\n            cast(extra as double) as extra,\n            cast(mta_tax as double) as mta_tax,\n            cast(tip_amount as double) as tip_amount,\n            cast(tolls_amount as double) as tolls_amount,\n            cast(improvement_surcharge as double) as improvement_surcharge,\n            cast(total_amount as double) as total_amount,\n            cast(congestion_surcharge as double) as congestion_surcharge,\n            cast(Airport_fee as double) as airport_fee,\n            cast(event_time as timestamp) as event_time,\n            schema_version,\n            kafka_topic,\n            kafka_partition,\n            kafka_offset,\n            kafka_timestamp,\n            ingested_at,\n            to_json(named_struct(\n                'VendorID', VendorID,\n                'tpep_pickup_datetime', tpep_pickup_datetime,\n                'tpep_dropoff_datetime', tpep_dropoff_datetime,\n                'passenger_count', passenger_count,\n                'trip_distance', trip_distance,\n                'RatecodeID', RatecodeID,\n                'store_and_fwd_flag', store_and_fwd_flag,\n                'PULocationID', PULocationID,\n                'DOLocationID', DOLocationID,\n                'payment_type', payment_type,\n                'fare_amount', fare_amount,\n                'extra', extra,\n                'mta_tax', mta_tax,\n                'tip_amount', tip_amount,\n                'tolls_amount', tolls_amount,\n                'improvement_surcharge', improvement_surcharge,\n                'total_amount', total_amount,\n                'congestion_surcharge', congestion_surcharge,\n                'Airport_fee', Airport_fee,\n                'event_id', event_id,\n                'event_time', event_time,\n                'schema_version', schema_version\n            )) as original_values_json\n        from deduplicated\n    ), located as (\n        select\n            trips.*,\n            pickup_zone.LocationID as matched_pickup_location_id,\n            dropoff_zone.LocationID as matched_dropoff_location_id\n        from typed trips\n        left join {{ ref('taxi_zone_lookup') }} pickup_zone\n            on trips.pickup_location_id = cast(pickup_zone.LocationID as int)\n        left join {{ ref('taxi_zone_lookup') }} dropoff_zone\n            on trips.dropoff_location_id = cast(dropoff_zone.LocationID as int)\n    )\n    select located.*, rules.rule_violations, rules.quality_flags\n    from located\n    inner join {{ ref('trip_quality_rules') }} rules using (event_id)\n```",
+                      "isPartitioned": true
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "staging",
+                          "trip_quality_rules"
+                        ]
+                      },
+                      "description": "Minimal per-event quality classification tested independently from the wide staged record.\n\n#### Raw SQL:\n```sql\n    {{ config(materialized='table', file_format='iceberg') }}\n\n    with ranked as (\n        select *, row_number() over (\n            partition by event_id order by kafka_partition asc, kafka_offset asc\n        ) as _event_rank\n        from {{ source('bronze', 'taxi_trips_raw') }}\n        {% if var('window_start', none) and var('window_end', none) %}\n          {% if var('window_start') == 'outliers' %}\n            where (to_date(tpep_pickup_datetime) < date '2024-01-01' or to_date(tpep_pickup_datetime) > date '2024-01-31' or tpep_pickup_datetime is null)\n          {% else %}\n            where to_date(tpep_pickup_datetime) >= date '{{ var(\"window_start\") }}'\n              and to_date(tpep_pickup_datetime) <= date '{{ var(\"window_end\") }}'\n          {% endif %}\n        {% endif %}\n    ), base as (\n        select\n            event_id,\n            to_timestamp(tpep_pickup_datetime) as pickup_datetime,\n            to_timestamp(tpep_dropoff_datetime) as dropoff_datetime,\n            cast(passenger_count as bigint) as passenger_count,\n            cast(trip_distance as double) as trip_distance,\n            cast(PULocationID as int) as pickup_location_id,\n            cast(DOLocationID as int) as dropoff_location_id,\n            cast(fare_amount as double) as fare_amount,\n            cast(total_amount as double) as total_amount,\n            cast(tip_amount as double) as tip_amount,\n            cast(tolls_amount as double) as tolls_amount\n        from ranked where _event_rank = 1\n    ), located as (\n        select trips.*,\n            pu.LocationID as matched_pickup_location_id,\n            do.LocationID as matched_dropoff_location_id\n        from base trips\n        left join {{ ref('taxi_zone_lookup') }} pu\n          on trips.pickup_location_id = cast(pu.LocationID as int)\n        left join {{ ref('taxi_zone_lookup') }} do\n          on trips.dropoff_location_id = cast(do.LocationID as int)\n    )\n    select\n        event_id,\n        filter(array(\n            case when pickup_datetime is null then 'null_pickup_datetime' end,\n            case when dropoff_datetime is null then 'null_dropoff_datetime' end,\n            case when pickup_datetime is not null and dropoff_datetime < pickup_datetime then 'dropoff_before_pickup' end,\n            case when pickup_datetime is not null and dropoff_datetime is not null\n                      and unix_timestamp(dropoff_datetime) - unix_timestamp(pickup_datetime) > {{ var('max_trip_duration_hours') }} * 3600\n                 then 'trip_duration_over_24h' end,\n            case when pickup_datetime is not null and\n                      (pickup_datetime < cast('{{ var(\"pickup_month_start\") }}' as timestamp)\n                       or pickup_datetime >= cast('{{ var(\"pickup_month_end\") }}' as timestamp))\n                 then 'pickup_outside_january_2024' end,\n            case when trip_distance < 0 then 'negative_trip_distance' end,\n            case when trip_distance > {{ var('absurd_trip_distance_miles') }} then 'absurd_trip_distance' end,\n            case when pickup_location_id is null or matched_pickup_location_id is null then 'null_or_missing_pickup_location' end,\n            case when dropoff_location_id is null or matched_dropoff_location_id is null then 'null_or_missing_dropoff_location' end\n        ), rule_code -> rule_code is not null) as rule_violations,\n        filter(array(\n            case when trip_distance = 0 then 'zero_trip_distance' end,\n            case when passenger_count is null or passenger_count = 0 then 'null_or_zero_passenger_count' end,\n            case when fare_amount < 0 then 'negative_fare_amount' end,\n            case when total_amount < 0 then 'negative_total_amount' end,\n            case when tip_amount < 0 then 'negative_tip_amount' end,\n            case when tolls_amount < 0 then 'negative_tolls_amount' end\n        ), flag_code -> flag_code is not null) as quality_flags\n    from located\n```",
+                      "isPartitioned": true
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "taxi_zone_lookup_source"
+                        ]
+                      },
+                      "description": "TLC Taxi Zone lookup CSV file",
+                      "isPartitioned": false
+                    },
+                    {
+                      "assetKey": {
+                        "path": [
+                          "yellow_tripdata_source"
+                        ]
+                      },
+                      "description": "Raw NYC TLC yellow trip Parquet file for January 2024",
+                      "isPartitioned": false
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

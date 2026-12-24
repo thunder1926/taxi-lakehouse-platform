@@ -1,0 +1,8 @@
+{
+  "status": "failed_before_ci_commands",
+  "attempt": 1,
+  "error": "cp: missing file operand",
+  "cause": "PowerShell Start-Process argument-list quoting for the temporary shell wrapper",
+  "ci_commands_started": false,
+  "repository_mount": "read-only"
+}

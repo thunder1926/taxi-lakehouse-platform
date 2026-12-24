@@ -1,0 +1,32 @@
+﻿{
+    "status":  "completed",
+    "captured_at_utc":  "2026-10-27T16:15:19.9225653Z",
+    "taxi_zone_seed_source":  "data/raw/taxi_zone_lookup.csv",
+    "taxi_zone_seed_path":  "dbt/seeds/taxi_zone_lookup.csv",
+    "taxi_zone_data_rows":  265,
+    "taxi_zone_columns":  [
+                              "LocationID",
+                              "Borough",
+                              "Zone",
+                              "service_zone"
+                          ],
+    "official_dictionary_url":  "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_yellow.pdf",
+    "payment_type_codes":  [
+                               0,
+                               1,
+                               2,
+                               3,
+                               4,
+                               5,
+                               6
+                           ],
+    "rate_code_values":  [
+                             1,
+                             2,
+                             3,
+                             4,
+                             5,
+                             6,
+                             99
+                         ]
+}

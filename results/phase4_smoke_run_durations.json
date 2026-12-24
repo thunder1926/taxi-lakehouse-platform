@@ -1,0 +1,29 @@
+{
+  "source": "Dagster retained run stats; phase4_asset_smoke.json has no duration fields",
+  "runs": [
+    {
+      "run_id": "8c080726-2ee3-43ae-aa4e-eff77c4a5794",
+      "status": "SUCCESS",
+      "start_time_unix": 1794640818.309042,
+      "end_time_unix": 1794641027.741987,
+      "duration_seconds": 209.433
+    },
+    {
+      "run_id": "4391f4fa-36b8-4888-b802-2bb356fce46d",
+      "status": "SUCCESS",
+      "start_time_unix": 1794641038.838632,
+      "end_time_unix": 1794641253.94383,
+      "duration_seconds": 215.105
+    },
+    {
+      "run_id": "854437e7-d8ea-4dfa-96d9-0e4788548a43",
+      "status": "SUCCESS",
+      "start_time_unix": 1794641264.502899,
+      "end_time_unix": 1794641381.079246,
+      "duration_seconds": 116.576
+    }
+  ],
+  "daily_mean_seconds": 212.269,
+  "outliers_seconds": 116.576,
+  "estimated_32_partition_seconds": 6697.0
+}

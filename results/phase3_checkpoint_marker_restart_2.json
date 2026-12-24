@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "run_number": 2,
+  "started_at_utc": "2026-11-02T16:24:39.3918826Z",
+  "shared_progress_file_used": false,
+  "restart_up_requested_at_utc": "2026-11-02T16:24:39.3918826Z",
+  "restart_driver_ready_at_utc": "2026-11-02T16:24:47.5829858Z",
+  "restart_startup_seconds": 8.191,
+  "kafka_end_offsets_before_marker": {
+    "2": 1021084,
+    "1": 1020983,
+    "0": 1022561
+  },
+  "marker_publish_started_at_utc": "2026-11-02T16:24:59Z",
+  "producer_result_file": "results/producer_20261102T162459_015253200.json",
+  "kafka_end_offsets_after_marker": {
+    "2": 1021084,
+    "1": 1020983,
+    "0": 1022562
+  },
+  "marker_kafka_coordinate": {
+    "partition": 0,
+    "topic": "taxi.trips.raw",
+    "offset": 1022561
+  },
+  "checkpoint_samples": [
+    {
+      "committed_batch": 66,
+      "sampled_at_utc": "2026-11-02T16:25:08.7241138Z",
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022560
+      }
+    },
+    {
+      "committed_batch": 66,
+      "sampled_at_utc": "2026-11-02T16:25:12.2592976Z",
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022560
+      }
+    },
+    {
+      "committed_batch": 66,
+      "sampled_at_utc": "2026-11-02T16:25:15.7004103Z",
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022560
+      }
+    },
+    {
+      "committed_batch": 66,
+      "sampled_at_utc": "2026-11-02T16:25:19.9838722Z",
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022560
+      }
+    },
+    {
+      "committed_batch": 66,
+      "sampled_at_utc": "2026-11-02T16:25:23.3534482Z",
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022561
+      }
+    },
+    {
+      "committed_batch": 66,
+      "sampled_at_utc": "2026-11-02T16:25:26.9025889Z",
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022561
+      }
+    },
+    {
+      "committed_batch": 66,
+      "sampled_at_utc": "2026-11-02T16:25:30.3010918Z",
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022561
+      }
+    },
+    {
+      "committed_batch": 66,
+      "sampled_at_utc": "2026-11-02T16:25:33.7830572Z",
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022562
+      }
+    }
+  ],
+  "latest_committed_batch": 66,
+  "checkpoint_reached_at_utc": "2026-11-02T16:25:33.7962958Z",
+  "seconds_from_marker_publish_to_checkpoint": 34.796,
+  "coordinate_check_result_file": "results/phase3_checkpoint_marker_coordinate_2.json",
+  "coordinate_check": {
+    "status": "passed",
+    "marker_kafka_coordinate": {
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 1022561
+    },
+    "bronze_rows_at_coordinate": 1,
+    "expected": 1
+  },
+  "evidence_note": "The direct restart preserved the named checkpoint volume; committed topic offsets reached the marker end offset, and the Spark scan found one Bronze row at the Kafka coordinate.",
+  "finished_at_utc": "2026-11-02T16:26:02Z"
+}

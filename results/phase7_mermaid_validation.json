@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "date": "2026-12-16",
+  "renderer_image": "minlag/mermaid-cli@sha256:88686872cab549f3c7e25d94e50c7564f2b1a9aaa448ad092913447fc8891786",
+  "diagrams": [
+    {
+      "source": "README.md",
+      "source_block": 1,
+      "render_exit_code": 0,
+      "rendered_bytes": 211431,
+      "diagram_sha256": "8dabe504147e2255a8fbe41e9b63d35d908e650420af1f62a9de55ddd019cff3"
+    },
+    {
+      "source": "docs/architecture.md",
+      "source_block": 1,
+      "render_exit_code": 0,
+      "rendered_bytes": 219900,
+      "diagram_sha256": "15877647ceb75649849297cd9a02cb3abeaed7f918fe50496028cbf04e33ee1a"
+    },
+    {
+      "source": "docs/architecture.md",
+      "source_block": 2,
+      "render_exit_code": 0,
+      "rendered_bytes": 202107,
+      "diagram_sha256": "8168c6de2d07c8a455d0344cc531517ff2c3a0d03a51590a3f14c2eb8633c286"
+    },
+    {
+      "source": "docs/architecture.md",
+      "source_block": 3,
+      "render_exit_code": 0,
+      "rendered_bytes": 202366,
+      "diagram_sha256": "caf7aebd81138a8e720d6c9c157b8c04bc04088cee8dbda6792d5118f793de08"
+    }
+  ],
+  "outputs_in_export": false
+}

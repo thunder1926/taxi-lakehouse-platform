@@ -1,0 +1,133 @@
+{
+  "status": "passed",
+  "container_image": "python:3.12",
+  "python": "3.12.16 (main, Dec  4 2026, 22:32:19) [GCC 14.2.0]",
+  "read_only_source_mount": {
+    "path_inside_container": "/workspace",
+    "host_export": "public-export directory; host path intentionally redacted",
+    "read_only": true
+  },
+  "dotenv": "A temporary copy of .env.example was present as .env in the mounted export during the CI run and removed afterwards.",
+  "commands": [
+    {
+      "label": "install",
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--disable-pip-version-check",
+        "-r",
+        "requirements-dev.txt"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 156.61,
+      "summary_line": null,
+      "output_log": "/artifacts/install.log"
+    },
+    {
+      "label": "ruff",
+      "command": [
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.179,
+      "summary_line": "All checks passed!",
+      "output_log": "/artifacts/ruff.log"
+    },
+    {
+      "label": "unit_tests",
+      "command": [
+        "/usr/local/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests",
+        "-m",
+        "not integration"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 2.111,
+      "summary_line": "50 passed, 24 deselected in 1.03s",
+      "output_log": "/artifacts/unit_tests.log"
+    },
+    {
+      "label": "dbt_parse",
+      "command": [
+        "dbt",
+        "parse",
+        "--project-dir",
+        "dbt",
+        "--profiles-dir",
+        "dbt",
+        "--target-path",
+        "/tmp/dbt-target"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 7.608,
+      "summary_line": null,
+      "output_log": "/artifacts/dbt_parse.log"
+    },
+    {
+      "command": "docker compose --env-file .env.example config -q",
+      "exit_code": 0,
+      "run_location": "host Docker CLI from export root",
+      "service_started": false,
+      "note": "The Python container did not include the Docker CLI. Compose config was validated on the host; no stack was started."
+    }
+  ],
+  "tests": {
+    "passed": 50,
+    "skipped": 0,
+    "deselected_integration": 24,
+    "integration_reason": "tests/test_dagster_assets.py is marked integration because it queries the live Dagster GraphQL endpoint (with a saved-result fallback)."
+  },
+  "dbt_parse_note": "dbt parse exited 0 with DBT_HOST set to spark-thrift; parse did not require a live Spark connection. It emitted dbt generic-test argument deprecation warnings.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "setup_failed",
+      "docker_exit_code": 125,
+      "compose_config_exit_code": 1,
+      "error": "OCI runtime could not mount .env into the read-only export: openat .env: read-only file system; Compose then reported export .env not found. Logs: logs/export_ci.stderr.log."
+    },
+    {
+      "attempt": 2,
+      "status": "failed",
+      "install_exit_code": 2,
+      "install_duration_seconds": 345.031,
+      "install_error": "pip ReadTimeoutError from files.pythonhosted.org while downloading pyarrow-25.0.0 (50.1 MB); commands after installation were unavailable. Compose config exit 0.",
+      "ruff_exit_code": 127,
+      "pytest_exit_code": 1,
+      "dbt_parse_exit_code": 127
+    },
+    {
+      "attempt": 3,
+      "status": "failed",
+      "install_exit_code": 0,
+      "ruff_exit_code": 1,
+      "ruff_error": "9 Ruff diagnostics from an export-only bare note line in scripts/run_phase2_restart_check.py; the line was removed.",
+      "pytest_exit_code": 0,
+      "pytest_summary": "50 passed, 24 deselected in 0.25s",
+      "dbt_parse_exit_code": 0,
+      "compose_config_exit_code": 0
+    },
+    {
+      "attempt": 4,
+      "status": "passed",
+      "repo_read_only_mount": true,
+      "dotenv_copy": true,
+      "ci_container_exit_code": 0,
+      "compose_config_exit_code": 0
+    }
+  ],
+  "output_logs": [
+    "logs/export_ci_artifacts/install.log",
+    "logs/export_ci_artifacts/ruff.log",
+    "logs/export_ci_artifacts/unit_tests.log",
+    "logs/export_ci_artifacts/dbt_parse.log"
+  ],
+  "summary": "Attempt 4 passed install, Ruff, non-integration pytest, dbt parse, and host Compose config. 50 tests passed, 24 integration tests were deselected, 0 skipped."
+}

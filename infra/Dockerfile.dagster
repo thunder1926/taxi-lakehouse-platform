@@ -1,0 +1,18 @@
+FROM python:3.12.8-slim@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0
+
+WORKDIR /dbt
+COPY dbt/requirements.lock /tmp/requirements.lock
+RUN python -m pip install --no-cache-dir --disable-pip-version-check -r /tmp/requirements.lock
+COPY infra/dbt_patches/sitecustomize.py /opt/dbt-patches/sitecustomize.py
+
+WORKDIR /opt/dagster/app
+COPY requirements-producer.txt /tmp/requirements-producer.txt
+COPY dagster/requirements.txt /tmp/dagster-requirements.txt
+RUN python -m pip install --no-cache-dir --disable-pip-version-check -r /tmp/dagster-requirements.txt -r /tmp/requirements-producer.txt
+
+ENV DAGSTER_HOME=/opt/dagster/dagster_home
+ENV PYTHONPATH=/workspace/src:/opt/dbt-patches
+
+WORKDIR /workspace
+
+ENTRYPOINT []

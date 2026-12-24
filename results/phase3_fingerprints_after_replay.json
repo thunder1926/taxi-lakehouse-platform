@@ -1,0 +1,118 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-02T16:06:23.581896+00:00",
+  "tables": {
+    "trip_quality_rules": {
+      "table": "staging.trip_quality_rules",
+      "key_columns": [
+        "event_id"
+      ],
+      "row_count": 2964624,
+      "key_hash_sum": "-10088176320273806404135",
+      "row_hash_sum": "-8079749646045904466850"
+    },
+    "stg_trips": {
+      "table": "staging.stg_trips",
+      "key_columns": [
+        "event_id"
+      ],
+      "row_count": 2964624,
+      "key_hash_sum": "-10088176320273806404135",
+      "row_hash_sum": "11212080655655642561988"
+    },
+    "silver_trips": {
+      "table": "silver.silver_trips",
+      "key_columns": [
+        "event_id"
+      ],
+      "row_count": 2964489,
+      "key_hash_sum": "-10213710830582253255113",
+      "row_hash_sum": "11231353701432104335476"
+    },
+    "silver_trips_quarantine": {
+      "table": "silver.silver_trips_quarantine",
+      "key_columns": [
+        "event_id"
+      ],
+      "row_count": 135,
+      "key_hash_sum": "125534510308446850978",
+      "row_hash_sum": "-19273045776461773488"
+    },
+    "dim_date": {
+      "table": "gold.dim_date",
+      "key_columns": [
+        "date_key"
+      ],
+      "row_count": 7703,
+      "key_hash_sum": "103520205320370072430",
+      "row_hash_sum": "20184775768745341409"
+    },
+    "dim_payment_type": {
+      "table": "gold.dim_payment_type",
+      "key_columns": [
+        "payment_type_key"
+      ],
+      "row_count": 7,
+      "key_hash_sum": "3041567685527529064",
+      "row_hash_sum": "13586952119340888093"
+    },
+    "dim_rate_code": {
+      "table": "gold.dim_rate_code",
+      "key_columns": [
+        "rate_code_key"
+      ],
+      "row_count": 7,
+      "key_hash_sum": "5341577314218204695",
+      "row_hash_sum": "-11649485214978168593"
+    },
+    "dim_zone": {
+      "table": "gold.dim_zone",
+      "key_columns": [
+        "zone_id"
+      ],
+      "row_count": 265,
+      "key_hash_sum": "-169798253341296219549",
+      "row_hash_sum": "81201437267624588933"
+    },
+    "fact_trips": {
+      "table": "gold.fact_trips",
+      "key_columns": [
+        "event_id"
+      ],
+      "row_count": 2964489,
+      "key_hash_sum": "-10213710830582253255113",
+      "row_hash_sum": "14678104352006166593205"
+    },
+    "mart_daily_revenue_by_borough": {
+      "table": "gold.mart_daily_revenue_by_borough",
+      "key_columns": [
+        "pickup_date",
+        "borough"
+      ],
+      "row_count": 245,
+      "key_hash_sum": "81185792118032192194",
+      "row_hash_sum": "-87064410002850733395"
+    },
+    "mart_hourly_demand_by_zone": {
+      "table": "gold.mart_hourly_demand_by_zone",
+      "key_columns": [
+        "pickup_date",
+        "pickup_hour",
+        "zone_id"
+      ],
+      "row_count": 77517,
+      "key_hash_sum": "-1899327863545596635841",
+      "row_hash_sum": "-1078461868708521105827"
+    },
+    "mart_top_pickup_zones_daily": {
+      "table": "gold.mart_top_pickup_zones_daily",
+      "key_columns": [
+        "pickup_date",
+        "zone_id"
+      ],
+      "row_count": 310,
+      "key_hash_sum": "82918725245826602190",
+      "row_hash_sum": "-9866529195604805354"
+    }
+  }
+}

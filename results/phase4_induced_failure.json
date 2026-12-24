@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "partition_key": "2024-01-15",
+  "sequence": [
+    {
+      "event": "launch tagged failure-injection dbt job",
+      "run_id": "c3f083b0-9ba4-47df-8160-6cfcfa94bb21",
+      "status": "SUCCESS",
+      "duration_seconds": 109.558,
+      "retry_events": [
+        {
+          "type": "ExecutionStepUpForRetryEvent",
+          "step_key": "dbt_taxi_assets",
+          "message": "Execution of step \"dbt_taxi_assets\" failed and has requested a retry in 5 seconds.",
+          "seconds_to_wait": 5.0
+        }
+      ],
+      "failure_hook_error_from_dagster_definitions": "RuntimeError: PHASE4_TEST_HOOK: induced one-time dbt failure for partition 2024-01-15",
+      "final_step_stats": [
+        {
+          "stepKey": "dbt_taxi_assets",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "silver__silver_trips_partition_reconciliation_check",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "event": "launch dbt-only rerun of failed partition without hook",
+      "run_id": "8ac19ff3-2b5a-4466-b60c-800559f13229",
+      "status": "SUCCESS",
+      "duration_seconds": 81.169,
+      "step_stats": [
+        {
+          "stepKey": "dbt_taxi_assets",
+          "status": "SUCCESS"
+        },
+        {
+          "stepKey": "silver__silver_trips_partition_reconciliation_check",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "event": "compare final six tables with baseline",
+      "result_path": "results/phase4_final_baseline_parity.json",
+      "all_identical": true
+    }
+  ],
+  "failed_step": "dbt_taxi_assets",
+  "retry_policy": "Dagster RetryPolicy(max_retries=2, delay=5)",
+  "retry_attempts_observed": 1,
+  "stack_restored_healthy": true,
+  "source_runs": [
+    "c3f083b0-9ba4-47df-8160-6cfcfa94bb21",
+    "8ac19ff3-2b5a-4466-b60c-800559f13229"
+  ],
+  "generated_at_utc": "2026-11-16T15:50:47.923808+00:00"
+}

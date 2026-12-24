@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "captured_at_utc": "2026-11-15T07:10:18.8757699Z",
+  "ui_http_status": 200,
+  "repository_location": "taxi_pipeline",
+  "load_status": "LOADED",
+  "location_type": "RepositoryLocation",
+  "asset_count": 18,
+  "dagster_code_runtime_versions": "3.12.8 2.2.15 25.0.0",
+  "queued_or_started_runs": 0,
+  "docker_mem_total_bytes": 10430873600
+}

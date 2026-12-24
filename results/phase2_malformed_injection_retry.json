@@ -1,0 +1,31 @@
+{
+  "status": "sent",
+  "test_inputs": "hand-made malformed messages",
+  "sent_at_unix": 1792770439.4763315,
+  "messages": [
+    {
+      "label": "invalid_json",
+      "topic": "taxi.trips.raw",
+      "partition": 1,
+      "offset": 132473
+    },
+    {
+      "label": "missing_required_field",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134457
+    },
+    {
+      "label": "wrong_type",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134458
+    },
+    {
+      "label": "empty_value",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134459
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "status": "passed",
+  "table": "phase1.bronze.taxi_trips_raw",
+  "expected_rows": 2964624,
+  "started_at_utc": "2026-11-07T07:58:58.152Z",
+  "observations": [
+    {
+      "at_utc": "2026-11-07T07:59:02.151Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-11-07T07:59:07.183Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-11-07T07:59:12.212Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-11-07T07:59:17.242Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-11-07T07:59:22.279Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-11-07T07:59:27.312Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-11-07T07:59:32.353Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-11-07T07:59:37.388Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-11-07T07:59:48.595Z",
+      "bronze_rows": 0,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T07:59:54.202Z",
+      "bronze_rows": 49999,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T07:59:59.442Z",
+      "bronze_rows": 99998,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:00:04.653Z",
+      "bronze_rows": 149997,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:00:09.938Z",
+      "bronze_rows": 149997,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:00:15.215Z",
+      "bronze_rows": 199996,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:00:20.617Z",
+      "bronze_rows": 199996,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:00:25.844Z",
+      "bronze_rows": 249995,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:00:31.130Z",
+      "bronze_rows": 249995,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:00:36.325Z",
+      "bronze_rows": 299994,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:00:41.682Z",
+      "bronze_rows": 299994,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:00:46.860Z",
+      "bronze_rows": 349993,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:00:52.262Z",
+      "bronze_rows": 349993,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:00:57.479Z",
+      "bronze_rows": 399991,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:01:02.765Z",
+      "bronze_rows": 399991,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:01:07.980Z",
+      "bronze_rows": 449990,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:01:13.333Z",
+      "bronze_rows": 449990,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:01:18.501Z",
+      "bronze_rows": 499988,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:01:23.745Z",
+      "bronze_rows": 549987,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:01:28.934Z",
+      "bronze_rows": 549987,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:01:34.133Z",
+      "bronze_rows": 599985,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:01:39.364Z",
+      "bronze_rows": 599985,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:01:44.547Z",
+      "bronze_rows": 649983,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:01:49.769Z",
+      "bronze_rows": 649983,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:01:54.939Z",
+      "bronze_rows": 699982,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:00.352Z",
+      "bronze_rows": 699982,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:06.818Z",
+      "bronze_rows": 699982,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:12.142Z",
+      "bronze_rows": 749980,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:17.325Z",
+      "bronze_rows": 799979,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:22.561Z",
+      "bronze_rows": 799979,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:27.716Z",
+      "bronze_rows": 849977,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:32.971Z",
+      "bronze_rows": 849977,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:38.128Z",
+      "bronze_rows": 899976,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:43.340Z",
+      "bronze_rows": 899976,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:48.514Z",
+      "bronze_rows": 949974,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:53.747Z",
+      "bronze_rows": 999973,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:02:58.920Z",
+      "bronze_rows": 999973,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:03:04.081Z",
+      "bronze_rows": 1049971,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:03:09.255Z",
+      "bronze_rows": 1049971,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:03:14.417Z",
+      "bronze_rows": 1099970,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:03:19.576Z",
+      "bronze_rows": 1099970,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:03:24.755Z",
+      "bronze_rows": 1149968,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:03:29.922Z",
+      "bronze_rows": 1149968,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:03:35.113Z",
+      "bronze_rows": 1199967,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:03:40.371Z",
+      "bronze_rows": 1199967,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:03:45.548Z",
+      "bronze_rows": 1249965,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:03:50.777Z",
+      "bronze_rows": 1249965,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:03:55.981Z",
+      "bronze_rows": 1299964,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:01.239Z",
+      "bronze_rows": 1299964,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:06.414Z",
+      "bronze_rows": 1349962,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:11.650Z",
+      "bronze_rows": 1349962,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:16.866Z",
+      "bronze_rows": 1399961,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:22.237Z",
+      "bronze_rows": 1399961,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:27.403Z",
+      "bronze_rows": 1449959,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:32.607Z",
+      "bronze_rows": 1449959,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:37.791Z",
+      "bronze_rows": 1499958,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:43.023Z",
+      "bronze_rows": 1499958,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:48.175Z",
+      "bronze_rows": 1549956,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:53.393Z",
+      "bronze_rows": 1549956,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:04:58.565Z",
+      "bronze_rows": 1599955,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:05:03.805Z",
+      "bronze_rows": 1649953,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:05:08.953Z",
+      "bronze_rows": 1649953,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:05:14.170Z",
+      "bronze_rows": 1699952,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:05:19.340Z",
+      "bronze_rows": 1699952,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:05:24.531Z",
+      "bronze_rows": 1749950,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:05:29.694Z",
+      "bronze_rows": 1749950,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:05:34.866Z",
+      "bronze_rows": 1799949,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:05:40.085Z",
+      "bronze_rows": 1799949,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:05:45.300Z",
+      "bronze_rows": 1849947,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:05:50.540Z",
+      "bronze_rows": 1849947,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:05:55.715Z",
+      "bronze_rows": 1899946,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:00.920Z",
+      "bronze_rows": 1899946,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:06.094Z",
+      "bronze_rows": 1949944,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:11.293Z",
+      "bronze_rows": 1949944,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:16.441Z",
+      "bronze_rows": 1999943,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:21.709Z",
+      "bronze_rows": 1999943,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:26.873Z",
+      "bronze_rows": 2049941,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:32.069Z",
+      "bronze_rows": 2049941,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:37.198Z",
+      "bronze_rows": 2099940,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:42.414Z",
+      "bronze_rows": 2099940,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:47.566Z",
+      "bronze_rows": 2149938,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:52.843Z",
+      "bronze_rows": 2149938,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:06:57.993Z",
+      "bronze_rows": 2199937,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:07:03.253Z",
+      "bronze_rows": 2199937,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:07:08.396Z",
+      "bronze_rows": 2249935,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:07:13.685Z",
+      "bronze_rows": 2249935,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:07:18.850Z",
+      "bronze_rows": 2299934,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:07:24.091Z",
+      "bronze_rows": 2299934,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:07:29.260Z",
+      "bronze_rows": 2349932,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:07:34.464Z",
+      "bronze_rows": 2399931,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:07:39.678Z",
+      "bronze_rows": 2399931,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:07:45.074Z",
+      "bronze_rows": 2399931,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:07:50.332Z",
+      "bronze_rows": 2449929,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:07:55.544Z",
+      "bronze_rows": 2499928,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:00.860Z",
+      "bronze_rows": 2499928,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:06.046Z",
+      "bronze_rows": 2549926,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:11.279Z",
+      "bronze_rows": 2549926,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:16.456Z",
+      "bronze_rows": 2599925,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:21.757Z",
+      "bronze_rows": 2599925,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:26.928Z",
+      "bronze_rows": 2649923,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:32.166Z",
+      "bronze_rows": 2649923,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:37.336Z",
+      "bronze_rows": 2699922,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:42.637Z",
+      "bronze_rows": 2699922,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:47.827Z",
+      "bronze_rows": 2749920,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:53.083Z",
+      "bronze_rows": 2749920,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:08:58.258Z",
+      "bronze_rows": 2799919,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:09:03.519Z",
+      "bronze_rows": 2799919,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:09:08.723Z",
+      "bronze_rows": 2849917,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:09:14.076Z",
+      "bronze_rows": 2849917,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:09:19.275Z",
+      "bronze_rows": 2899916,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:09:24.541Z",
+      "bronze_rows": 2899916,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:09:29.743Z",
+      "bronze_rows": 2949915,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-11-07T08:09:35.034Z",
+      "bronze_rows": 2964624,
+      "table_exists": true
+    }
+  ],
+  "count_sample_count": 113,
+  "elapsed_seconds": 636.920748052,
+  "finished_at_utc": "2026-11-07T08:09:35.034Z"
+}

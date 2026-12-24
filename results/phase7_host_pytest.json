@@ -1,0 +1,7 @@
+{
+  "python": "Python 3.14.6",
+  "command": "python -m pytest -q tests",
+  "exit_code": 0,
+  "summary_line": "74 passed in 2.80s",
+  "output": "........................................................................ [ 97%]\r\n..                                                                       [100%]\r\n74 passed in 2.80s\r\n"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "filter_start_utc": "2026-10-23T16:27:17.108Z",
+  "filter_end_utc": "2026-10-23T16:31:39.111Z",
+  "rows": 1000000,
+  "p50_seconds": 4.648161,
+  "p95_seconds": 9.593523,
+  "mean_seconds": 4.825304198958976,
+  "min_seconds": 0.106161,
+  "max_seconds": 10.476964
+}

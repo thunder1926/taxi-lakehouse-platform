@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "topics": [
+    "taxi.trips.raw"
+  ],
+  "scratch_topic_present": false,
+  "raw_topic_touched": false,
+  "note": "No topic was created or published to for the schema-evolution task."
+}

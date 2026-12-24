@@ -1,0 +1,41 @@
+{
+  "status": "diagnosed",
+  "messages": [
+    {
+      "label": "invalid_json",
+      "topic": "taxi.trips.raw",
+      "partition": 1,
+      "offset": 132472,
+      "observed_payload": "{not-json",
+      "kafka_timestamp_ms": 1792770166365,
+      "kafka_timestamp_type": 0
+    },
+    {
+      "label": "missing_required_field",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134454,
+      "observed_payload": "{\"schema_version\": 1}",
+      "kafka_timestamp_ms": 1792770166369,
+      "kafka_timestamp_type": 0
+    },
+    {
+      "label": "wrong_type",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134455,
+      "observed_payload": "{\"event_id\": \"wrong-type\", \"event_time\": \"2024-01-01T00:00:00\", \"schema_version\": \"one\"}",
+      "kafka_timestamp_ms": 1792770166373,
+      "kafka_timestamp_type": 0
+    },
+    {
+      "label": "empty_value",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134456,
+      "observed_payload": "",
+      "kafka_timestamp_ms": 1792770166377,
+      "kafka_timestamp_type": 0
+    }
+  ]
+}

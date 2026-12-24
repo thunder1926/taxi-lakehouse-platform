@@ -1,0 +1,6 @@
+{
+  "command": "docker compose --env-file .env.example config -q",
+  "exit_code": 0,
+  "compose_version": "5.6.1",
+  "output": null
+}

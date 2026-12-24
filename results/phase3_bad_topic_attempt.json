@@ -1,0 +1,15 @@
+﻿{
+    "status":  "invalid_in_progress_attempt",
+    "captured_at_utc":  "2026-10-27T16:13:40.3418090Z",
+    "topic_description":  "Topic: taxi.trips.raw\tTopicId: kaa9I1jnTZCV6g1GBxXpPg\tPartitionCount: 1\tReplicationFactor: 1\tConfigs: min.insync.replicas=1\n\tTopic: taxi.trips.raw\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1\tElr: \tLastKnownElr: ",
+    "topic_end_offsets":  [
+                              {
+                                  "partition":  0,
+                                  "end_offset":  289510
+                              }
+                          ],
+    "producer_container_state":  [
+                                     "478688fd33c2 Up 3 minutes de-platform-producer-run-decc05fed621"
+                                 ],
+    "reason":  "The producer ran while asynchronous topic deletion was pending, and the topic was auto-created with one partition instead of the required three. The stream was stopped, so these rows are not in Bronze."
+}

@@ -1,0 +1,28 @@
+{
+  "status": "sampled",
+  "sample_count": 69,
+  "sample_duration_seconds": 222.35189769999124,
+  "containers": [
+    {
+      "container": "de-platform-catalog-1",
+      "peak_current_bytes": 140404326,
+      "peak_sample": "133.9MiB / 768MiB"
+    },
+    {
+      "container": "de-platform-kafka-1",
+      "peak_current_bytes": 580806246,
+      "peak_sample": "553.9MiB / 1.5GiB"
+    },
+    {
+      "container": "de-platform-readiness-1",
+      "peak_current_bytes": 52806287,
+      "peak_sample": "50.36MiB / 512MiB"
+    },
+    {
+      "container": "de-platform-seaweedfs-1",
+      "peak_current_bytes": 146905497,
+      "peak_sample": "140.1MiB / 1.5GiB"
+    }
+  ],
+  "sampling_error": null
+}

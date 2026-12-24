@@ -1,0 +1,151 @@
+{
+  "status": "completed",
+  "bronze_row_count": 3014623,
+  "duplicate_coordinate_groups": 49999,
+  "extra_rows": 49999,
+  "by_partition": [
+    {
+      "kafka_partition": 0,
+      "duplicate_coordinate_count": 16679,
+      "extra_rows": 16679,
+      "first_duplicate_offset": 583753,
+      "last_duplicate_offset": 600431
+    },
+    {
+      "kafka_partition": 1,
+      "duplicate_coordinate_count": 16661,
+      "extra_rows": 16661,
+      "first_duplicate_offset": 583111,
+      "last_duplicate_offset": 599771
+    },
+    {
+      "kafka_partition": 2,
+      "duplicate_coordinate_count": 16659,
+      "extra_rows": 16659,
+      "first_duplicate_offset": 583086,
+      "last_duplicate_offset": 599744
+    }
+  ],
+  "samples": [
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583753,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583754,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583755,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583756,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583757,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583758,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583759,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583760,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583761,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583762,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583763,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583764,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583765,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583766,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583767,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583768,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583769,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583770,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583771,
+      "count": 2
+    },
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 583772,
+      "count": 2
+    }
+  ]
+}

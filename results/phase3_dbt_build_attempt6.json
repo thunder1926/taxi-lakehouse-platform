@@ -1,0 +1,634 @@
+﻿{
+    "status":  "failed",
+    "started_at_utc":  "2026-10-28T15:38:48.6336486Z",
+    "command":  "docker compose --profile transform run --rm dbt build --no-use-colors",
+    "thrift_start_output":  "\n Container de-platform-readiness-1 Running \n Container de-platform-spark-thrift-1 Running \n Container de-platform-seaweedfs-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n",
+    "thrift_start_exit_code":  0,
+    "dbt_build_exit_code":  1,
+    "dbt_output_tail":  [
+                            "      select cast(\u0027outside_january\u0027 as string)",
+                            "       as `event_id`, cast([\u0027pickup_outside_january_2024\u0027] as array\u003cstring\u003e)",
+                            "       as `rule_violations`",
+                            "      union all",
+                            "      select cast(\u0027negative_fare\u0027 as string)",
+                            "       as `event_id`, cast([\u0027negative_fare_amount\u0027] as array\u003cstring\u003e)",
+                            "       as `rule_violations`",
+                            "      union all",
+                            "      select cast(\u0027negative_total\u0027 as string)",
+                            "       as `event_id`, cast([\u0027negative_total_amount\u0027] as array\u003cstring\u003e)",
+                            "       as `rule_violations`",
+                            "      union all",
+                            "      select cast(\u0027negative_tip\u0027 as string)",
+                            "       as `event_id`, cast([\u0027negative_tip_amount\u0027] as array\u003cstring\u003e)",
+                            "       as `rule_violations`",
+                            "      union all",
+                            "      select cast(\u0027negative_tolls\u0027 as string)",
+                            "       as `event_id`, cast([\u0027negative_tolls_amount\u0027] as array\u003cstring\u003e)",
+                            "       as `rule_violations`",
+                            "      union all",
+                            "      select cast(\u0027nonpositive_distance\u0027 as string)",
+                            "       as `event_id`, cast([\u0027nonpositive_trip_distance\u0027] as array\u003cstring\u003e)",
+                            "       as `rule_violations`",
+                            "      union all",
+                            "      select cast(\u0027absurd_distance\u0027 as string)",
+                            "       as `event_id`, cast([\u0027absurd_trip_distance\u0027] as array\u003cstring\u003e)",
+                            "       as `rule_violations`",
+                            "      union all",
+                            "      select cast(\u0027zero_passengers\u0027 as string)",
+                            "       as `event_id`, cast([\u0027null_or_zero_passenger_count\u0027] as array\u003cstring\u003e)",
+                            "       as `rule_violations`",
+                            "      union all",
+                            "      select cast(\u0027missing_pickup_zone\u0027 as string)",
+                            "       as `event_id`, cast([\u0027null_or_missing_pickup_location\u0027] as array\u003cstring\u003e)",
+                            "       as `rule_violations`",
+                            "      union all",
+                            "      select cast(\u0027missing_dropoff_zone\u0027 as string)",
+                            "       as `event_id`, cast([\u0027null_or_missing_dropoff_location\u0027] as array\u003cstring\u003e)",
+                            "       as `rule_violations`",
+                            "        ) _dbt_internal_unit_test_expected",
+                            "      )",
+                            "      -- Union actual and expected results",
+                            "      select * from dbt_internal_unit_test_actual",
+                            "      union all",
+                            "      select * from dbt_internal_unit_test_expected",
+                            "      ",
+                            "      \tat org.apache.spark.sql.catalyst.parser.ParseException.withCommand(parsers.scala:257)",
+                            "      \tat org.apache.spark.sql.catalyst.parser.AbstractParser.parse(parsers.scala:98)",
+                            "      \tat org.apache.spark.sql.execution.SparkSqlParser.parse(SparkSqlParser.scala:54)",
+                            "      \tat org.apache.spark.sql.catalyst.parser.AbstractSqlParser.parsePlan(AbstractSqlParser.scala:68)",
+                            "      \tat org.apache.spark.sql.SparkSession.$anonfun$sql$5(SparkSession.scala:684)",
+                            "      \tat org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:138)",
+                            "      \tat org.apache.spark.sql.SparkSession.$anonfun$sql$4(SparkSession.scala:683)",
+                            "      \tat org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)",
+                            "      \tat org.apache.spark.sql.SparkSession.sql(SparkSession.scala:682)",
+                            "      \tat org.apache.spark.sql.SparkSession.sql(SparkSession.scala:713)",
+                            "      \tat org.apache.spark.sql.SparkSession.sql(SparkSession.scala:744)",
+                            "      \tat org.apache.spark.sql.SQLContext.sql(SQLContext.scala:651)",
+                            "      \tat org.apache.spark.sql.hive.thriftserver.SparkExecuteStatementOperation.org$apache$spark$sql$hive$thriftserver$SparkExecuteStatementOperation$$execute(SparkExecuteStatementOperation.scala:228)",
+                            "      \t... 16 more",
+                            "      ",
+                            "15:39:02  ",
+                            "15:39:02  Done. PASS=14 WARN=0 ERROR=1 SKIP=28 NO-OP=0 REUSED=0 TOTAL=43",
+                            "",
+                            " Container de-platform-spark-thrift-1 Running ",
+                            " Container de-platform-seaweedfs-1 Running ",
+                            " Container de-platform-readiness-1 Running ",
+                            " Container de-platform-catalog-1 Running ",
+                            " Container de-platform-kafka-1 Running ",
+                            " Container de-platform-s3-config-1 Starting ",
+                            " Container de-platform-s3-config-1 Started ",
+                            " Container de-platform-s3-config-1 Waiting ",
+                            " Container de-platform-s3-config-1 Exited ",
+                            " Container de-platform-readiness-1 Waiting ",
+                            " Container de-platform-readiness-1 Healthy ",
+                            " Container de-platform-dbt-run-108da564741b Creating ",
+                            " Container de-platform-dbt-run-108da564741b Created ",
+                            "WARNING:thrift.transport.sslcompat:using legacy validation callback",
+                            "",
+                            ""
+                        ],
+    "memory_sampler_state":  "Completed",
+    "memory_samples":  [
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:54.4121936Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "923.2MiB / 3GiB",
+                               "memory_limit":  "30.05%",
+                               "cpu_percent":  "0.21%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:54.4210475Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.48MiB / 512MiB",
+                               "memory_limit":  "7.52%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:54.4210475Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "223.1MiB / 768MiB",
+                               "memory_limit":  "29.05%",
+                               "cpu_percent":  "2.47%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:54.4210475Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "345.6MiB / 1.5GiB",
+                               "memory_limit":  "22.50%",
+                               "cpu_percent":  "0.27%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:54.4210475Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.019GiB / 1.5GiB",
+                               "memory_limit":  "67.91%",
+                               "cpu_percent":  "1.46%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:54.4210475Z",
+                               "container":  "de-platform-dbt-run-108da564741b",
+                               "memory_usage":  "87.62MiB / 1GiB",
+                               "memory_limit":  "8.56%",
+                               "cpu_percent":  "98.43%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:57.4008904Z",
+                               "container":  "de-platform-dbt-run-108da564741b",
+                               "memory_usage":  "126.8MiB / 1GiB",
+                               "memory_limit":  "12.38%",
+                               "cpu_percent":  "30.99%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:57.4014117Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "946.3MiB / 3GiB",
+                               "memory_limit":  "30.80%",
+                               "cpu_percent":  "151.59%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:57.4014117Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "39.16MiB / 512MiB",
+                               "memory_limit":  "7.65%",
+                               "cpu_percent":  "62.20%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:57.4014117Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "223.3MiB / 768MiB",
+                               "memory_limit":  "29.07%",
+                               "cpu_percent":  "12.13%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:57.4019370Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "351.6MiB / 1.5GiB",
+                               "memory_limit":  "22.89%",
+                               "cpu_percent":  "8.53%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:38:57.4019370Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.019GiB / 1.5GiB",
+                               "memory_limit":  "67.95%",
+                               "cpu_percent":  "1.39%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:00.6219414Z",
+                               "container":  "de-platform-dbt-run-108da564741b",
+                               "memory_usage":  "130MiB / 1GiB",
+                               "memory_limit":  "12.69%",
+                               "cpu_percent":  "13.36%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:00.6219414Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "969.9MiB / 3GiB",
+                               "memory_limit":  "31.57%",
+                               "cpu_percent":  "184.86%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:00.6240923Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.42MiB / 512MiB",
+                               "memory_limit":  "7.50%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:00.6246293Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "223.6MiB / 768MiB",
+                               "memory_limit":  "29.11%",
+                               "cpu_percent":  "5.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:00.6251666Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "354.6MiB / 1.5GiB",
+                               "memory_limit":  "23.09%",
+                               "cpu_percent":  "3.98%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:00.6251666Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.019GiB / 1.5GiB",
+                               "memory_limit":  "67.93%",
+                               "cpu_percent":  "1.02%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:03.6600571Z",
+                               "container":  "de-platform-dbt-run-108da564741b",
+                               "memory_usage":  "130.1MiB / 1GiB",
+                               "memory_limit":  "12.70%",
+                               "cpu_percent":  "2.03%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:03.6600571Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "1.006GiB / 3GiB",
+                               "memory_limit":  "33.52%",
+                               "cpu_percent":  "1.10%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:03.6600571Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "39.36MiB / 512MiB",
+                               "memory_limit":  "7.69%",
+                               "cpu_percent":  "23.89%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:03.6600571Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "223.2MiB / 768MiB",
+                               "memory_limit":  "29.06%",
+                               "cpu_percent":  "0.20%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:03.6600571Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "354.7MiB / 1.5GiB",
+                               "memory_limit":  "23.09%",
+                               "cpu_percent":  "0.66%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:03.6606349Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.02GiB / 1.5GiB",
+                               "memory_limit":  "67.98%",
+                               "cpu_percent":  "1.90%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:06.8635113Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "1.012GiB / 3GiB",
+                               "memory_limit":  "33.73%",
+                               "cpu_percent":  "3.18%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:06.8635113Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.43MiB / 512MiB",
+                               "memory_limit":  "7.51%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:06.8640213Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "225.6MiB / 768MiB",
+                               "memory_limit":  "29.37%",
+                               "cpu_percent":  "1.28%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:06.8640213Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "353.5MiB / 1.5GiB",
+                               "memory_limit":  "23.02%",
+                               "cpu_percent":  "0.70%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:39:06.8640213Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.019GiB / 1.5GiB",
+                               "memory_limit":  "67.93%",
+                               "cpu_percent":  "1.30%"
+                           }
+                       ],
+    "memory_sampler_errors":  [
+
+                              ],
+    "memory_summary":  {
+                           "sample_count":  29,
+                           "per_container_peaks":  [
+                                                       {
+                                                           "container":  "de-platform-spark-thrift-1",
+                                                           "sample_count":  5,
+                                                           "peak_bytes":  1086626726,
+                                                           "peak_usage":  "1.012GiB / 3GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:39:06.8635113Z",
+                                                           "memory_limit_percent_at_peak":  "33.73%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-readiness-1",
+                                                           "sample_count":  5,
+                                                           "peak_bytes":  41271951,
+                                                           "peak_usage":  "39.36MiB / 512MiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:39:03.6600571Z",
+                                                           "memory_limit_percent_at_peak":  "7.69%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-catalog-1",
+                                                           "sample_count":  5,
+                                                           "peak_bytes":  236558746,
+                                                           "peak_usage":  "225.6MiB / 768MiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:39:06.8640213Z",
+                                                           "memory_limit_percent_at_peak":  "29.37%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-seaweedfs-1",
+                                                           "sample_count":  5,
+                                                           "peak_bytes":  371929907,
+                                                           "peak_usage":  "354.7MiB / 1.5GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:39:03.6600571Z",
+                                                           "memory_limit_percent_at_peak":  "23.09%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-kafka-1",
+                                                           "sample_count":  5,
+                                                           "peak_bytes":  1095216660,
+                                                           "peak_usage":  "1.02GiB / 1.5GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:39:03.6606349Z",
+                                                           "memory_limit_percent_at_peak":  "67.98%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-dbt-run-108da564741b",
+                                                           "sample_count":  4,
+                                                           "peak_bytes":  136419738,
+                                                           "peak_usage":  "130.1MiB / 1GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:39:03.6600571Z",
+                                                           "memory_limit_percent_at_peak":  "12.70%"
+                                                       }
+                                                   ],
+                           "peak_container":  "de-platform-kafka-1",
+                           "peak_memory_bytes":  1095216660,
+                           "peak_memory_usage":  "1.02GiB / 1.5GiB",
+                           "sampling_errors":  [
+
+                                               ]
+                       },
+    "dbt_run_results_path":  "dbt/target/run_results.json",
+    "dbt_summary":  {
+                        "models":  11,
+                        "tests":  29,
+                        "generic_and_singular_tests":  28,
+                        "unit_tests":  1,
+                        "seeds":  3,
+                        "pass_count":  14,
+                        "fail_count":  1,
+                        "test_pass_count":  8,
+                        "test_fail_count":  1,
+                        "model_pass_count":  3,
+                        "model_fail_count":  0,
+                        "per_node_timing":  [
+                                                {
+                                                    "unique_id":  "seed.phase3_taxi.payment_type",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.40529918670654297,
+                                                    "message":  "INSERT 7"
+                                                },
+                                                {
+                                                    "unique_id":  "seed.phase3_taxi.rate_code",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.3187558650970459,
+                                                    "message":  "INSERT 7"
+                                                },
+                                                {
+                                                    "unique_id":  "seed.phase3_taxi.taxi_zone_lookup",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.5495924949645996,
+                                                    "message":  "INSERT 265"
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_payment_type",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.31565070152282715,
+                                                    "message":  "OK"
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_rate_code",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.2822558879852295,
+                                                    "message":  "OK"
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_zone",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.3018043041229248,
+                                                    "message":  "OK"
+                                                },
+                                                {
+                                                    "unique_id":  "unit_test.phase3_taxi.stg_trips.validity_rule_codes_from_labelled_fixtures",
+                                                    "status":  "error",
+                                                    "execution_time_seconds":  1.182072401046753,
+                                                    "message":  "Runtime Error in unit_test validity_rule_codes_from_labelled_fixtures (models/unit_tests.yml)\n  An error occurred during execution of unit test \u0027validity_rule_codes_from_labelled_fixtures\u0027. There may be an error in the unit test definition: check the data types.\n   Runtime Error\n    Database Error\n      org.apache.hive.service.cli.HiveSQLException: Error running query: [PARSE_SYNTAX_ERROR] org.apache.spark.sql.catalyst.parser.ParseException: \n      [PARSE_SYNTAX_ERROR] Syntax error at or near \u0027[\u0027.(line 567, pos 21)\n      \n      == SQL ==\n      /* {\"app\": \"dbt\", \"dbt_version\": \"1.12.6\", \"profile_name\": \"phase3_taxi\", \"target_name\": \"dev\", \"node_id\": \"unit_test.phase3_taxi.stg_trips.validity_rule_codes_from_labelled_fixtures\"} */\n      \n          -- Build actual result given inputs\n      with dbt_internal_unit_test_actual as (\n        select\n          `event_id`,`rule_violations`, \u0027actual\u0027 as `actual_or_expected`\n        from (\n          \n      \n      with  __dbt__cte__bronze__taxi_trips_raw as (\n      \n      -- Fixture for taxi_trips_raw\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027valid\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00271\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(null as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027null_pickup\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00272\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(null as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027null_dropoff\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00273\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 11:59:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027dropoff_before\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00274\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-16 12:01:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027duration_over_24h\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00275\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272023-12-31 23:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-01 00:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027outside_january\u0027 as string)\n       as `event_id`, cast(\u00272023-12-31 23:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00276\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u0027-1\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027negative_fare\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00277\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u0027-1\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027negative_total\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00278\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00270\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027nonpositive_distance\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00279\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00279999\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027absurd_distance\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002710\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00270\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027zero_passengers\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002711\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u0027999\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027missing_pickup_zone\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002712\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u0027999\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027missing_dropoff_zone\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002713\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u0027-1\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027negative_tip\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002714\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u0027-1\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027negative_tolls\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002715\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      ),  __dbt__cte__taxi_zone_lookup as (\n      \n      -- Fixture for taxi_zone_lookup\n      select cast(1 as bigint)\n       as `LocationID`, cast(\u0027Manhattan\u0027 as string)\n       as `Borough`, cast(\u0027TestPickup\u0027 as string)\n       as `Zone`, cast(\u0027Yellow\u0027 as string)\n       as `service_zone`\n      union all\n      select cast(2 as bigint)\n       as `LocationID`, cast(\u0027Queens\u0027 as string)\n       as `Borough`, cast(\u0027TestDropoff\u0027 as string)\n       as `Zone`, cast(\u0027Boro Zone\u0027 as string)\n       as `service_zone`\n      ), ranked as (\n          select\n              *,\n              row_number() over (partition by event_id order by kafka_partition asc, kafka_offset asc) as _event_rank\n          from __dbt__cte__bronze__taxi_trips_raw\n      ), deduplicated as (\n          select * from ranked where _event_rank = 1\n      ), typed as (\n          select\n              event_id,\n              cast(VendorID as int) as vendor_id,\n              cast(tpep_pickup_datetime as timestamp) as pickup_datetime,\n              cast(tpep_dropoff_datetime as timestamp) as dropoff_datetime,\n              cast(passenger_count as bigint) as passenger_count,\n              cast(trip_distance as double) as trip_distance,\n              coalesce(cast(RatecodeID as bigint), 99) as rate_code,\n              store_and_fwd_flag,\n              cast(PULocationID as int) as pickup_location_id,\n              cast(DOLocationID as int) as dropoff_location_id,\n              cast(payment_type as bigint) as payment_type,\n              cast(fare_amount as double) as fare_amount,\n              cast(extra as double) as extra,\n              cast(mta_tax as double) as mta_tax,\n              cast(tip_amount as double) as tip_amount,\n              cast(tolls_amount as double) as tolls_amount,\n              cast(improvement_surcharge as double) as improvement_surcharge,\n              cast(total_amount as double) as total_amount,\n              cast(congestion_surcharge as double) as congestion_surcharge,\n              cast(Airport_fee as double) as airport_fee,\n              cast(event_time as timestamp) as event_time,\n              schema_version,\n              kafka_topic,\n              kafka_partition,\n              kafka_offset,\n              kafka_timestamp,\n              ingested_at,\n              to_json(named_struct(\n                  \u0027VendorID\u0027, VendorID,\n                  \u0027tpep_pickup_datetime\u0027, tpep_pickup_datetime,\n                  \u0027tpep_dropoff_datetime\u0027, tpep_dropoff_datetime,\n                  \u0027passenger_count\u0027, passenger_count,\n                  \u0027trip_distance\u0027, trip_distance,\n                  \u0027RatecodeID\u0027, RatecodeID,\n                  \u0027store_and_fwd_flag\u0027, store_and_fwd_flag,\n                  \u0027PULocationID\u0027, PULocationID,\n                  \u0027DOLocationID\u0027, DOLocationID,\n                  \u0027payment_type\u0027, payment_type,\n                  \u0027fare_amount\u0027, fare_amount,\n                  \u0027extra\u0027, extra,\n                  \u0027mta_tax\u0027, mta_tax,\n                  \u0027tip_amount\u0027, tip_amount,\n                  \u0027tolls_amount\u0027, tolls_amount,\n                  \u0027improvement_surcharge\u0027, improvement_surcharge,\n                  \u0027total_amount\u0027, total_amount,\n                  \u0027congestion_surcharge\u0027, congestion_surcharge,\n                  \u0027Airport_fee\u0027, Airport_fee,\n                  \u0027event_id\u0027, event_id,\n                  \u0027event_time\u0027, event_time,\n                  \u0027schema_version\u0027, schema_version\n              )) as original_values_json\n          from deduplicated\n      ), located as (\n          select\n              trips.*,\n              pickup_zone.LocationID as matched_pickup_location_id,\n              dropoff_zone.LocationID as matched_dropoff_location_id\n          from typed trips\n          left join __dbt__cte__taxi_zone_lookup pickup_zone\n              on trips.pickup_location_id = cast(pickup_zone.LocationID as int)\n          left join __dbt__cte__taxi_zone_lookup dropoff_zone\n              on trips.dropoff_location_id = cast(dropoff_zone.LocationID as int)\n      ), evaluated as (\n          select\n              *,\n              filter(array(\n                  case when pickup_datetime is null then \u0027null_pickup_datetime\u0027 end,\n                  case when dropoff_datetime is null then \u0027null_dropoff_datetime\u0027 end,\n                  case when pickup_datetime is not null and dropoff_datetime \u003c pickup_datetime then \u0027dropoff_before_pickup\u0027 end,\n                  case when pickup_datetime is not null and dropoff_datetime is not null\n                            and unix_timestamp(dropoff_datetime) - unix_timestamp(pickup_datetime) \u003e 24 * 3600\n                       then \u0027trip_duration_over_24h\u0027 end,\n                  case when pickup_datetime is not null and\n                            (pickup_datetime \u003c cast(\u00272024-01-01 00:00:00\u0027 as timestamp)\n                             or pickup_datetime \u003e= cast(\u00272024-02-01 00:00:00\u0027 as timestamp))\n                       then \u0027pickup_outside_january_2024\u0027 end,\n                  case when fare_amount \u003c 0 then \u0027negative_fare_amount\u0027 end,\n                  case when total_amount \u003c 0 then \u0027negative_total_amount\u0027 end,\n                  case when tip_amount \u003c 0 then \u0027negative_tip_amount\u0027 end,\n                  case when tolls_amount \u003c 0 then \u0027negative_tolls_amount\u0027 end,\n                  case when trip_distance \u003c= 0 then \u0027nonpositive_trip_distance\u0027 end,\n                  case when trip_distance \u003e 117 then \u0027absurd_trip_distance\u0027 end,\n                  case when passenger_count is null or passenger_count = 0 then \u0027null_or_zero_passenger_count\u0027 end,\n                  case when pickup_location_id is null or matched_pickup_location_id is null then \u0027null_or_missing_pickup_location\u0027 end,\n                  case when dropoff_location_id is null or matched_dropoff_location_id is null then \u0027null_or_missing_dropoff_location\u0027 end\n              ), rule_code -\u003e rule_code is not null) as rule_violations\n          from located\n      )\n      select * from evaluated\n        ) _dbt_internal_unit_test_actual\n      ),\n      -- Build expected result\n      dbt_internal_unit_test_expected as (\n        select\n          `event_id`, `rule_violations`, \u0027expected\u0027 as `actual_or_expected`\n        from (\n          select cast(\u0027valid\u0027 as string)\n       as `event_id`, cast([] as array\u003cstring\u003e)\n      ---------------------^^^\n       as `rule_violations`\n      union all\n      select cast(\u0027null_pickup\u0027 as string)\n       as `event_id`, cast([\u0027null_pickup_datetime\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027null_dropoff\u0027 as string)\n       as `event_id`, cast([\u0027null_dropoff_datetime\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027dropoff_before\u0027 as string)\n       as `event_id`, cast([\u0027dropoff_before_pickup\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027duration_over_24h\u0027 as string)\n       as `event_id`, cast([\u0027trip_duration_over_24h\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027outside_january\u0027 as string)\n       as `event_id`, cast([\u0027pickup_outside_january_2024\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027negative_fare\u0027 as string)\n       as `event_id`, cast([\u0027negative_fare_amount\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027negative_total\u0027 as string)\n       as `event_id`, cast([\u0027negative_total_amount\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027negative_tip\u0027 as string)\n       as `event_id`, cast([\u0027negative_tip_amount\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027negative_tolls\u0027 as string)\n       as `event_id`, cast([\u0027negative_tolls_amount\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027nonpositive_distance\u0027 as string)\n       as `event_id`, cast([\u0027nonpositive_trip_distance\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027absurd_distance\u0027 as string)\n       as `event_id`, cast([\u0027absurd_trip_distance\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027zero_passengers\u0027 as string)\n       as `event_id`, cast([\u0027null_or_zero_passenger_count\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027missing_pickup_zone\u0027 as string)\n       as `event_id`, cast([\u0027null_or_missing_pickup_location\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027missing_dropoff_zone\u0027 as string)\n       as `event_id`, cast([\u0027null_or_missing_dropoff_location\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n        ) _dbt_internal_unit_test_expected\n      )\n      -- Union actual and expected results\n      select * from dbt_internal_unit_test_actual\n      union all\n      select * from dbt_internal_unit_test_expected\n      \n      \tat org.apache.spark.sql.hive.thriftserver.HiveThriftServerErrors$.runningQueryError(HiveThriftServerErrors.scala:43)\n      \tat org.apache.spark.sql.hive.thriftserver.SparkExecuteStatementOperation.org$apache$spark$sql$hive$thriftserver$SparkExecuteStatementOperation$$execute(SparkExecuteStatementOperation.scala:263)\n      \tat org.apache.spark.sql.hive.thriftserver.SparkExecuteStatementOperation$$anon$2$$anon$3.$anonfun$run$2(SparkExecuteStatementOperation.scala:167)\n      \tat scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)\n      \tat org.apache.spark.sql.hive.thriftserver.SparkOperation.withLocalProperties(SparkOperation.scala:79)\n      \tat org.apache.spark.sql.hive.thriftserver.SparkOperation.withLocalProperties$(SparkOperation.scala:63)\n      \tat org.apache.spark.sql.hive.thriftserver.SparkExecuteStatementOperation.withLocalProperties(SparkExecuteStatementOperation.scala:41)\n      \tat org.apache.spark.sql.hive.thriftserver.SparkExecuteStatementOperation$$anon$2$$anon$3.run(SparkExecuteStatementOperation.scala:167)\n      \tat org.apache.spark.sql.hive.thriftserver.SparkExecuteStatementOperation$$anon$2$$anon$3.run(SparkExecuteStatementOperation.scala:162)\n      \tat java.base/java.security.AccessController.doPrivileged(Native Method)\n      \tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n      \tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1878)\n      \tat org.apache.spark.sql.hive.thriftserver.SparkExecuteStatementOperation$$anon$2.run(SparkExecuteStatementOperation.scala:176)\n      \tat java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)\n      \tat java.base/java.util.concurrent.FutureTask.run(Unknown Source)\n      \tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)\n      \tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)\n      \tat java.base/java.lang.Thread.run(Unknown Source)\n      Caused by: org.apache.spark.sql.catalyst.parser.ParseException: \n      [PARSE_SYNTAX_ERROR] Syntax error at or near \u0027[\u0027.(line 567, pos 21)\n      \n      == SQL ==\n      /* {\"app\": \"dbt\", \"dbt_version\": \"1.12.6\", \"profile_name\": \"phase3_taxi\", \"target_name\": \"dev\", \"node_id\": \"unit_test.phase3_taxi.stg_trips.validity_rule_codes_from_labelled_fixtures\"} */\n      \n          -- Build actual result given inputs\n      with dbt_internal_unit_test_actual as (\n        select\n          `event_id`,`rule_violations`, \u0027actual\u0027 as `actual_or_expected`\n        from (\n          \n      \n      with  __dbt__cte__bronze__taxi_trips_raw as (\n      \n      -- Fixture for taxi_trips_raw\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027valid\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00271\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(null as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027null_pickup\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00272\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(null as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027null_dropoff\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00273\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 11:59:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027dropoff_before\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00274\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-16 12:01:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027duration_over_24h\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00275\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272023-12-31 23:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-01 00:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027outside_january\u0027 as string)\n       as `event_id`, cast(\u00272023-12-31 23:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00276\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u0027-1\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027negative_fare\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00277\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u0027-1\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027negative_total\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00278\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00270\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027nonpositive_distance\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u00279\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00279999\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027absurd_distance\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002710\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00270\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027zero_passengers\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002711\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u0027999\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027missing_pickup_zone\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002712\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u0027999\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027missing_dropoff_zone\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002713\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u0027-1\u0027 as double)\n       as `tip_amount`, cast(\u00270\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027negative_tip\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002714\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      union all\n      select cast(\u00271\u0027 as int)\n       as `VendorID`, cast(\u00272024-01-15 12:00:00\u0027 as string)\n       as `tpep_pickup_datetime`, cast(\u00272024-01-15 13:00:00\u0027 as string)\n       as `tpep_dropoff_datetime`, cast(\u00271\u0027 as bigint)\n       as `passenger_count`, cast(\u00272\u0027 as double)\n       as `trip_distance`, cast(\u00271\u0027 as bigint)\n       as `RatecodeID`, cast(\u0027N\u0027 as string)\n       as `store_and_fwd_flag`, cast(\u00271\u0027 as int)\n       as `PULocationID`, cast(\u00272\u0027 as int)\n       as `DOLocationID`, cast(\u00271\u0027 as bigint)\n       as `payment_type`, cast(\u002710\u0027 as double)\n       as `fare_amount`, cast(\u00270\u0027 as double)\n       as `extra`, cast(\u00270.5\u0027 as double)\n       as `mta_tax`, cast(\u00272\u0027 as double)\n       as `tip_amount`, cast(\u0027-1\u0027 as double)\n       as `tolls_amount`, cast(\u00270.3\u0027 as double)\n       as `improvement_surcharge`, cast(\u002712.8\u0027 as double)\n       as `total_amount`, cast(\u00270\u0027 as double)\n       as `congestion_surcharge`, cast(\u00270\u0027 as double)\n       as `Airport_fee`, cast(\u0027negative_tolls\u0027 as string)\n       as `event_id`, cast(\u00272024-01-15 12:00:00\u0027 as timestamp)\n       as `event_time`, cast(\u00271\u0027 as int)\n       as `schema_version`, cast(\u0027taxi.trips.raw\u0027 as string)\n       as `kafka_topic`, cast(\u00270\u0027 as int)\n       as `kafka_partition`, cast(\u002715\u0027 as bigint)\n       as `kafka_offset`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `kafka_timestamp`, cast(\u00272024-01-15 13:01:00\u0027 as timestamp)\n       as `ingested_at`\n      ),  __dbt__cte__taxi_zone_lookup as (\n      \n      -- Fixture for taxi_zone_lookup\n      select cast(1 as bigint)\n       as `LocationID`, cast(\u0027Manhattan\u0027 as string)\n       as `Borough`, cast(\u0027TestPickup\u0027 as string)\n       as `Zone`, cast(\u0027Yellow\u0027 as string)\n       as `service_zone`\n      union all\n      select cast(2 as bigint)\n       as `LocationID`, cast(\u0027Queens\u0027 as string)\n       as `Borough`, cast(\u0027TestDropoff\u0027 as string)\n       as `Zone`, cast(\u0027Boro Zone\u0027 as string)\n       as `service_zone`\n      ), ranked as (\n          select\n              *,\n              row_number() over (partition by event_id order by kafka_partition asc, kafka_offset asc) as _event_rank\n          from __dbt__cte__bronze__taxi_trips_raw\n      ), deduplicated as (\n          select * from ranked where _event_rank = 1\n      ), typed as (\n          select\n              event_id,\n              cast(VendorID as int) as vendor_id,\n              cast(tpep_pickup_datetime as timestamp) as pickup_datetime,\n              cast(tpep_dropoff_datetime as timestamp) as dropoff_datetime,\n              cast(passenger_count as bigint) as passenger_count,\n              cast(trip_distance as double) as trip_distance,\n              coalesce(cast(RatecodeID as bigint), 99) as rate_code,\n              store_and_fwd_flag,\n              cast(PULocationID as int) as pickup_location_id,\n              cast(DOLocationID as int) as dropoff_location_id,\n              cast(payment_type as bigint) as payment_type,\n              cast(fare_amount as double) as fare_amount,\n              cast(extra as double) as extra,\n              cast(mta_tax as double) as mta_tax,\n              cast(tip_amount as double) as tip_amount,\n              cast(tolls_amount as double) as tolls_amount,\n              cast(improvement_surcharge as double) as improvement_surcharge,\n              cast(total_amount as double) as total_amount,\n              cast(congestion_surcharge as double) as congestion_surcharge,\n              cast(Airport_fee as double) as airport_fee,\n              cast(event_time as timestamp) as event_time,\n              schema_version,\n              kafka_topic,\n              kafka_partition,\n              kafka_offset,\n              kafka_timestamp,\n              ingested_at,\n              to_json(named_struct(\n                  \u0027VendorID\u0027, VendorID,\n                  \u0027tpep_pickup_datetime\u0027, tpep_pickup_datetime,\n                  \u0027tpep_dropoff_datetime\u0027, tpep_dropoff_datetime,\n                  \u0027passenger_count\u0027, passenger_count,\n                  \u0027trip_distance\u0027, trip_distance,\n                  \u0027RatecodeID\u0027, RatecodeID,\n                  \u0027store_and_fwd_flag\u0027, store_and_fwd_flag,\n                  \u0027PULocationID\u0027, PULocationID,\n                  \u0027DOLocationID\u0027, DOLocationID,\n                  \u0027payment_type\u0027, payment_type,\n                  \u0027fare_amount\u0027, fare_amount,\n                  \u0027extra\u0027, extra,\n                  \u0027mta_tax\u0027, mta_tax,\n                  \u0027tip_amount\u0027, tip_amount,\n                  \u0027tolls_amount\u0027, tolls_amount,\n                  \u0027improvement_surcharge\u0027, improvement_surcharge,\n                  \u0027total_amount\u0027, total_amount,\n                  \u0027congestion_surcharge\u0027, congestion_surcharge,\n                  \u0027Airport_fee\u0027, Airport_fee,\n                  \u0027event_id\u0027, event_id,\n                  \u0027event_time\u0027, event_time,\n                  \u0027schema_version\u0027, schema_version\n              )) as original_values_json\n          from deduplicated\n      ), located as (\n          select\n              trips.*,\n              pickup_zone.LocationID as matched_pickup_location_id,\n              dropoff_zone.LocationID as matched_dropoff_location_id\n          from typed trips\n          left join __dbt__cte__taxi_zone_lookup pickup_zone\n              on trips.pickup_location_id = cast(pickup_zone.LocationID as int)\n          left join __dbt__cte__taxi_zone_lookup dropoff_zone\n              on trips.dropoff_location_id = cast(dropoff_zone.LocationID as int)\n      ), evaluated as (\n          select\n              *,\n              filter(array(\n                  case when pickup_datetime is null then \u0027null_pickup_datetime\u0027 end,\n                  case when dropoff_datetime is null then \u0027null_dropoff_datetime\u0027 end,\n                  case when pickup_datetime is not null and dropoff_datetime \u003c pickup_datetime then \u0027dropoff_before_pickup\u0027 end,\n                  case when pickup_datetime is not null and dropoff_datetime is not null\n                            and unix_timestamp(dropoff_datetime) - unix_timestamp(pickup_datetime) \u003e 24 * 3600\n                       then \u0027trip_duration_over_24h\u0027 end,\n                  case when pickup_datetime is not null and\n                            (pickup_datetime \u003c cast(\u00272024-01-01 00:00:00\u0027 as timestamp)\n                             or pickup_datetime \u003e= cast(\u00272024-02-01 00:00:00\u0027 as timestamp))\n                       then \u0027pickup_outside_january_2024\u0027 end,\n                  case when fare_amount \u003c 0 then \u0027negative_fare_amount\u0027 end,\n                  case when total_amount \u003c 0 then \u0027negative_total_amount\u0027 end,\n                  case when tip_amount \u003c 0 then \u0027negative_tip_amount\u0027 end,\n                  case when tolls_amount \u003c 0 then \u0027negative_tolls_amount\u0027 end,\n                  case when trip_distance \u003c= 0 then \u0027nonpositive_trip_distance\u0027 end,\n                  case when trip_distance \u003e 117 then \u0027absurd_trip_distance\u0027 end,\n                  case when passenger_count is null or passenger_count = 0 then \u0027null_or_zero_passenger_count\u0027 end,\n                  case when pickup_location_id is null or matched_pickup_location_id is null then \u0027null_or_missing_pickup_location\u0027 end,\n                  case when dropoff_location_id is null or matched_dropoff_location_id is null then \u0027null_or_missing_dropoff_location\u0027 end\n              ), rule_code -\u003e rule_code is not null) as rule_violations\n          from located\n      )\n      select * from evaluated\n        ) _dbt_internal_unit_test_actual\n      ),\n      -- Build expected result\n      dbt_internal_unit_test_expected as (\n        select\n          `event_id`, `rule_violations`, \u0027expected\u0027 as `actual_or_expected`\n        from (\n          select cast(\u0027valid\u0027 as string)\n       as `event_id`, cast([] as array\u003cstring\u003e)\n      ---------------------^^^\n       as `rule_violations`\n      union all\n      select cast(\u0027null_pickup\u0027 as string)\n       as `event_id`, cast([\u0027null_pickup_datetime\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027null_dropoff\u0027 as string)\n       as `event_id`, cast([\u0027null_dropoff_datetime\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027dropoff_before\u0027 as string)\n       as `event_id`, cast([\u0027dropoff_before_pickup\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027duration_over_24h\u0027 as string)\n       as `event_id`, cast([\u0027trip_duration_over_24h\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027outside_january\u0027 as string)\n       as `event_id`, cast([\u0027pickup_outside_january_2024\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027negative_fare\u0027 as string)\n       as `event_id`, cast([\u0027negative_fare_amount\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027negative_total\u0027 as string)\n       as `event_id`, cast([\u0027negative_total_amount\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027negative_tip\u0027 as string)\n       as `event_id`, cast([\u0027negative_tip_amount\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027negative_tolls\u0027 as string)\n       as `event_id`, cast([\u0027negative_tolls_amount\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027nonpositive_distance\u0027 as string)\n       as `event_id`, cast([\u0027nonpositive_trip_distance\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027absurd_distance\u0027 as string)\n       as `event_id`, cast([\u0027absurd_trip_distance\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027zero_passengers\u0027 as string)\n       as `event_id`, cast([\u0027null_or_zero_passenger_count\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027missing_pickup_zone\u0027 as string)\n       as `event_id`, cast([\u0027null_or_missing_pickup_location\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n      union all\n      select cast(\u0027missing_dropoff_zone\u0027 as string)\n       as `event_id`, cast([\u0027null_or_missing_dropoff_location\u0027] as array\u003cstring\u003e)\n       as `rule_violations`\n        ) _dbt_internal_unit_test_expected\n      )\n      -- Union actual and expected results\n      select * from dbt_internal_unit_test_actual\n      union all\n      select * from dbt_internal_unit_test_expected\n      \n      \tat org.apache.spark.sql.catalyst.parser.ParseException.withCommand(parsers.scala:257)\n      \tat org.apache.spark.sql.catalyst.parser.AbstractParser.parse(parsers.scala:98)\n      \tat org.apache.spark.sql.execution.SparkSqlParser.parse(SparkSqlParser.scala:54)\n      \tat org.apache.spark.sql.catalyst.parser.AbstractSqlParser.parsePlan(AbstractSqlParser.scala:68)\n      \tat org.apache.spark.sql.SparkSession.$anonfun$sql$5(SparkSession.scala:684)\n      \tat org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:138)\n      \tat org.apache.spark.sql.SparkSession.$anonfun$sql$4(SparkSession.scala:683)\n      \tat org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)\n      \tat org.apache.spark.sql.SparkSession.sql(SparkSession.scala:682)\n      \tat org.apache.spark.sql.SparkSession.sql(SparkSession.scala:713)\n      \tat org.apache.spark.sql.SparkSession.sql(SparkSession.scala:744)\n      \tat org.apache.spark.sql.SQLContext.sql(SQLContext.scala:651)\n      \tat org.apache.spark.sql.hive.thriftserver.SparkExecuteStatementOperation.org$apache$spark$sql$hive$thriftserver$SparkExecuteStatementOperation$$execute(SparkExecuteStatementOperation.scala:228)\n      \t... 16 more\n      "
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.stg_trips",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_dim_payment_type_payment_type_key__0__1__2__3__4__5__6.6f2aab13c5",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.29395532608032227,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_payment_type_payment_type_key.4606a9d7ca",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.21240758895874023,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_payment_type_payment_type_key.363fd354bd",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.32541823387145996,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_dim_rate_code_rate_code_key__1__2__3__4__5__6__99.8ae2e157c0",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.2300422191619873,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_rate_code_rate_code_key.91804e0970",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.15871071815490723,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_rate_code_rate_code_key.4215312dfa",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.26048922538757324,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_zone_zone_id.3a05163d64",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.15712308883666992,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_zone_zone_id.1c0e8418c5",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.41918277740478516,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_stg_trips_event_id.91ef93c564",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_stg_trips_event_id.e180dba690",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_date",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.silver_trips",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.silver_trips_quarantine",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_date_date_day.e3f312efb2",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_date_date_key.881d0a31b6",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_date_date_day.d56fd19199",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_date_date_key.0869fd48f9",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_silver_trips_event_id.d57df63dbc",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_silver_trips_event_id.d56b577fcb",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.distinct_bronze_reconciliation",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_silver_trips_quarantine_event_id.a47e9ba876",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_silver_trips_quarantine_event_id.2166a2e9f2",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.fact_trips",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6.9cd1b98f25",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99.60e751b101",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_fact_trips_event_id.7fe864baa3",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_.90eb5833fa",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_.e2b22a095c",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_.497ae32f88",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_.f7e84bda8c",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_.51c7b2adc0",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_fact_trips_event_id.6e35ba9eff",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.mart_daily_revenue_by_borough",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.mart_hourly_demand_by_zone",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.mart_top_pickup_zones_daily",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                }
+                                            ]
+                    },
+    "log_path":  "logs/phase3_dbt_build_attempt6.log",
+    "finished_at_utc":  "2026-10-28T15:39:08.0368873Z"
+}

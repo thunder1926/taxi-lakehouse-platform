@@ -1,0 +1,19 @@
+{
+  "status": "sent",
+  "rows_sent": 10000,
+  "elapsed_seconds": 3.662378885999999,
+  "achieved_rate_rows_per_second": 2730.4657194880965,
+  "arguments": {
+    "file": "/workspace/data/raw/yellow_tripdata_2025-01.parquet",
+    "rate": 4000.0,
+    "max_rows": 10000,
+    "start_row": 0,
+    "end_row": null,
+    "event_date": null,
+    "outliers": false,
+    "dry_run_output": "/tmp/yellow_tripdata_2025-01_first10000.jsonl",
+    "bootstrap_servers": "kafka:29092",
+    "topic": "taxi.trips.raw"
+  },
+  "result_file": "/tmp/producer-results/producer_20261213T145744_893556893.json"
+}

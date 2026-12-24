@@ -1,0 +1,36 @@
+﻿{
+    "started_at_utc":  "2026-11-24T08:04:57.9629759Z",
+    "prior_container_restart_count":  35,
+    "pre_fix_unknown_host_lines":  [
+
+                                   ],
+    "events":  [
+                   {
+                       "time_utc":  "2026-11-24T08:04:59.0575824Z",
+                       "event":  "failed",
+                       "details":  "2026-11-14T08:39:35.707768348Z Ivy Default Cache set to: /tmp/spark-ivy/cache"
+                   }
+               ],
+    "outage_restart_count_before":  null,
+    "outage_restart_count_after":  null,
+    "outage_seconds_observed":  0,
+    "outage_attempt_lines":  [
+
+                             ],
+    "dependencies_ready_line":  null,
+    "spark_start_evidence":  [
+
+                             ],
+    "checkpoint_files":  [
+
+                         ],
+    "healthy":  false,
+    "error":  "2026-11-14T08:39:35.707768348Z Ivy Default Cache set to: /tmp/spark-ivy/cache",
+    "completed_at_utc":  "2026-11-24T08:04:59.1288015Z",
+    "final_inspect":  {
+                          "restart_count":  35,
+                          "status":  "exited",
+                          "exit_code":  143,
+                          "oom_killed":  false
+                      }
+}

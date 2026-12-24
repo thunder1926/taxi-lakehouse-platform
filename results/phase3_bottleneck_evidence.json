@@ -1,0 +1,180 @@
+﻿{
+    "status":  "completed",
+    "source_file":  "results/phase2_backlog_drain.json",
+    "median_drain_rows_per_second":  4950.163358704907,
+    "runs":  [
+                 {
+                     "run":  1,
+                     "drain_rows_per_second":  5092.094687803684,
+                     "drain_started_at_utc":  "2026-10-27T15:23:57.903Z",
+                     "drain_finished_at_utc":  "2026-10-27T15:29:12.454Z",
+                     "container_cpu":  [
+                                           {
+                                               "container":  "de-platform-seaweedfs-1",
+                                               "sample_count":  98,
+                                               "mean_cpu_percent":  1.32,
+                                               "peak_cpu_percent":  8.5
+                                           },
+                                           {
+                                               "container":  "de-platform-spark-run-bc33fcf93416",
+                                               "sample_count":  97,
+                                               "mean_cpu_percent":  19.111,
+                                               "peak_cpu_percent":  279.92
+                                           },
+                                           {
+                                               "container":  "de-platform-kafka-1",
+                                               "sample_count":  98,
+                                               "mean_cpu_percent":  4.507,
+                                               "peak_cpu_percent":  137
+                                           },
+                                           {
+                                               "container":  "de-platform-catalog-1",
+                                               "sample_count":  98,
+                                               "mean_cpu_percent":  3.235,
+                                               "peak_cpu_percent":  24.65
+                                           },
+                                           {
+                                               "container":  "de-platform-bronze-stream-1",
+                                               "sample_count":  98,
+                                               "mean_cpu_percent":  59.36,
+                                               "peak_cpu_percent":  495.91
+                                           },
+                                           {
+                                               "container":  "de-platform-readiness-1",
+                                               "sample_count":  98,
+                                               "mean_cpu_percent":  11.25,
+                                               "peak_cpu_percent":  87.95
+                                           }
+                                       ]
+                 },
+                 {
+                     "run":  2,
+                     "drain_rows_per_second":  4950.163358704907,
+                     "drain_started_at_utc":  "2026-10-27T15:33:16.965Z",
+                     "drain_finished_at_utc":  "2026-10-27T15:37:52.570Z",
+                     "container_cpu":  [
+                                           {
+                                               "container":  "de-platform-spark-run-67759e11d3af",
+                                               "sample_count":  81,
+                                               "mean_cpu_percent":  32.584,
+                                               "peak_cpu_percent":  275.91
+                                           },
+                                           {
+                                               "container":  "de-platform-seaweedfs-1",
+                                               "sample_count":  84,
+                                               "mean_cpu_percent":  1.96,
+                                               "peak_cpu_percent":  10.98
+                                           },
+                                           {
+                                               "container":  "de-platform-kafka-1",
+                                               "sample_count":  84,
+                                               "mean_cpu_percent":  5.598,
+                                               "peak_cpu_percent":  209.72
+                                           },
+                                           {
+                                               "container":  "de-platform-catalog-1",
+                                               "sample_count":  84,
+                                               "mean_cpu_percent":  5.58,
+                                               "peak_cpu_percent":  44.93
+                                           },
+                                           {
+                                               "container":  "de-platform-bronze-stream-1",
+                                               "sample_count":  83,
+                                               "mean_cpu_percent":  109.919,
+                                               "peak_cpu_percent":  663.28
+                                           },
+                                           {
+                                               "container":  "de-platform-readiness-1",
+                                               "sample_count":  84,
+                                               "mean_cpu_percent":  23.722,
+                                               "peak_cpu_percent":  94.9
+                                           }
+                                       ]
+                 },
+                 {
+                     "run":  3,
+                     "drain_rows_per_second":  4753.420067317095,
+                     "drain_started_at_utc":  "2026-10-27T15:44:37.751Z",
+                     "drain_finished_at_utc":  "2026-10-27T15:49:25.059Z",
+                     "container_cpu":  [
+                                           {
+                                               "container":  "de-platform-spark-run-f2159b7adcf3",
+                                               "sample_count":  86,
+                                               "mean_cpu_percent":  44.921,
+                                               "peak_cpu_percent":  266.73
+                                           },
+                                           {
+                                               "container":  "de-platform-seaweedfs-1",
+                                               "sample_count":  87,
+                                               "mean_cpu_percent":  2.585,
+                                               "peak_cpu_percent":  19.5
+                                           },
+                                           {
+                                               "container":  "de-platform-kafka-1",
+                                               "sample_count":  87,
+                                               "mean_cpu_percent":  5.9,
+                                               "peak_cpu_percent":  134.97
+                                           },
+                                           {
+                                               "container":  "de-platform-catalog-1",
+                                               "sample_count":  87,
+                                               "mean_cpu_percent":  6.191,
+                                               "peak_cpu_percent":  32.36
+                                           },
+                                           {
+                                               "container":  "de-platform-bronze-stream-1",
+                                               "sample_count":  87,
+                                               "mean_cpu_percent":  133.818,
+                                               "peak_cpu_percent":  630.17
+                                           },
+                                           {
+                                               "container":  "de-platform-readiness-1",
+                                               "sample_count":  87,
+                                               "mean_cpu_percent":  32.5,
+                                               "peak_cpu_percent":  97.14
+                                           }
+                                       ]
+                 }
+             ],
+    "configured_cpu_limits":  [
+                                  {
+                                      "container":  "de-platform-bronze-stream-1",
+                                      "configured_cpu_limit":  "none (no cpus/cpu_quota in compose.yaml)"
+                                  },
+                                  {
+                                      "container":  "de-platform-catalog-1",
+                                      "configured_cpu_limit":  "none (no cpus/cpu_quota in compose.yaml)"
+                                  },
+                                  {
+                                      "container":  "de-platform-kafka-1",
+                                      "configured_cpu_limit":  "none (no cpus/cpu_quota in compose.yaml)"
+                                  },
+                                  {
+                                      "container":  "de-platform-readiness-1",
+                                      "configured_cpu_limit":  "none (no cpus/cpu_quota in compose.yaml)"
+                                  },
+                                  {
+                                      "container":  "de-platform-seaweedfs-1",
+                                      "configured_cpu_limit":  "none (no cpus/cpu_quota in compose.yaml)"
+                                  },
+                                  {
+                                      "container":  "de-platform-spark-run-67759e11d3af",
+                                      "configured_cpu_limit":  "none (no cpus/cpu_quota in compose.yaml)"
+                                  },
+                                  {
+                                      "container":  "de-platform-spark-run-bc33fcf93416",
+                                      "configured_cpu_limit":  "none (no cpus/cpu_quota in compose.yaml)"
+                                  },
+                                  {
+                                      "container":  "de-platform-spark-run-f2159b7adcf3",
+                                      "configured_cpu_limit":  "none (no cpus/cpu_quota in compose.yaml)"
+                                  },
+                                  {
+                                      "container":  "de-platform-producer-run-*",
+                                      "configured_cpu_limit":  "none (mem_limit=1g only)",
+                                      "samples_during_drain":  0
+                                  }
+                              ],
+    "producer_container_samples_during_drain":  0,
+    "conclusion":  "The stream was the largest sustained CPU consumer, but its per-trial mean remained below two fully utilized cores and no service has an explicit CPU quota. Producer samples during all drain windows were zero. The saved data do not establish which resource limited the approximately 4,950 rows/s drain."
+}

@@ -1,0 +1,20 @@
+{
+  "action": "drop-demo",
+  "demo_namespace_row_counts_before_drop": [
+    {
+      "namespace": "demo_bronze",
+      "rows_before_drop": 900000,
+      "table": "injection_base"
+    },
+    {
+      "namespace": "demo_bronze",
+      "rows_before_drop": 887800,
+      "table": "taxi_trips_raw"
+    }
+  ],
+  "dropped_namespaces": [
+    "demo_bronze"
+  ],
+  "remaining_demo_namespaces": [],
+  "status": "passed"
+}

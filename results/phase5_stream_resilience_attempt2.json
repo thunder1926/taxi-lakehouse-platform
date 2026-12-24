@@ -1,0 +1,77 @@
+{
+  "started_at_utc": "2026-11-24T08:17:51.3518825Z",
+  "prior_container_restart_count": 35,
+  "pre_fix_unknown_host_lines": [],
+  "failed_harness_attempt": {
+    "error": "2026-11-14T08:39:35.707768348Z Ivy Default Cache set to: /tmp/spark-ivy/cache",
+    "status": "failed before outage window; Spark stderr was treated as terminating PowerShell error"
+  },
+  "events": [
+    {
+      "time_utc": "2026-11-24T08:17:51.7638286Z",
+      "event": "updated_container_ready_before_outage",
+      "details": {
+        "restart_count": 0,
+        "entrypoint": [
+          "python3",
+          "/workspace/infra/wait_for_dependencies.py"
+        ],
+        "ready_line": "2026-11-24T08:16:05.560462044Z 2026-11-24T08:16:05Z dependencies ready after 0.0 seconds"
+      }
+    },
+    {
+      "time_utc": "2026-11-24T08:17:52.6525828Z",
+      "event": "catalog_stopped",
+      "details": {}
+    },
+    {
+      "time_utc": "2026-11-24T08:17:53.7425267Z",
+      "event": "bronze_restarted_during_catalog_outage",
+      "details": {}
+    },
+    {
+      "time_utc": "2026-11-24T08:19:27.064308Z",
+      "event": "failed",
+      "details": "outage observation ended early at 88.1 seconds"
+    },
+    {
+      "time_utc": "2026-11-24T08:27:30.2536240Z",
+      "event": "catalog_restored_after_harness_assertion",
+      "details": {
+        "status": "running",
+        "started_command_time_utc": "2026-11-24T08:27:28.4192785Z"
+      }
+    }
+  ],
+  "outage_restart_count_before": 0,
+  "outage_restart_count_after": 0,
+  "outage_seconds_observed": 88.1,
+  "outage_attempt_lines": [
+    "2026-11-24T08:17:57.974455442Z 2026-11-24T08:17:57Z dependency attempt 1 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:17:57.974455442Z 2026-11-24T08:17:57Z dependency attempt 1 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:18:02.950502462Z 2026-11-24T08:18:02Z dependency attempt 2 failed: catalog DNS catalog: gaierror: [Errno -2] Name or service not known",
+    "2026-11-24T08:18:02.950502462Z 2026-11-24T08:18:02Z dependency attempt 2 failed: catalog DNS catalog: gaierror: [Errno -2] Name or service not known",
+    "2026-11-24T08:18:08.960178061Z 2026-11-24T08:18:08Z dependency attempt 3 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:18:08.960178061Z 2026-11-24T08:18:08Z dependency attempt 3 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:18:16.965364957Z 2026-11-24T08:18:16Z dependency attempt 4 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:18:28.977004435Z 2026-11-24T08:18:28Z dependency attempt 5 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:18:28.977004435Z 2026-11-24T08:18:28Z dependency attempt 5 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:18:42.981811319Z 2026-11-24T08:18:42Z dependency attempt 6 failed: catalog DNS catalog: gaierror: [Errno -2] Name or service not known",
+    "2026-11-24T08:18:42.981811319Z 2026-11-24T08:18:42Z dependency attempt 6 failed: catalog DNS catalog: gaierror: [Errno -2] Name or service not known",
+    "2026-11-24T08:18:56.992545858Z 2026-11-24T08:18:56Z dependency attempt 7 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:19:10.983214292Z 2026-11-24T08:19:10Z dependency attempt 8 failed: catalog DNS catalog: gaierror: [Errno -2] Name or service not known",
+    "2026-11-24T08:19:10.983214292Z 2026-11-24T08:19:10Z dependency attempt 8 failed: catalog DNS catalog: gaierror: [Errno -2] Name or service not known"
+  ],
+  "dependencies_ready_line": null,
+  "spark_start_evidence": [],
+  "checkpoint_files": [],
+  "healthy": false,
+  "error": "outage observation ended early at 88.1 seconds",
+  "completed_at_utc": "2026-11-24T08:19:27.064308Z",
+  "final_inspect": {
+    "restart_count": 0,
+    "status": "running",
+    "exit_code": 0,
+    "oom_killed": false
+  }
+}

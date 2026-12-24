@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "started_at_utc": "2026-11-09T08:23:46.579872+00:00",
+  "purpose": "Verify producer environment equivalence between producer (pyarrow 25.0.0) and dagster (pyarrow 19.0.0)",
+  "cases": {
+    "case_a_2024_01_15": {
+      "name": "partition_2024-01-15",
+      "expected_count": 77033,
+      "producer_container_rows": 77033,
+      "dagster_container_rows": 77033,
+      "counts_match": true,
+      "producer_container_overall_sha256": "4033c9dbed17f5cf9d5c29834e0be026aa668a0ae7f21c2e2b88543fde582257",
+      "dagster_container_overall_sha256": "4033c9dbed17f5cf9d5c29834e0be026aa668a0ae7f21c2e2b88543fde582257",
+      "overall_hash_match": true,
+      "all_event_hashes_identical": true,
+      "identical": true,
+      "elapsed_seconds": {
+        "producer_container": 63.689,
+        "dagster_container": 77.121
+      }
+    },
+    "case_b_outliers": {
+      "name": "outliers_partition",
+      "expected_count": 18,
+      "producer_container_rows": 18,
+      "dagster_container_rows": 18,
+      "counts_match": true,
+      "producer_container_overall_sha256": "3aadd9ecabf2e04dcfc97a5502613e58b4f4e5607e0f20215af7ba6dd9332e9d",
+      "dagster_container_overall_sha256": "3aadd9ecabf2e04dcfc97a5502613e58b4f4e5607e0f20215af7ba6dd9332e9d",
+      "overall_hash_match": true,
+      "all_event_hashes_identical": true,
+      "identical": true,
+      "elapsed_seconds": {
+        "producer_container": 60.921,
+        "dagster_container": 54.241
+      }
+    },
+    "case_c_first_10000": {
+      "name": "first_10000_rows",
+      "expected_count": 10000,
+      "producer_container_rows": 10000,
+      "dagster_container_rows": 10000,
+      "counts_match": true,
+      "producer_container_overall_sha256": "43cee2bc17bd13abdedbb7c56d79afa0e2e39dd60a38ea8fec91f66f50e16dfc",
+      "dagster_container_overall_sha256": "43cee2bc17bd13abdedbb7c56d79afa0e2e39dd60a38ea8fec91f66f50e16dfc",
+      "overall_hash_match": true,
+      "all_event_hashes_identical": true,
+      "identical": true,
+      "elapsed_seconds": {
+        "producer_container": 1.906,
+        "dagster_container": 1.85
+      }
+    }
+  },
+  "all_cases_identical": true,
+  "finished_at_utc": "2026-11-09T08:28:07.366331+00:00"
+}

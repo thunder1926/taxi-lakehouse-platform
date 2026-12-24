@@ -1,0 +1,10 @@
+{
+  "status": "downloaded",
+  "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet",
+  "http_status": 200,
+  "destination": "data/raw/yellow_tripdata_2025-01.parquet",
+  "bytes": 59158238,
+  "time_limit_seconds": 600,
+  "observed_download_wall_seconds": 22.129,
+  "time_box_passed": true
+}

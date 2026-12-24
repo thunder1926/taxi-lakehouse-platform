@@ -1,0 +1,33 @@
+name: phase3_taxi
+version: "1.0.0"
+config-version: 2
+profile: phase3_taxi
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  phase3_taxi:
+    +materialized: table
+    +file_format: iceberg
+    staging:
+      +schema: staging
+    silver:
+      +schema: silver
+    gold:
+      +schema: gold
+
+seeds:
+  phase3_taxi:
+    +file_format: iceberg
+    +schema: default
+
+vars:
+  pickup_month_start: "2024-01-01 00:00:00"
+  pickup_month_end: "2024-02-01 00:00:00"
+  max_trip_duration_hours: 24
+  absurd_trip_distance_miles: 117

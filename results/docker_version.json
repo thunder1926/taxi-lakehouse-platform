@@ -1,0 +1,6 @@
+﻿{
+    "command":  "docker version",
+    "exit_code":  0,
+    "server_section_present":  true,
+    "output_file":  "results/docker_version.txt"
+}

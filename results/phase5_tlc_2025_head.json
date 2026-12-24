@@ -1,0 +1,11 @@
+{
+  "reachable": true,
+  "status": 200,
+  "content_length": [
+    "59158238"
+  ],
+  "content_type": [
+    "binary/octet-stream"
+  ],
+  "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet"
+}

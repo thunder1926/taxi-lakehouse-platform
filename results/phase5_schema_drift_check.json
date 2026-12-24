@@ -1,0 +1,44 @@
+{
+  "contract": "src/contract/event_schema.py::EVENT_FIELDS (excluding producer-generated event envelope fields)",
+  "generated_at_utc": "2026-12-13T15:40:22.343274+00:00",
+  "reports": [
+    {
+      "added": [],
+      "exit_failure": false,
+      "fail_on": "any",
+      "file": "data\\raw\\yellow_tripdata_2024-01.parquet",
+      "missing": [],
+      "producer_generated_contract_fields_excluded_from_source_comparison": [
+        "event_id",
+        "event_time",
+        "schema_version"
+      ],
+      "renamed_candidates": [],
+      "status": "identical",
+      "type_changed": [],
+      "type_normalization": "Parquet timestamps and strings serialize to JSON strings; int32->integer, int64->long, float64->double."
+    },
+    {
+      "added": [
+        {
+          "name": "cbd_congestion_fee",
+          "parquet_type": "double"
+        }
+      ],
+      "exit_failure": true,
+      "fail_on": "any",
+      "file": "data\\raw\\yellow_tripdata_2025-01.parquet",
+      "missing": [],
+      "producer_generated_contract_fields_excluded_from_source_comparison": [
+        "event_id",
+        "event_time",
+        "schema_version"
+      ],
+      "renamed_candidates": [],
+      "status": "drift",
+      "type_changed": [],
+      "type_normalization": "Parquet timestamps and strings serialize to JSON strings; int32->integer, int64->long, float64->double."
+    }
+  ],
+  "status": "drift"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "marker_kafka_coordinate": {
+    "topic": "taxi.trips.raw",
+    "partition": 0,
+    "offset": 1022559
+  },
+  "bronze_rows_at_coordinate": 1,
+  "expected": 1
+}

@@ -1,0 +1,157 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-16T15:55:33.654129+00:00",
+  "locations": [
+    {
+      "name": "taxi_pipeline",
+      "load_status": "LOADED",
+      "error": null
+    }
+  ],
+  "asset_count": 18,
+  "assets": [
+    {
+      "asset_key": "bronze/taxi_trips_raw",
+      "dependencies": [
+        "yellow_tripdata_source"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "default/payment_type",
+      "dependencies": [],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "default/rate_code",
+      "dependencies": [],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "default/taxi_zone_lookup",
+      "dependencies": [],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "gold/dim_date",
+      "dependencies": [],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "gold/dim_payment_type",
+      "dependencies": [
+        "default/payment_type"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "gold/dim_rate_code",
+      "dependencies": [
+        "default/rate_code"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "gold/dim_zone",
+      "dependencies": [
+        "default/taxi_zone_lookup"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "gold/fact_trips",
+      "dependencies": [
+        "gold/dim_date",
+        "gold/dim_payment_type",
+        "gold/dim_rate_code",
+        "gold/dim_zone",
+        "silver/silver_trips"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "gold/mart_daily_revenue_by_borough",
+      "dependencies": [
+        "gold/dim_zone",
+        "gold/fact_trips"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "gold/mart_hourly_demand_by_zone",
+      "dependencies": [
+        "gold/dim_zone",
+        "gold/fact_trips"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "gold/mart_top_pickup_zones_daily",
+      "dependencies": [
+        "gold/dim_zone",
+        "gold/fact_trips"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "silver/silver_trips",
+      "dependencies": [
+        "staging/stg_trips"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "silver/silver_trips_quarantine",
+      "dependencies": [
+        "staging/stg_trips"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "staging/stg_trips",
+      "dependencies": [
+        "bronze/taxi_trips_raw",
+        "default/taxi_zone_lookup",
+        "staging/trip_quality_rules"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "staging/trip_quality_rules",
+      "dependencies": [
+        "bronze/taxi_trips_raw",
+        "default/taxi_zone_lookup"
+      ],
+      "is_materializable": true,
+      "is_observable": false
+    },
+    {
+      "asset_key": "taxi_zone_lookup_source",
+      "dependencies": [],
+      "is_materializable": false,
+      "is_observable": false
+    },
+    {
+      "asset_key": "yellow_tripdata_source",
+      "dependencies": [],
+      "is_materializable": false,
+      "is_observable": false
+    }
+  ],
+  "forbidden_spike_or_probe_assets": []
+}

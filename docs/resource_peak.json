@@ -1,0 +1,38 @@
+{
+  "sample_start": "2026-10-20T13:55:11.8414514+05:30",
+  "sample_end": "2026-10-20T13:57:14.2311998+05:30",
+  "sample_duration_seconds": 122.39,
+  "sample_count": 152,
+  "containers": [
+    {
+      "container": "spikes-catalog-1",
+      "peak_current_bytes": 159593267,
+      "configured_limit_bytes": 805306368,
+      "peak_sample": "152.2MiB / 768MiB"
+    },
+    {
+      "container": "spikes-kafka-1",
+      "peak_current_bytes": 629669888,
+      "configured_limit_bytes": 1610612736,
+      "peak_sample": "600.5MiB / 1.5GiB"
+    },
+    {
+      "container": "spikes-seaweedfs-1",
+      "peak_current_bytes": 404855194,
+      "configured_limit_bytes": 1610612736,
+      "peak_sample": "386.1MiB / 1.5GiB"
+    },
+    {
+      "container": "spikes-spark-1",
+      "peak_current_bytes": 1154272461,
+      "configured_limit_bytes": 3221225472,
+      "peak_sample": "1.075GiB / 3GiB"
+    }
+  ],
+  "total_configured_container_limit_bytes": 7247757312,
+  "sum_of_per_container_peak_bytes": 2348390810,
+  "peak_simultaneous_container_bytes": 2249510093,
+  "docker_vm_memory_bytes": 8214216704,
+  "configured_limits_fit_docker_vm": true,
+  "observed_peak_fit_docker_vm": true
+}

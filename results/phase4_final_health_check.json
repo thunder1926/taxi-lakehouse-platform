@@ -1,0 +1,244 @@
+﻿{
+    "status":  "passed",
+    "generated_at_utc":  "2026-11-23T16:10:13.2398881Z",
+    "docker":  {
+                   "server_version":  "29.9.2",
+                   "mem_total_bytes":  10430873600,
+                   "mem_total_gib":  9.715
+               },
+    "required_services":  [
+                              "de-platform-kafka-1",
+                              "de-platform-seaweedfs-1",
+                              "de-platform-catalog-1",
+                              "de-platform-readiness-1",
+                              "de-platform-spark-thrift-1",
+                              "de-platform-bronze-stream-1",
+                              "de-platform-dagster-code-1",
+                              "de-platform-dagster-webserver-1",
+                              "de-platform-dagster-daemon-1"
+                          ],
+    "required_services_not_running":  [
+
+                                      ],
+    "containers":  [
+                       {
+                           "name":  "de-platform-dagster-daemon-1",
+                           "status":  "running",
+                           "health":  "healthy",
+                           "started_at_utc":  "2026-11-23T15:10:16.723449127Z",
+                           "exit_code":  0,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       },
+                       {
+                           "name":  "de-platform-dagster-webserver-1",
+                           "status":  "running",
+                           "health":  "healthy",
+                           "started_at_utc":  "2026-11-23T15:10:16.468491968Z",
+                           "exit_code":  0,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       },
+                       {
+                           "name":  "de-platform-dagster-code-1",
+                           "status":  "running",
+                           "health":  "healthy",
+                           "started_at_utc":  "2026-11-23T15:09:51.554716696Z",
+                           "exit_code":  0,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       },
+                       {
+                           "name":  "de-platform-bronze-stream-1",
+                           "status":  "running",
+                           "health":  null,
+                           "started_at_utc":  "2026-11-23T15:09:44.165021396Z",
+                           "exit_code":  0,
+                           "oom_killed":  false,
+                           "restart_count":  26
+                       },
+                       {
+                           "name":  "de-platform-seaweedfs-1",
+                           "status":  "running",
+                           "health":  null,
+                           "started_at_utc":  "2026-11-23T15:09:52.367965335Z",
+                           "exit_code":  0,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       },
+                       {
+                           "name":  "de-platform-spark-thrift-1",
+                           "status":  "running",
+                           "health":  null,
+                           "started_at_utc":  "2026-11-23T15:10:20.673757132Z",
+                           "exit_code":  0,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       },
+                       {
+                           "name":  "de-platform-readiness-1",
+                           "status":  "running",
+                           "health":  "healthy",
+                           "started_at_utc":  "2026-11-23T15:09:53.885630333Z",
+                           "exit_code":  0,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       },
+                       {
+                           "name":  "de-platform-catalog-1",
+                           "status":  "running",
+                           "health":  "healthy",
+                           "started_at_utc":  "2026-11-23T15:09:53.080002588Z",
+                           "exit_code":  0,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       },
+                       {
+                           "name":  "de-platform-kafka-1",
+                           "status":  "running",
+                           "health":  null,
+                           "started_at_utc":  "2026-11-23T15:09:50.555163226Z",
+                           "exit_code":  0,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       },
+                       {
+                           "name":  "spikes-spark-1",
+                           "status":  "exited",
+                           "health":  null,
+                           "started_at_utc":  "2026-10-20T08:16:51.075342738Z",
+                           "exit_code":  137,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       },
+                       {
+                           "name":  "spikes-catalog-1",
+                           "status":  "exited",
+                           "health":  "unhealthy",
+                           "started_at_utc":  "2026-10-20T08:16:50.691306937Z",
+                           "exit_code":  143,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       },
+                       {
+                           "name":  "spikes-kafka-1",
+                           "status":  "exited",
+                           "health":  null,
+                           "started_at_utc":  "2026-10-20T08:16:50.291832697Z",
+                           "exit_code":  143,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       },
+                       {
+                           "name":  "spikes-seaweedfs-1",
+                           "status":  "exited",
+                           "health":  null,
+                           "started_at_utc":  "2026-10-20T08:16:50.294958488Z",
+                           "exit_code":  137,
+                           "oom_killed":  false,
+                           "restart_count":  0
+                       }
+                   ],
+    "docker_ps":  [
+                      "de-platform-dagster-daemon-1|Up 59 minutes (healthy)",
+                      "de-platform-dagster-webserver-1|Up 59 minutes (healthy)",
+                      "de-platform-dagster-code-1|Up About an hour (healthy)",
+                      "de-platform-bronze-stream-1|Up About an hour",
+                      "de-platform-seaweedfs-1|Up About an hour",
+                      "de-platform-spark-thrift-1|Up 59 minutes",
+                      "de-platform-readiness-1|Up About an hour (healthy)",
+                      "de-platform-catalog-1|Up About an hour (healthy)",
+                      "de-platform-kafka-1|Up About an hour",
+                      "spikes-spark-1|Exited (137) 4 weeks ago",
+                      "spikes-catalog-1|Exited (143) 4 weeks ago",
+                      "spikes-kafka-1|Exited (143) 4 weeks ago",
+                      "spikes-seaweedfs-1|Exited (137) 4 weeks ago"
+                  ],
+    "dagster":  {
+                    "ui_server_info_http_status":  200,
+                    "location":  "taxi_pipeline",
+                    "load_status":  "LOADED",
+                    "load_error":  null,
+                    "asset_count":  18,
+                    "queued_or_started_run_count":  0,
+                    "active_runs":  [
+
+                                    ]
+                },
+    "read_only_query":  {
+                            "method":  "Spark Thrift SQL SELECT COUNT(1), executed from Dagster code container using scripts/phase4_health_counts.py",
+                            "counts":  [
+                                           {
+                                               "table":  "phase1.silver.silver_trips",
+                                               "observed":  2964489,
+                                               "expected":  2964489,
+                                               "matches":  true
+                                           },
+                                           {
+                                               "table":  "phase1.silver.silver_trips_quarantine",
+                                               "observed":  135,
+                                               "expected":  135,
+                                               "matches":  true
+                                           },
+                                           {
+                                               "table":  "phase1.gold.fact_trips",
+                                               "observed":  2964489,
+                                               "expected":  2964489,
+                                               "matches":  true
+                                           },
+                                           {
+                                               "table":  "phase1.gold.mart_daily_revenue_by_borough",
+                                               "observed":  245,
+                                               "expected":  245,
+                                               "matches":  true
+                                           },
+                                           {
+                                               "table":  "phase1.gold.mart_hourly_demand_by_zone",
+                                               "observed":  77517,
+                                               "expected":  77517,
+                                               "matches":  true
+                                           },
+                                           {
+                                               "table":  "phase1.gold.mart_top_pickup_zones_daily",
+                                               "observed":  310,
+                                               "expected":  310,
+                                               "matches":  true
+                                           }
+                                       ],
+                            "attempts":  [
+                                             {
+                                                 "attempt":  1,
+                                                 "error":  "OCI runtime exec failed: exec: \"python\": executable file not found in $PATH",
+                                                 "command":  "docker exec de-platform-spark-thrift-1 python -c ..."
+                                             },
+                                             {
+                                                 "attempt":  2,
+                                                 "error":  "File \"\u003cstring\u003e\", line 1: SyntaxError: invalid syntax (Start-Process split the inline source at spaces)",
+                                                 "command":  "docker exec de-platform-spark-thrift-1 python3 -c ... via Windows Start-Process"
+                                             },
+                                             {
+                                                 "attempt":  3,
+                                                 "error":  "ModuleNotFoundError: No module named pyhive",
+                                                 "command":  "docker exec de-platform-spark-thrift-1 python3 /workspace/scripts/phase4_health_counts.py"
+                                             },
+                                             {
+                                                 "attempt":  4,
+                                                 "status":  "success",
+                                                 "command":  "docker exec de-platform-dagster-code-1 python /workspace/scripts/phase4_health_counts.py",
+                                                 "stdout_log":  "logs/phase4_health_counts_v4.stdout.log",
+                                                 "stderr_log":  "logs/phase4_health_counts_v4.stderr.log"
+                                             }
+                                         ]
+                        },
+    "backfill":  {
+                     "state_audit":  "results/phase4_backfill_state_audit.json",
+                     "all_32_runs_success_and_checks_passed":  true
+                 },
+    "data_mutation":  {
+                          "sql_queries_read_only":  true,
+                          "bronze_silver_gold_or_checkpoint_reset":  false,
+                          "raw_kafka_topic_published_to":  false,
+                          "phase5_started":  false
+                      },
+    "producer_scratch_topic":  "taxi.trips.scratch was deleted by its proof script; see results/phase4_producer_scratch_topic.json"
+}

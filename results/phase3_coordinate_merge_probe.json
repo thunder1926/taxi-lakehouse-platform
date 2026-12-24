@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "table": "phase1.bronze.phase3_merge_probe",
+  "row_count_after_replay_merge": 1,
+  "rows": [
+    {
+      "kafka_topic": "taxi.trips.raw",
+      "kafka_partition": 0,
+      "kafka_offset": 17,
+      "payload": "first"
+    }
+  ],
+  "probe_table_dropped": true
+}

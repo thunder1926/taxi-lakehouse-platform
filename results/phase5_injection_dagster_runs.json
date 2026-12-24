@@ -1,0 +1,160 @@
+{
+  "status": "passed",
+  "validations": {
+    "pass_case": true,
+    "blocked_case": true,
+    "override_case": true
+  },
+  "runs": [
+    {
+      "run_id": "dedb83fc-be21-4010-97b5-79710e4113bb",
+      "success": true,
+      "case_id": "clean_control_seed_20270102",
+      "gate": {
+        "status": "passed",
+        "partition_key": "clean_control_seed_20270102",
+        "override": false,
+        "override_reason": null,
+        "reasons": [],
+        "run_tags": {
+          "quality_gate": "passed",
+          "quality_gate_reasons": "[]"
+        }
+      },
+      "gold": {
+        "updated": true,
+        "case_id": "clean_control_seed_20270102",
+        "before_rows": 20000,
+        "after_rows": 39998,
+        "case_fact_rows": 19998,
+        "quality_gate": "passed",
+        "override_reason": null,
+        "run_tags": {
+          "quality_gate": "passed",
+          "quality_gate_reasons": "[]"
+        }
+      },
+      "step_output_metadata": [
+        {
+          "step_key": "demo_quality_gate",
+          "output_name": "result",
+          "metadata": "{'quality_gate': TextMetadataValue(text='passed'), 'reasons': JsonMetadataValue(data=[]), 'override_reason': TextMetadataValue(text='')}"
+        },
+        {
+          "step_key": "demo_gold_fact",
+          "output_name": "result",
+          "metadata": "{'gold_updated': BoolMetadataValue(value=True), 'quality_gate': TextMetadataValue(text='passed'), 'override_reason': TextMetadataValue(text=''), 'case_fact_rows': IntMetadataValue(value=19998)}"
+        }
+      ]
+    },
+    {
+      "run_id": "a90b8ac0-a30f-4db7-a630-f81e26eb4e3f",
+      "success": true,
+      "case_id": "row_loss_keep_50pct",
+      "gate": {
+        "status": "blocked",
+        "partition_key": "row_loss_keep_50pct",
+        "override": false,
+        "override_reason": null,
+        "reasons": [
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 10000,
+            "threshold": 20000,
+            "rule": "exact per-partition count"
+          },
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 10000,
+            "threshold": 20000,
+            "rule": "must equal phase4_partition_counts.json"
+          }
+        ],
+        "run_tags": {
+          "quality_gate": "blocked",
+          "quality_gate_reasons": "[{\"metric\": \"bronze_distinct_event_ids\", \"observed\": 10000, \"rule\": \"exact per-partition count\", \"threshold\": 20000}, {\"metric\": \"bronze_distinct_event_ids\", \"observed\": 10000, \"rule\": \"must equal phase4_partition_counts.json\", \"threshold\": 20000}]"
+        }
+      },
+      "gold": {
+        "updated": false,
+        "case_id": "row_loss_keep_50pct",
+        "before_rows": 39998,
+        "after_rows": 39998,
+        "case_fact_rows_before": 0,
+        "case_fact_rows_after": 0,
+        "run_tags": {
+          "quality_gate": "blocked",
+          "quality_gate_reasons": "[{\"metric\": \"bronze_distinct_event_ids\", \"observed\": 10000, \"rule\": \"exact per-partition count\", \"threshold\": 20000}, {\"metric\": \"bronze_distinct_event_ids\", \"observed\": 10000, \"rule\": \"must equal phase4_partition_counts.json\", \"threshold\": 20000}]"
+        }
+      },
+      "step_output_metadata": [
+        {
+          "step_key": "demo_quality_gate",
+          "output_name": "result",
+          "metadata": "{'quality_gate': TextMetadataValue(text='blocked'), 'reasons': JsonMetadataValue(data=[{'metric': 'bronze_distinct_event_ids', 'observed': 10000, 'threshold': 20000, 'rule': 'exact per-partition count'}, {'metric': 'bronze_distinct_event_ids', 'observed': 10000, 'threshold': 20000, 'rule': 'must equal phase4_partition_counts.json'}]), 'override_reason': TextMetadataValue(text='')}"
+        },
+        {
+          "step_key": "demo_gold_fact",
+          "output_name": "result",
+          "metadata": "{'gold_updated': BoolMetadataValue(value=False), 'quality_gate': TextMetadataValue(text='blocked'), 'reasons': JsonMetadataValue(data=[{'metric': 'bronze_distinct_event_ids', 'observed': 10000, 'threshold': 20000, 'rule': 'exact per-partition count'}, {'metric': 'bronze_distinct_event_ids', 'observed': 10000, 'threshold': 20000, 'rule': 'must equal phase4_partition_counts.json'}])}"
+        }
+      ]
+    },
+    {
+      "run_id": "cb090579-eb16-4e2c-a632-6e8c07a48cc9",
+      "success": true,
+      "case_id": "row_loss_keep_50pct",
+      "gate": {
+        "status": "overridden",
+        "partition_key": "row_loss_keep_50pct",
+        "override": true,
+        "override_reason": "approved isolated Phase 5 demo override",
+        "reasons": [
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 10000,
+            "threshold": 20000,
+            "rule": "exact per-partition count"
+          },
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 10000,
+            "threshold": 20000,
+            "rule": "must equal phase4_partition_counts.json"
+          }
+        ],
+        "run_tags": {
+          "quality_gate": "overridden",
+          "quality_gate_reasons": "[{\"metric\": \"bronze_distinct_event_ids\", \"observed\": 10000, \"rule\": \"exact per-partition count\", \"threshold\": 20000}, {\"metric\": \"bronze_distinct_event_ids\", \"observed\": 10000, \"rule\": \"must equal phase4_partition_counts.json\", \"threshold\": 20000}]",
+          "quality_gate_override_reason": "approved isolated Phase 5 demo override"
+        }
+      },
+      "gold": {
+        "updated": true,
+        "case_id": "row_loss_keep_50pct",
+        "before_rows": 39998,
+        "after_rows": 49998,
+        "case_fact_rows": 10000,
+        "quality_gate": "overridden",
+        "override_reason": "approved isolated Phase 5 demo override",
+        "run_tags": {
+          "quality_gate": "overridden",
+          "quality_gate_reasons": "[{\"metric\": \"bronze_distinct_event_ids\", \"observed\": 10000, \"rule\": \"exact per-partition count\", \"threshold\": 20000}, {\"metric\": \"bronze_distinct_event_ids\", \"observed\": 10000, \"rule\": \"must equal phase4_partition_counts.json\", \"threshold\": 20000}]",
+          "quality_gate_override_reason": "approved isolated Phase 5 demo override"
+        }
+      },
+      "step_output_metadata": [
+        {
+          "step_key": "demo_quality_gate",
+          "output_name": "result",
+          "metadata": "{'quality_gate': TextMetadataValue(text='overridden'), 'reasons': JsonMetadataValue(data=[{'metric': 'bronze_distinct_event_ids', 'observed': 10000, 'threshold': 20000, 'rule': 'exact per-partition count'}, {'metric': 'bronze_distinct_event_ids', 'observed': 10000, 'threshold': 20000, 'rule': 'must equal phase4_partition_counts.json'}]), 'override_reason': TextMetadataValue(text='approved isolated Phase 5 demo override')}"
+        },
+        {
+          "step_key": "demo_gold_fact",
+          "output_name": "result",
+          "metadata": "{'gold_updated': BoolMetadataValue(value=True), 'quality_gate': TextMetadataValue(text='overridden'), 'override_reason': TextMetadataValue(text='approved isolated Phase 5 demo override'), 'case_fact_rows': IntMetadataValue(value=10000)}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3063 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-16T15:55:33.654129+00:00",
+  "finished_at_utc": "2026-11-16T15:55:34.529970+00:00",
+  "elapsed_seconds": 0.876,
+  "partition_count": 32,
+  "materialization_count": 195,
+  "materializations": [
+    {
+      "source_label": "2024-01-31",
+      "run_id": "43d4fa4f-1e0f-494c-a5e0-53fafb4f9991",
+      "run_status": "SUCCESS",
+      "start_time": 1794673085.631957,
+      "end_time": 1794673258.661854,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-31",
+      "metadata": {
+        "partition_key": "2024-01-31",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 102120,
+        "producer_rate_rows_per_second": 890.9382253204822,
+        "wait_time_seconds": 10.004,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 102120,
+        "expected_rows": 102120
+      }
+    },
+    {
+      "source_label": "2024-01-31",
+      "run_id": "43d4fa4f-1e0f-494c-a5e0-53fafb4f9991",
+      "run_status": "SUCCESS",
+      "start_time": 1794673085.631957,
+      "end_time": 1794673258.661854,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-31",
+      "metadata": {
+        "Execution Duration": 4.185261,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "fb679cfd-2dc5-44f9-958c-3e34a87db55f",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-31",
+      "run_id": "43d4fa4f-1e0f-494c-a5e0-53fafb4f9991",
+      "run_status": "SUCCESS",
+      "start_time": 1794673085.631957,
+      "end_time": 1794673258.661854,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-31",
+      "metadata": {
+        "Execution Duration": 4.818503,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "fb679cfd-2dc5-44f9-958c-3e34a87db55f",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-31",
+      "run_id": "43d4fa4f-1e0f-494c-a5e0-53fafb4f9991",
+      "run_status": "SUCCESS",
+      "start_time": 1794673085.631957,
+      "end_time": 1794673258.661854,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-31",
+      "metadata": {
+        "Execution Duration": 1.78738,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "fb679cfd-2dc5-44f9-958c-3e34a87db55f",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-31",
+      "run_id": "43d4fa4f-1e0f-494c-a5e0-53fafb4f9991",
+      "run_status": "SUCCESS",
+      "start_time": 1794673085.631957,
+      "end_time": 1794673258.661854,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-31",
+      "metadata": {
+        "Execution Duration": 0.726444,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "fb679cfd-2dc5-44f9-958c-3e34a87db55f",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-31",
+      "run_id": "43d4fa4f-1e0f-494c-a5e0-53fafb4f9991",
+      "run_status": "SUCCESS",
+      "start_time": 1794673085.631957,
+      "end_time": 1794673258.661854,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-31",
+      "metadata": {
+        "Execution Duration": 2.751947,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "fb679cfd-2dc5-44f9-958c-3e34a87db55f",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-30",
+      "run_id": "dc21a59a-1f9b-4297-b66b-26358bf6b553",
+      "run_status": "SUCCESS",
+      "start_time": 1794727901.725537,
+      "end_time": 1794728129.334459,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-30",
+      "metadata": {
+        "partition_key": "2024-01-30",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 101233,
+        "producer_rate_rows_per_second": 833.7609261496427,
+        "wait_time_seconds": 8.003,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 101233,
+        "expected_rows": 101233
+      }
+    },
+    {
+      "source_label": "2024-01-30",
+      "run_id": "dc21a59a-1f9b-4297-b66b-26358bf6b553",
+      "run_status": "SUCCESS",
+      "start_time": 1794727901.725537,
+      "end_time": 1794728129.334459,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-30",
+      "metadata": {
+        "Execution Duration": 5.863838,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "02a91dc1-cbd9-4ea1-90f6-dadec47b8cea",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-30",
+      "run_id": "dc21a59a-1f9b-4297-b66b-26358bf6b553",
+      "run_status": "SUCCESS",
+      "start_time": 1794727901.725537,
+      "end_time": 1794728129.334459,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-30",
+      "metadata": {
+        "Execution Duration": 5.974828,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "02a91dc1-cbd9-4ea1-90f6-dadec47b8cea",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-30",
+      "run_id": "dc21a59a-1f9b-4297-b66b-26358bf6b553",
+      "run_status": "SUCCESS",
+      "start_time": 1794727901.725537,
+      "end_time": 1794728129.334459,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-30",
+      "metadata": {
+        "Execution Duration": 4.086382,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "02a91dc1-cbd9-4ea1-90f6-dadec47b8cea",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-30",
+      "run_id": "dc21a59a-1f9b-4297-b66b-26358bf6b553",
+      "run_status": "SUCCESS",
+      "start_time": 1794727901.725537,
+      "end_time": 1794728129.334459,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-30",
+      "metadata": {
+        "Execution Duration": 2.165916,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "02a91dc1-cbd9-4ea1-90f6-dadec47b8cea",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-30",
+      "run_id": "dc21a59a-1f9b-4297-b66b-26358bf6b553",
+      "run_status": "SUCCESS",
+      "start_time": 1794727901.725537,
+      "end_time": 1794728129.334459,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-30",
+      "metadata": {
+        "Execution Duration": 4.349271,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "02a91dc1-cbd9-4ea1-90f6-dadec47b8cea",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-29",
+      "run_id": "2d348b20-8513-41a6-ad81-61ab0be56167",
+      "run_status": "SUCCESS",
+      "start_time": 1794728142.511261,
+      "end_time": 1794728355.993784,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-29",
+      "metadata": {
+        "partition_key": "2024-01-29",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 84547,
+        "producer_rate_rows_per_second": 773.4709204820074,
+        "wait_time_seconds": 18.024,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 84547,
+        "expected_rows": 84547
+      }
+    },
+    {
+      "source_label": "2024-01-29",
+      "run_id": "2d348b20-8513-41a6-ad81-61ab0be56167",
+      "run_status": "SUCCESS",
+      "start_time": 1794728142.511261,
+      "end_time": 1794728355.993784,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-29",
+      "metadata": {
+        "Execution Duration": 4.695633,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "1de64877-b556-4f9b-8a4b-6fe37bdf688e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-29",
+      "run_id": "2d348b20-8513-41a6-ad81-61ab0be56167",
+      "run_status": "SUCCESS",
+      "start_time": 1794728142.511261,
+      "end_time": 1794728355.993784,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-29",
+      "metadata": {
+        "Execution Duration": 4.08939,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "1de64877-b556-4f9b-8a4b-6fe37bdf688e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-29",
+      "run_id": "2d348b20-8513-41a6-ad81-61ab0be56167",
+      "run_status": "SUCCESS",
+      "start_time": 1794728142.511261,
+      "end_time": 1794728355.993784,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-29",
+      "metadata": {
+        "Execution Duration": 3.916527,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "1de64877-b556-4f9b-8a4b-6fe37bdf688e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-29",
+      "run_id": "2d348b20-8513-41a6-ad81-61ab0be56167",
+      "run_status": "SUCCESS",
+      "start_time": 1794728142.511261,
+      "end_time": 1794728355.993784,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-29",
+      "metadata": {
+        "Execution Duration": 1.944298,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "1de64877-b556-4f9b-8a4b-6fe37bdf688e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-29",
+      "run_id": "2d348b20-8513-41a6-ad81-61ab0be56167",
+      "run_status": "SUCCESS",
+      "start_time": 1794728142.511261,
+      "end_time": 1794728355.993784,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-29",
+      "metadata": {
+        "Execution Duration": 3.762735,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "1de64877-b556-4f9b-8a4b-6fe37bdf688e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-28",
+      "run_id": "6886ea1e-3c69-427a-b68e-57f933995e8c",
+      "run_status": "SUCCESS",
+      "start_time": 1794728369.863571,
+      "end_time": 1794728614.091626,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-28",
+      "metadata": {
+        "partition_key": "2024-01-28",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 92837,
+        "producer_rate_rows_per_second": 566.6981831971536,
+        "wait_time_seconds": 8.011,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 92837,
+        "expected_rows": 92837
+      }
+    },
+    {
+      "source_label": "2024-01-28",
+      "run_id": "6886ea1e-3c69-427a-b68e-57f933995e8c",
+      "run_status": "SUCCESS",
+      "start_time": 1794728369.863571,
+      "end_time": 1794728614.091626,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-28",
+      "metadata": {
+        "Execution Duration": 4.491688,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "88e376b0-75f3-406f-9e83-3bebdcdd5218",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-28",
+      "run_id": "6886ea1e-3c69-427a-b68e-57f933995e8c",
+      "run_status": "SUCCESS",
+      "start_time": 1794728369.863571,
+      "end_time": 1794728614.091626,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-28",
+      "metadata": {
+        "Execution Duration": 4.777026,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "88e376b0-75f3-406f-9e83-3bebdcdd5218",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-28",
+      "run_id": "6886ea1e-3c69-427a-b68e-57f933995e8c",
+      "run_status": "SUCCESS",
+      "start_time": 1794728369.863571,
+      "end_time": 1794728614.091626,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-28",
+      "metadata": {
+        "Execution Duration": 4.164222,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "88e376b0-75f3-406f-9e83-3bebdcdd5218",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-28",
+      "run_id": "6886ea1e-3c69-427a-b68e-57f933995e8c",
+      "run_status": "SUCCESS",
+      "start_time": 1794728369.863571,
+      "end_time": 1794728614.091626,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-28",
+      "metadata": {
+        "Execution Duration": 1.655268,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "88e376b0-75f3-406f-9e83-3bebdcdd5218",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-28",
+      "run_id": "6886ea1e-3c69-427a-b68e-57f933995e8c",
+      "run_status": "SUCCESS",
+      "start_time": 1794728369.863571,
+      "end_time": 1794728614.091626,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-28",
+      "metadata": {
+        "Execution Duration": 4.099843,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "88e376b0-75f3-406f-9e83-3bebdcdd5218",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-27",
+      "run_id": "ac0632a5-f954-4a60-a67d-f5e32ebd518d",
+      "run_status": "SUCCESS",
+      "start_time": 1794728623.077621,
+      "end_time": 1794728860.056255,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-27",
+      "metadata": {
+        "partition_key": "2024-01-27",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 110515,
+        "producer_rate_rows_per_second": 671.1458093323008,
+        "wait_time_seconds": 12.007,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 110515,
+        "expected_rows": 110515
+      }
+    },
+    {
+      "source_label": "2024-01-27",
+      "run_id": "ac0632a5-f954-4a60-a67d-f5e32ebd518d",
+      "run_status": "SUCCESS",
+      "start_time": 1794728623.077621,
+      "end_time": 1794728860.056255,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-27",
+      "metadata": {
+        "Execution Duration": 3.915453,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "13f3e415-1c0a-4964-bb7c-c19e3371ce0d",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-27",
+      "run_id": "ac0632a5-f954-4a60-a67d-f5e32ebd518d",
+      "run_status": "SUCCESS",
+      "start_time": 1794728623.077621,
+      "end_time": 1794728860.056255,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-27",
+      "metadata": {
+        "Execution Duration": 4.404358,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "13f3e415-1c0a-4964-bb7c-c19e3371ce0d",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-27",
+      "run_id": "ac0632a5-f954-4a60-a67d-f5e32ebd518d",
+      "run_status": "SUCCESS",
+      "start_time": 1794728623.077621,
+      "end_time": 1794728860.056255,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-27",
+      "metadata": {
+        "Execution Duration": 3.204277,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "13f3e415-1c0a-4964-bb7c-c19e3371ce0d",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-27",
+      "run_id": "ac0632a5-f954-4a60-a67d-f5e32ebd518d",
+      "run_status": "SUCCESS",
+      "start_time": 1794728623.077621,
+      "end_time": 1794728860.056255,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-27",
+      "metadata": {
+        "Execution Duration": 1.356622,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "13f3e415-1c0a-4964-bb7c-c19e3371ce0d",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-27",
+      "run_id": "ac0632a5-f954-4a60-a67d-f5e32ebd518d",
+      "run_status": "SUCCESS",
+      "start_time": 1794728623.077621,
+      "end_time": 1794728860.056255,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-27",
+      "metadata": {
+        "Execution Duration": 3.079032,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "13f3e415-1c0a-4964-bb7c-c19e3371ce0d",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-26",
+      "run_id": "16285628-f850-47cc-8494-b21a5ef61306",
+      "run_status": "SUCCESS",
+      "start_time": 1794728873.01405,
+      "end_time": 1794729039.210215,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-26",
+      "metadata": {
+        "partition_key": "2024-01-26",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 105804,
+        "producer_rate_rows_per_second": 932.7377860459285,
+        "wait_time_seconds": 4.002,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 105804,
+        "expected_rows": 105804
+      }
+    },
+    {
+      "source_label": "2024-01-26",
+      "run_id": "16285628-f850-47cc-8494-b21a5ef61306",
+      "run_status": "SUCCESS",
+      "start_time": 1794728873.01405,
+      "end_time": 1794729039.210215,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-26",
+      "metadata": {
+        "Execution Duration": 2.273241,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "c29e9682-bac2-4907-a984-9b87790a775e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-26",
+      "run_id": "16285628-f850-47cc-8494-b21a5ef61306",
+      "run_status": "SUCCESS",
+      "start_time": 1794728873.01405,
+      "end_time": 1794729039.210215,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-26",
+      "metadata": {
+        "Execution Duration": 3.059472,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "c29e9682-bac2-4907-a984-9b87790a775e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-26",
+      "run_id": "16285628-f850-47cc-8494-b21a5ef61306",
+      "run_status": "SUCCESS",
+      "start_time": 1794728873.01405,
+      "end_time": 1794729039.210215,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-26",
+      "metadata": {
+        "Execution Duration": 3.476579,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "c29e9682-bac2-4907-a984-9b87790a775e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-26",
+      "run_id": "16285628-f850-47cc-8494-b21a5ef61306",
+      "run_status": "SUCCESS",
+      "start_time": 1794728873.01405,
+      "end_time": 1794729039.210215,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-26",
+      "metadata": {
+        "Execution Duration": 1.199732,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "c29e9682-bac2-4907-a984-9b87790a775e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-26",
+      "run_id": "16285628-f850-47cc-8494-b21a5ef61306",
+      "run_status": "SUCCESS",
+      "start_time": 1794728873.01405,
+      "end_time": 1794729039.210215,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-26",
+      "metadata": {
+        "Execution Duration": 2.75245,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "c29e9682-bac2-4907-a984-9b87790a775e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-25",
+      "run_id": "40a30a40-80ef-4687-a304-907674dbddbe",
+      "run_status": "SUCCESS",
+      "start_time": 1794729053.410199,
+      "end_time": 1794729223.292166,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-25",
+      "metadata": {
+        "partition_key": "2024-01-25",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 110318,
+        "producer_rate_rows_per_second": 975.2337636854284,
+        "wait_time_seconds": 4.002,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 110318,
+        "expected_rows": 110318
+      }
+    },
+    {
+      "source_label": "2024-01-25",
+      "run_id": "40a30a40-80ef-4687-a304-907674dbddbe",
+      "run_status": "SUCCESS",
+      "start_time": 1794729053.410199,
+      "end_time": 1794729223.292166,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-25",
+      "metadata": {
+        "Execution Duration": 2.354212,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "1092ecdf-e4f8-4103-b0ff-69d6a1fa6eb2",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-25",
+      "run_id": "40a30a40-80ef-4687-a304-907674dbddbe",
+      "run_status": "SUCCESS",
+      "start_time": 1794729053.410199,
+      "end_time": 1794729223.292166,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-25",
+      "metadata": {
+        "Execution Duration": 3.730689,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "1092ecdf-e4f8-4103-b0ff-69d6a1fa6eb2",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-25",
+      "run_id": "40a30a40-80ef-4687-a304-907674dbddbe",
+      "run_status": "SUCCESS",
+      "start_time": 1794729053.410199,
+      "end_time": 1794729223.292166,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-25",
+      "metadata": {
+        "Execution Duration": 4.505089,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "1092ecdf-e4f8-4103-b0ff-69d6a1fa6eb2",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-25",
+      "run_id": "40a30a40-80ef-4687-a304-907674dbddbe",
+      "run_status": "SUCCESS",
+      "start_time": 1794729053.410199,
+      "end_time": 1794729223.292166,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-25",
+      "metadata": {
+        "Execution Duration": 1.370209,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "1092ecdf-e4f8-4103-b0ff-69d6a1fa6eb2",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-25",
+      "run_id": "40a30a40-80ef-4687-a304-907674dbddbe",
+      "run_status": "SUCCESS",
+      "start_time": 1794729053.410199,
+      "end_time": 1794729223.292166,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-25",
+      "metadata": {
+        "Execution Duration": 4.203634,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "1092ecdf-e4f8-4103-b0ff-69d6a1fa6eb2",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-24",
+      "run_id": "4d3bcbaa-dea4-405a-b7a5-b03fb7191881",
+      "run_status": "SUCCESS",
+      "start_time": 1794729233.814425,
+      "end_time": 1794729410.664384,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-24",
+      "metadata": {
+        "partition_key": "2024-01-24",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 105120,
+        "producer_rate_rows_per_second": 912.9439609393712,
+        "wait_time_seconds": 12.008,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 105120,
+        "expected_rows": 105120
+      }
+    },
+    {
+      "source_label": "2024-01-24",
+      "run_id": "4d3bcbaa-dea4-405a-b7a5-b03fb7191881",
+      "run_status": "SUCCESS",
+      "start_time": 1794729233.814425,
+      "end_time": 1794729410.664384,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-24",
+      "metadata": {
+        "Execution Duration": 3.402265,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "a486fab0-0da4-48b4-93ce-2534dcabf5cd",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-24",
+      "run_id": "4d3bcbaa-dea4-405a-b7a5-b03fb7191881",
+      "run_status": "SUCCESS",
+      "start_time": 1794729233.814425,
+      "end_time": 1794729410.664384,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-24",
+      "metadata": {
+        "Execution Duration": 4.054643,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "a486fab0-0da4-48b4-93ce-2534dcabf5cd",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-24",
+      "run_id": "4d3bcbaa-dea4-405a-b7a5-b03fb7191881",
+      "run_status": "SUCCESS",
+      "start_time": 1794729233.814425,
+      "end_time": 1794729410.664384,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-24",
+      "metadata": {
+        "Execution Duration": 3.271848,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "a486fab0-0da4-48b4-93ce-2534dcabf5cd",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-24",
+      "run_id": "4d3bcbaa-dea4-405a-b7a5-b03fb7191881",
+      "run_status": "SUCCESS",
+      "start_time": 1794729233.814425,
+      "end_time": 1794729410.664384,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-24",
+      "metadata": {
+        "Execution Duration": 1.376411,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "a486fab0-0da4-48b4-93ce-2534dcabf5cd",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-24",
+      "run_id": "4d3bcbaa-dea4-405a-b7a5-b03fb7191881",
+      "run_status": "SUCCESS",
+      "start_time": 1794729233.814425,
+      "end_time": 1794729410.664384,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-24",
+      "metadata": {
+        "Execution Duration": 3.418658,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "a486fab0-0da4-48b4-93ce-2534dcabf5cd",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-23",
+      "run_id": "cf5eeeb5-d530-45b6-a707-7df9adb96318",
+      "run_status": "SUCCESS",
+      "start_time": 1794729554.592675,
+      "end_time": 1794729718.838866,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-23",
+      "metadata": {
+        "partition_key": "2024-01-23",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 99891,
+        "producer_rate_rows_per_second": 945.7324958864189,
+        "wait_time_seconds": 12.008,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 99891,
+        "expected_rows": 99891
+      }
+    },
+    {
+      "source_label": "2024-01-23",
+      "run_id": "cf5eeeb5-d530-45b6-a707-7df9adb96318",
+      "run_status": "SUCCESS",
+      "start_time": 1794729554.592675,
+      "end_time": 1794729718.838866,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-23",
+      "metadata": {
+        "Execution Duration": 2.460009,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "42316d41-0b49-450f-9db7-f33ac89bcf29",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-23",
+      "run_id": "cf5eeeb5-d530-45b6-a707-7df9adb96318",
+      "run_status": "SUCCESS",
+      "start_time": 1794729554.592675,
+      "end_time": 1794729718.838866,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-23",
+      "metadata": {
+        "Execution Duration": 4.031231,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "42316d41-0b49-450f-9db7-f33ac89bcf29",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-23",
+      "run_id": "cf5eeeb5-d530-45b6-a707-7df9adb96318",
+      "run_status": "SUCCESS",
+      "start_time": 1794729554.592675,
+      "end_time": 1794729718.838866,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-23",
+      "metadata": {
+        "Execution Duration": 3.291934,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "42316d41-0b49-450f-9db7-f33ac89bcf29",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-23",
+      "run_id": "cf5eeeb5-d530-45b6-a707-7df9adb96318",
+      "run_status": "SUCCESS",
+      "start_time": 1794729554.592675,
+      "end_time": 1794729718.838866,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-23",
+      "metadata": {
+        "Execution Duration": 1.386272,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "42316d41-0b49-450f-9db7-f33ac89bcf29",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-23",
+      "run_id": "cf5eeeb5-d530-45b6-a707-7df9adb96318",
+      "run_status": "SUCCESS",
+      "start_time": 1794729554.592675,
+      "end_time": 1794729718.838866,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-23",
+      "metadata": {
+        "Execution Duration": 3.235333,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "42316d41-0b49-450f-9db7-f33ac89bcf29",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-22",
+      "run_id": "4c55d572-bb8d-4bb0-a5c4-cf5782af928a",
+      "run_status": "SUCCESS",
+      "start_time": 1794729729.685242,
+      "end_time": 1794729879.812376,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-22",
+      "metadata": {
+        "partition_key": "2024-01-22",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 85650,
+        "producer_rate_rows_per_second": 884.09007151515,
+        "wait_time_seconds": 4.003,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 85650,
+        "expected_rows": 85650
+      }
+    },
+    {
+      "source_label": "2024-01-22",
+      "run_id": "4c55d572-bb8d-4bb0-a5c4-cf5782af928a",
+      "run_status": "SUCCESS",
+      "start_time": 1794729729.685242,
+      "end_time": 1794729879.812376,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-22",
+      "metadata": {
+        "Execution Duration": 2.491389,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "edd08b5f-be6b-45bc-867a-cf5eb129ac82",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-22",
+      "run_id": "4c55d572-bb8d-4bb0-a5c4-cf5782af928a",
+      "run_status": "SUCCESS",
+      "start_time": 1794729729.685242,
+      "end_time": 1794729879.812376,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-22",
+      "metadata": {
+        "Execution Duration": 3.806707,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "edd08b5f-be6b-45bc-867a-cf5eb129ac82",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-22",
+      "run_id": "4c55d572-bb8d-4bb0-a5c4-cf5782af928a",
+      "run_status": "SUCCESS",
+      "start_time": 1794729729.685242,
+      "end_time": 1794729879.812376,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-22",
+      "metadata": {
+        "Execution Duration": 3.054221,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "edd08b5f-be6b-45bc-867a-cf5eb129ac82",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-22",
+      "run_id": "4c55d572-bb8d-4bb0-a5c4-cf5782af928a",
+      "run_status": "SUCCESS",
+      "start_time": 1794729729.685242,
+      "end_time": 1794729879.812376,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-22",
+      "metadata": {
+        "Execution Duration": 1.258002,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "edd08b5f-be6b-45bc-867a-cf5eb129ac82",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-22",
+      "run_id": "4c55d572-bb8d-4bb0-a5c4-cf5782af928a",
+      "run_status": "SUCCESS",
+      "start_time": 1794729729.685242,
+      "end_time": 1794729879.812376,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-22",
+      "metadata": {
+        "Execution Duration": 3.42695,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "edd08b5f-be6b-45bc-867a-cf5eb129ac82",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-21",
+      "run_id": "fb953ba0-bdb1-48bc-b03c-a88aa1fadf1f",
+      "run_status": "SUCCESS",
+      "start_time": 1794729885.54389,
+      "end_time": 1794730040.216709,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-21",
+      "metadata": {
+        "partition_key": "2024-01-21",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 84502,
+        "producer_rate_rows_per_second": 848.9287727417512,
+        "wait_time_seconds": 6.005,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 84502,
+        "expected_rows": 84502
+      }
+    },
+    {
+      "source_label": "2024-01-21",
+      "run_id": "fb953ba0-bdb1-48bc-b03c-a88aa1fadf1f",
+      "run_status": "SUCCESS",
+      "start_time": 1794729885.54389,
+      "end_time": 1794730040.216709,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-21",
+      "metadata": {
+        "Execution Duration": 2.789953,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "3bb18b2e-dbab-4a40-8c0d-de8c8176378b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-21",
+      "run_id": "fb953ba0-bdb1-48bc-b03c-a88aa1fadf1f",
+      "run_status": "SUCCESS",
+      "start_time": 1794729885.54389,
+      "end_time": 1794730040.216709,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-21",
+      "metadata": {
+        "Execution Duration": 2.915427,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "3bb18b2e-dbab-4a40-8c0d-de8c8176378b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-21",
+      "run_id": "fb953ba0-bdb1-48bc-b03c-a88aa1fadf1f",
+      "run_status": "SUCCESS",
+      "start_time": 1794729885.54389,
+      "end_time": 1794730040.216709,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-21",
+      "metadata": {
+        "Execution Duration": 3.262996,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "3bb18b2e-dbab-4a40-8c0d-de8c8176378b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-21",
+      "run_id": "fb953ba0-bdb1-48bc-b03c-a88aa1fadf1f",
+      "run_status": "SUCCESS",
+      "start_time": 1794729885.54389,
+      "end_time": 1794730040.216709,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-21",
+      "metadata": {
+        "Execution Duration": 1.123958,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "3bb18b2e-dbab-4a40-8c0d-de8c8176378b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-21",
+      "run_id": "fb953ba0-bdb1-48bc-b03c-a88aa1fadf1f",
+      "run_status": "SUCCESS",
+      "start_time": 1794729885.54389,
+      "end_time": 1794730040.216709,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-21",
+      "metadata": {
+        "Execution Duration": 3.016802,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "3bb18b2e-dbab-4a40-8c0d-de8c8176378b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-20",
+      "run_id": "dd190a74-3200-4fe7-ae5a-b4546e9395bb",
+      "run_status": "SUCCESS",
+      "start_time": 1794730051.122062,
+      "end_time": 1794730220.183687,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-20",
+      "metadata": {
+        "partition_key": "2024-01-20",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 108768,
+        "producer_rate_rows_per_second": 973.6498877574231,
+        "wait_time_seconds": 8.004,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 108768,
+        "expected_rows": 108768
+      }
+    },
+    {
+      "source_label": "2024-01-20",
+      "run_id": "dd190a74-3200-4fe7-ae5a-b4546e9395bb",
+      "run_status": "SUCCESS",
+      "start_time": 1794730051.122062,
+      "end_time": 1794730220.183687,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-20",
+      "metadata": {
+        "Execution Duration": 2.446757,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "04bc7bd4-5d15-43f9-acf0-402af3013b1b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-20",
+      "run_id": "dd190a74-3200-4fe7-ae5a-b4546e9395bb",
+      "run_status": "SUCCESS",
+      "start_time": 1794730051.122062,
+      "end_time": 1794730220.183687,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-20",
+      "metadata": {
+        "Execution Duration": 3.926032,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "04bc7bd4-5d15-43f9-acf0-402af3013b1b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-20",
+      "run_id": "dd190a74-3200-4fe7-ae5a-b4546e9395bb",
+      "run_status": "SUCCESS",
+      "start_time": 1794730051.122062,
+      "end_time": 1794730220.183687,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-20",
+      "metadata": {
+        "Execution Duration": 3.489687,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "04bc7bd4-5d15-43f9-acf0-402af3013b1b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-20",
+      "run_id": "dd190a74-3200-4fe7-ae5a-b4546e9395bb",
+      "run_status": "SUCCESS",
+      "start_time": 1794730051.122062,
+      "end_time": 1794730220.183687,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-20",
+      "metadata": {
+        "Execution Duration": 1.338575,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "04bc7bd4-5d15-43f9-acf0-402af3013b1b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-20",
+      "run_id": "dd190a74-3200-4fe7-ae5a-b4546e9395bb",
+      "run_status": "SUCCESS",
+      "start_time": 1794730051.122062,
+      "end_time": 1794730220.183687,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-20",
+      "metadata": {
+        "Execution Duration": 3.492833,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "04bc7bd4-5d15-43f9-acf0-402af3013b1b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-19",
+      "run_id": "987058ce-a1ae-4629-8e53-730d457e29ce",
+      "run_status": "SUCCESS",
+      "start_time": 1794730226.83937,
+      "end_time": 1794730390.569851,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-19",
+      "metadata": {
+        "partition_key": "2024-01-19",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 95951,
+        "producer_rate_rows_per_second": 927.3481013194086,
+        "wait_time_seconds": 12.009,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 95951,
+        "expected_rows": 95951
+      }
+    },
+    {
+      "source_label": "2024-01-19",
+      "run_id": "987058ce-a1ae-4629-8e53-730d457e29ce",
+      "run_status": "SUCCESS",
+      "start_time": 1794730226.83937,
+      "end_time": 1794730390.569851,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-19",
+      "metadata": {
+        "Execution Duration": 2.470048,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "c4354cff-6be0-4a82-b38b-06ce78f579a8",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-19",
+      "run_id": "987058ce-a1ae-4629-8e53-730d457e29ce",
+      "run_status": "SUCCESS",
+      "start_time": 1794730226.83937,
+      "end_time": 1794730390.569851,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-19",
+      "metadata": {
+        "Execution Duration": 3.365685,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "c4354cff-6be0-4a82-b38b-06ce78f579a8",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-19",
+      "run_id": "987058ce-a1ae-4629-8e53-730d457e29ce",
+      "run_status": "SUCCESS",
+      "start_time": 1794730226.83937,
+      "end_time": 1794730390.569851,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-19",
+      "metadata": {
+        "Execution Duration": 3.520993,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "c4354cff-6be0-4a82-b38b-06ce78f579a8",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-19",
+      "run_id": "987058ce-a1ae-4629-8e53-730d457e29ce",
+      "run_status": "SUCCESS",
+      "start_time": 1794730226.83937,
+      "end_time": 1794730390.569851,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-19",
+      "metadata": {
+        "Execution Duration": 1.010134,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "c4354cff-6be0-4a82-b38b-06ce78f579a8",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-19",
+      "run_id": "987058ce-a1ae-4629-8e53-730d457e29ce",
+      "run_status": "SUCCESS",
+      "start_time": 1794730226.83937,
+      "end_time": 1794730390.569851,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-19",
+      "metadata": {
+        "Execution Duration": 3.173374,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "c4354cff-6be0-4a82-b38b-06ce78f579a8",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-18",
+      "run_id": "54c363a6-cbee-4f0c-a241-1acc65c25b03",
+      "run_status": "SUCCESS",
+      "start_time": 1794730402.709247,
+      "end_time": 1794730574.405152,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-18",
+      "metadata": {
+        "partition_key": "2024-01-18",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 110358,
+        "producer_rate_rows_per_second": 967.3758563378256,
+        "wait_time_seconds": 6.005,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 110358,
+        "expected_rows": 110358
+      }
+    },
+    {
+      "source_label": "2024-01-18",
+      "run_id": "54c363a6-cbee-4f0c-a241-1acc65c25b03",
+      "run_status": "SUCCESS",
+      "start_time": 1794730402.709247,
+      "end_time": 1794730574.405152,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-18",
+      "metadata": {
+        "Execution Duration": 3.05481,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "b0ede5bc-7c59-40c6-a8cd-204aa98d81e3",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-18",
+      "run_id": "54c363a6-cbee-4f0c-a241-1acc65c25b03",
+      "run_status": "SUCCESS",
+      "start_time": 1794730402.709247,
+      "end_time": 1794730574.405152,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-18",
+      "metadata": {
+        "Execution Duration": 4.11979,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "b0ede5bc-7c59-40c6-a8cd-204aa98d81e3",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-18",
+      "run_id": "54c363a6-cbee-4f0c-a241-1acc65c25b03",
+      "run_status": "SUCCESS",
+      "start_time": 1794730402.709247,
+      "end_time": 1794730574.405152,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-18",
+      "metadata": {
+        "Execution Duration": 3.504909,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "b0ede5bc-7c59-40c6-a8cd-204aa98d81e3",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-18",
+      "run_id": "54c363a6-cbee-4f0c-a241-1acc65c25b03",
+      "run_status": "SUCCESS",
+      "start_time": 1794730402.709247,
+      "end_time": 1794730574.405152,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-18",
+      "metadata": {
+        "Execution Duration": 1.148646,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "b0ede5bc-7c59-40c6-a8cd-204aa98d81e3",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-18",
+      "run_id": "54c363a6-cbee-4f0c-a241-1acc65c25b03",
+      "run_status": "SUCCESS",
+      "start_time": 1794730402.709247,
+      "end_time": 1794730574.405152,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-18",
+      "metadata": {
+        "Execution Duration": 3.618879,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "b0ede5bc-7c59-40c6-a8cd-204aa98d81e3",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-17",
+      "run_id": "df1ccc42-04f4-45fa-8e21-ed74928a9703",
+      "run_status": "SUCCESS",
+      "start_time": 1794730582.956082,
+      "end_time": 1794730766.153259,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-17",
+      "metadata": {
+        "partition_key": "2024-01-17",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 110365,
+        "producer_rate_rows_per_second": 977.4318308356361,
+        "wait_time_seconds": 6.005,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 110365,
+        "expected_rows": 110365
+      }
+    },
+    {
+      "source_label": "2024-01-17",
+      "run_id": "df1ccc42-04f4-45fa-8e21-ed74928a9703",
+      "run_status": "SUCCESS",
+      "start_time": 1794730582.956082,
+      "end_time": 1794730766.153259,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-17",
+      "metadata": {
+        "Execution Duration": 3.453652,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "6b0c230f-d18b-42e6-a607-2265361d5c06",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-17",
+      "run_id": "df1ccc42-04f4-45fa-8e21-ed74928a9703",
+      "run_status": "SUCCESS",
+      "start_time": 1794730582.956082,
+      "end_time": 1794730766.153259,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-17",
+      "metadata": {
+        "Execution Duration": 4.731627,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "6b0c230f-d18b-42e6-a607-2265361d5c06",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-17",
+      "run_id": "df1ccc42-04f4-45fa-8e21-ed74928a9703",
+      "run_status": "SUCCESS",
+      "start_time": 1794730582.956082,
+      "end_time": 1794730766.153259,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-17",
+      "metadata": {
+        "Execution Duration": 4.373435,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "6b0c230f-d18b-42e6-a607-2265361d5c06",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-17",
+      "run_id": "df1ccc42-04f4-45fa-8e21-ed74928a9703",
+      "run_status": "SUCCESS",
+      "start_time": 1794730582.956082,
+      "end_time": 1794730766.153259,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-17",
+      "metadata": {
+        "Execution Duration": 1.621246,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "6b0c230f-d18b-42e6-a607-2265361d5c06",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-17",
+      "run_id": "df1ccc42-04f4-45fa-8e21-ed74928a9703",
+      "run_status": "SUCCESS",
+      "start_time": 1794730582.956082,
+      "end_time": 1794730766.153259,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-17",
+      "metadata": {
+        "Execution Duration": 3.188079,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "6b0c230f-d18b-42e6-a607-2265361d5c06",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-16",
+      "run_id": "ac71b8ae-c14e-4553-a9e9-4fde20033065",
+      "run_status": "SUCCESS",
+      "start_time": 1794730778.265088,
+      "end_time": 1794730942.621495,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-16",
+      "metadata": {
+        "partition_key": "2024-01-16",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 93057,
+        "producer_rate_rows_per_second": 905.8492001282082,
+        "wait_time_seconds": 10.007,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 93057,
+        "expected_rows": 93057
+      }
+    },
+    {
+      "source_label": "2024-01-16",
+      "run_id": "ac71b8ae-c14e-4553-a9e9-4fde20033065",
+      "run_status": "SUCCESS",
+      "start_time": 1794730778.265088,
+      "end_time": 1794730942.621495,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-16",
+      "metadata": {
+        "Execution Duration": 2.899223,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "3777ef11-87e9-4614-a57e-7d5f589d8745",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-16",
+      "run_id": "ac71b8ae-c14e-4553-a9e9-4fde20033065",
+      "run_status": "SUCCESS",
+      "start_time": 1794730778.265088,
+      "end_time": 1794730942.621495,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-16",
+      "metadata": {
+        "Execution Duration": 4.280722,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "3777ef11-87e9-4614-a57e-7d5f589d8745",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-16",
+      "run_id": "ac71b8ae-c14e-4553-a9e9-4fde20033065",
+      "run_status": "SUCCESS",
+      "start_time": 1794730778.265088,
+      "end_time": 1794730942.621495,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-16",
+      "metadata": {
+        "Execution Duration": 3.086206,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "3777ef11-87e9-4614-a57e-7d5f589d8745",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-16",
+      "run_id": "ac71b8ae-c14e-4553-a9e9-4fde20033065",
+      "run_status": "SUCCESS",
+      "start_time": 1794730778.265088,
+      "end_time": 1794730942.621495,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-16",
+      "metadata": {
+        "Execution Duration": 1.278526,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "3777ef11-87e9-4614-a57e-7d5f589d8745",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-16",
+      "run_id": "ac71b8ae-c14e-4553-a9e9-4fde20033065",
+      "run_status": "SUCCESS",
+      "start_time": 1794730778.265088,
+      "end_time": 1794730942.621495,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-16",
+      "metadata": {
+        "Execution Duration": 3.453606,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "3777ef11-87e9-4614-a57e-7d5f589d8745",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "outliers",
+      "run_id": "73e165cc-b06f-455c-b63c-1a2de0f77a27",
+      "run_status": "SUCCESS",
+      "start_time": 1794730958.581186,
+      "end_time": 1794731053.461434,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "outliers",
+      "metadata": {
+        "partition_key": "outliers",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 18,
+        "producer_rate_rows_per_second": 0.42457002574505054,
+        "wait_time_seconds": 10.007,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 18,
+        "expected_rows": 18
+      }
+    },
+    {
+      "source_label": "outliers",
+      "run_id": "73e165cc-b06f-455c-b63c-1a2de0f77a27",
+      "run_status": "SUCCESS",
+      "start_time": 1794730958.581186,
+      "end_time": 1794731053.461434,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "outliers",
+      "metadata": {
+        "Execution Duration": 2.15545,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "56630211-91f9-40ff-91b0-9bddda845674",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "outliers",
+      "run_id": "73e165cc-b06f-455c-b63c-1a2de0f77a27",
+      "run_status": "SUCCESS",
+      "start_time": 1794730958.581186,
+      "end_time": 1794731053.461434,
+      "asset_key": "staging/stg_trips",
+      "partition": "outliers",
+      "metadata": {
+        "Execution Duration": 2.440554,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "56630211-91f9-40ff-91b0-9bddda845674",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "outliers",
+      "run_id": "73e165cc-b06f-455c-b63c-1a2de0f77a27",
+      "run_status": "SUCCESS",
+      "start_time": 1794730958.581186,
+      "end_time": 1794731053.461434,
+      "asset_key": "silver/silver_trips",
+      "partition": "outliers",
+      "metadata": {
+        "Execution Duration": 0.475323,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "56630211-91f9-40ff-91b0-9bddda845674",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "outliers",
+      "run_id": "73e165cc-b06f-455c-b63c-1a2de0f77a27",
+      "run_status": "SUCCESS",
+      "start_time": 1794730958.581186,
+      "end_time": 1794731053.461434,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "outliers",
+      "metadata": {
+        "Execution Duration": 0.6154,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "56630211-91f9-40ff-91b0-9bddda845674",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "outliers",
+      "run_id": "73e165cc-b06f-455c-b63c-1a2de0f77a27",
+      "run_status": "SUCCESS",
+      "start_time": 1794730958.581186,
+      "end_time": 1794731053.461434,
+      "asset_key": "gold/fact_trips",
+      "partition": "outliers",
+      "metadata": {
+        "Execution Duration": 1.798037,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "56630211-91f9-40ff-91b0-9bddda845674",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-15",
+      "run_id": "8200aa56-2b2d-4a0e-a512-bc9833af9a94",
+      "run_status": "SUCCESS",
+      "start_time": 1794731064.487137,
+      "end_time": 1794731226.324298,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-15",
+      "metadata": {
+        "partition_key": "2024-01-15",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 77033,
+        "producer_rate_rows_per_second": 805.8316111473425,
+        "wait_time_seconds": 14.011,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 77033,
+        "expected_rows": 77033
+      }
+    },
+    {
+      "source_label": "2024-01-15",
+      "run_id": "8200aa56-2b2d-4a0e-a512-bc9833af9a94",
+      "run_status": "SUCCESS",
+      "start_time": 1794731064.487137,
+      "end_time": 1794731226.324298,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-15",
+      "metadata": {
+        "Execution Duration": 3.988017,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "c9a5a145-69ee-45cb-8439-e073b72e1627",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-15",
+      "run_id": "8200aa56-2b2d-4a0e-a512-bc9833af9a94",
+      "run_status": "SUCCESS",
+      "start_time": 1794731064.487137,
+      "end_time": 1794731226.324298,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-15",
+      "metadata": {
+        "Execution Duration": 4.813832,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "c9a5a145-69ee-45cb-8439-e073b72e1627",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-15",
+      "run_id": "8200aa56-2b2d-4a0e-a512-bc9833af9a94",
+      "run_status": "SUCCESS",
+      "start_time": 1794731064.487137,
+      "end_time": 1794731226.324298,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-15",
+      "metadata": {
+        "Execution Duration": 3.505365,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "c9a5a145-69ee-45cb-8439-e073b72e1627",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-15",
+      "run_id": "8200aa56-2b2d-4a0e-a512-bc9833af9a94",
+      "run_status": "SUCCESS",
+      "start_time": 1794731064.487137,
+      "end_time": 1794731226.324298,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-15",
+      "metadata": {
+        "Execution Duration": 1.205049,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "c9a5a145-69ee-45cb-8439-e073b72e1627",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-15",
+      "run_id": "8200aa56-2b2d-4a0e-a512-bc9833af9a94",
+      "run_status": "SUCCESS",
+      "start_time": 1794731064.487137,
+      "end_time": 1794731226.324298,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-15",
+      "metadata": {
+        "Execution Duration": 3.615568,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "c9a5a145-69ee-45cb-8439-e073b72e1627",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-14",
+      "run_id": "bea5c238-ac65-4cba-9306-599cea941754",
+      "run_status": "SUCCESS",
+      "start_time": 1794731239.779924,
+      "end_time": 1794731412.7866,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-14",
+      "metadata": {
+        "partition_key": "2024-01-14",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 94420,
+        "producer_rate_rows_per_second": 845.5967288631402,
+        "wait_time_seconds": 10.008,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 94420,
+        "expected_rows": 94420
+      }
+    },
+    {
+      "source_label": "2024-01-14",
+      "run_id": "bea5c238-ac65-4cba-9306-599cea941754",
+      "run_status": "SUCCESS",
+      "start_time": 1794731239.779924,
+      "end_time": 1794731412.7866,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-14",
+      "metadata": {
+        "Execution Duration": 2.797129,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "9d9cfa87-18d6-4477-b428-6744680c0118",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-14",
+      "run_id": "bea5c238-ac65-4cba-9306-599cea941754",
+      "run_status": "SUCCESS",
+      "start_time": 1794731239.779924,
+      "end_time": 1794731412.7866,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-14",
+      "metadata": {
+        "Execution Duration": 4.227754,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "9d9cfa87-18d6-4477-b428-6744680c0118",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-14",
+      "run_id": "bea5c238-ac65-4cba-9306-599cea941754",
+      "run_status": "SUCCESS",
+      "start_time": 1794731239.779924,
+      "end_time": 1794731412.7866,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-14",
+      "metadata": {
+        "Execution Duration": 3.49421,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "9d9cfa87-18d6-4477-b428-6744680c0118",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-14",
+      "run_id": "bea5c238-ac65-4cba-9306-599cea941754",
+      "run_status": "SUCCESS",
+      "start_time": 1794731239.779924,
+      "end_time": 1794731412.7866,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-14",
+      "metadata": {
+        "Execution Duration": 1.187182,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "9d9cfa87-18d6-4477-b428-6744680c0118",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-14",
+      "run_id": "bea5c238-ac65-4cba-9306-599cea941754",
+      "run_status": "SUCCESS",
+      "start_time": 1794731239.779924,
+      "end_time": 1794731412.7866,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-14",
+      "metadata": {
+        "Execution Duration": 3.634247,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "9d9cfa87-18d6-4477-b428-6744680c0118",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-13",
+      "run_id": "a3af1705-b394-4e51-9f84-d3c5752ce64e",
+      "run_status": "SUCCESS",
+      "start_time": 1794731420.354982,
+      "end_time": 1794731597.53824,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-13",
+      "metadata": {
+        "partition_key": "2024-01-13",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 104758,
+        "producer_rate_rows_per_second": 943.2016286038087,
+        "wait_time_seconds": 10.006,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 104758,
+        "expected_rows": 104758
+      }
+    },
+    {
+      "source_label": "2024-01-13",
+      "run_id": "a3af1705-b394-4e51-9f84-d3c5752ce64e",
+      "run_status": "SUCCESS",
+      "start_time": 1794731420.354982,
+      "end_time": 1794731597.53824,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-13",
+      "metadata": {
+        "Execution Duration": 2.888081,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "828ba8ca-1000-472b-ab9a-211d8206ea37",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-13",
+      "run_id": "a3af1705-b394-4e51-9f84-d3c5752ce64e",
+      "run_status": "SUCCESS",
+      "start_time": 1794731420.354982,
+      "end_time": 1794731597.53824,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-13",
+      "metadata": {
+        "Execution Duration": 4.537686,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "828ba8ca-1000-472b-ab9a-211d8206ea37",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-13",
+      "run_id": "a3af1705-b394-4e51-9f84-d3c5752ce64e",
+      "run_status": "SUCCESS",
+      "start_time": 1794731420.354982,
+      "end_time": 1794731597.53824,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-13",
+      "metadata": {
+        "Execution Duration": 3.424628,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "828ba8ca-1000-472b-ab9a-211d8206ea37",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-13",
+      "run_id": "a3af1705-b394-4e51-9f84-d3c5752ce64e",
+      "run_status": "SUCCESS",
+      "start_time": 1794731420.354982,
+      "end_time": 1794731597.53824,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-13",
+      "metadata": {
+        "Execution Duration": 1.521875,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "828ba8ca-1000-472b-ab9a-211d8206ea37",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-13",
+      "run_id": "a3af1705-b394-4e51-9f84-d3c5752ce64e",
+      "run_status": "SUCCESS",
+      "start_time": 1794731420.354982,
+      "end_time": 1794731597.53824,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-13",
+      "metadata": {
+        "Execution Duration": 4.055082,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "828ba8ca-1000-472b-ab9a-211d8206ea37",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-12",
+      "run_id": "4b1445b7-98a6-4ccc-a3f8-c4a9dced590c",
+      "run_status": "SUCCESS",
+      "start_time": 1794731606.518049,
+      "end_time": 1794731787.856932,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-12",
+      "metadata": {
+        "partition_key": "2024-01-12",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 103655,
+        "producer_rate_rows_per_second": 866.1561043135517,
+        "wait_time_seconds": 6.005,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 103655,
+        "expected_rows": 103655
+      }
+    },
+    {
+      "source_label": "2024-01-12",
+      "run_id": "4b1445b7-98a6-4ccc-a3f8-c4a9dced590c",
+      "run_status": "SUCCESS",
+      "start_time": 1794731606.518049,
+      "end_time": 1794731787.856932,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-12",
+      "metadata": {
+        "Execution Duration": 3.096405,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "29fb7f88-3e77-401b-80b3-a47316804083",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-12",
+      "run_id": "4b1445b7-98a6-4ccc-a3f8-c4a9dced590c",
+      "run_status": "SUCCESS",
+      "start_time": 1794731606.518049,
+      "end_time": 1794731787.856932,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-12",
+      "metadata": {
+        "Execution Duration": 4.855481,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "29fb7f88-3e77-401b-80b3-a47316804083",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-12",
+      "run_id": "4b1445b7-98a6-4ccc-a3f8-c4a9dced590c",
+      "run_status": "SUCCESS",
+      "start_time": 1794731606.518049,
+      "end_time": 1794731787.856932,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-12",
+      "metadata": {
+        "Execution Duration": 3.429204,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "29fb7f88-3e77-401b-80b3-a47316804083",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-12",
+      "run_id": "4b1445b7-98a6-4ccc-a3f8-c4a9dced590c",
+      "run_status": "SUCCESS",
+      "start_time": 1794731606.518049,
+      "end_time": 1794731787.856932,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-12",
+      "metadata": {
+        "Execution Duration": 1.173005,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "29fb7f88-3e77-401b-80b3-a47316804083",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-12",
+      "run_id": "4b1445b7-98a6-4ccc-a3f8-c4a9dced590c",
+      "run_status": "SUCCESS",
+      "start_time": 1794731606.518049,
+      "end_time": 1794731787.856932,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-12",
+      "metadata": {
+        "Execution Duration": 4.189645,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "29fb7f88-3e77-401b-80b3-a47316804083",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-11",
+      "run_id": "c7830276-3243-46de-9a82-ba010dfead69",
+      "run_status": "SUCCESS",
+      "start_time": 1794731796.95855,
+      "end_time": 1794731967.543021,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-11",
+      "metadata": {
+        "partition_key": "2024-01-11",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 105010,
+        "producer_rate_rows_per_second": 967.2657904561706,
+        "wait_time_seconds": 6.004,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 105010,
+        "expected_rows": 105010
+      }
+    },
+    {
+      "source_label": "2024-01-11",
+      "run_id": "c7830276-3243-46de-9a82-ba010dfead69",
+      "run_status": "SUCCESS",
+      "start_time": 1794731796.95855,
+      "end_time": 1794731967.543021,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-11",
+      "metadata": {
+        "Execution Duration": 3.712323,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "e6fc974e-5f38-461f-beb5-daa5e805da30",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-11",
+      "run_id": "c7830276-3243-46de-9a82-ba010dfead69",
+      "run_status": "SUCCESS",
+      "start_time": 1794731796.95855,
+      "end_time": 1794731967.543021,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-11",
+      "metadata": {
+        "Execution Duration": 4.543176,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "e6fc974e-5f38-461f-beb5-daa5e805da30",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-11",
+      "run_id": "c7830276-3243-46de-9a82-ba010dfead69",
+      "run_status": "SUCCESS",
+      "start_time": 1794731796.95855,
+      "end_time": 1794731967.543021,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-11",
+      "metadata": {
+        "Execution Duration": 3.476506,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "e6fc974e-5f38-461f-beb5-daa5e805da30",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-11",
+      "run_id": "c7830276-3243-46de-9a82-ba010dfead69",
+      "run_status": "SUCCESS",
+      "start_time": 1794731796.95855,
+      "end_time": 1794731967.543021,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-11",
+      "metadata": {
+        "Execution Duration": 1.050038,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "e6fc974e-5f38-461f-beb5-daa5e805da30",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-11",
+      "run_id": "c7830276-3243-46de-9a82-ba010dfead69",
+      "run_status": "SUCCESS",
+      "start_time": 1794731796.95855,
+      "end_time": 1794731967.543021,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-11",
+      "metadata": {
+        "Execution Duration": 4.258622,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "e6fc974e-5f38-461f-beb5-daa5e805da30",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-10",
+      "run_id": "0466bb1e-7969-4da9-8e2b-f974d82d8dbb",
+      "run_status": "SUCCESS",
+      "start_time": 1794731977.88875,
+      "end_time": 1794732148.114756,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-10",
+      "metadata": {
+        "partition_key": "2024-01-10",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 95000,
+        "producer_rate_rows_per_second": 911.0991900295061,
+        "wait_time_seconds": 10.005,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 95000,
+        "expected_rows": 95000
+      }
+    },
+    {
+      "source_label": "2024-01-10",
+      "run_id": "0466bb1e-7969-4da9-8e2b-f974d82d8dbb",
+      "run_status": "SUCCESS",
+      "start_time": 1794731977.88875,
+      "end_time": 1794732148.114756,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-10",
+      "metadata": {
+        "Execution Duration": 3.149658,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "051ba8f3-dfcd-4f87-9e22-009865a0110b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-10",
+      "run_id": "0466bb1e-7969-4da9-8e2b-f974d82d8dbb",
+      "run_status": "SUCCESS",
+      "start_time": 1794731977.88875,
+      "end_time": 1794732148.114756,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-10",
+      "metadata": {
+        "Execution Duration": 4.885173,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "051ba8f3-dfcd-4f87-9e22-009865a0110b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-10",
+      "run_id": "0466bb1e-7969-4da9-8e2b-f974d82d8dbb",
+      "run_status": "SUCCESS",
+      "start_time": 1794731977.88875,
+      "end_time": 1794732148.114756,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-10",
+      "metadata": {
+        "Execution Duration": 3.591765,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "051ba8f3-dfcd-4f87-9e22-009865a0110b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-10",
+      "run_id": "0466bb1e-7969-4da9-8e2b-f974d82d8dbb",
+      "run_status": "SUCCESS",
+      "start_time": 1794731977.88875,
+      "end_time": 1794732148.114756,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-10",
+      "metadata": {
+        "Execution Duration": 1.183538,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "051ba8f3-dfcd-4f87-9e22-009865a0110b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-10",
+      "run_id": "0466bb1e-7969-4da9-8e2b-f974d82d8dbb",
+      "run_status": "SUCCESS",
+      "start_time": 1794731977.88875,
+      "end_time": 1794732148.114756,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-10",
+      "metadata": {
+        "Execution Duration": 4.307213,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "051ba8f3-dfcd-4f87-9e22-009865a0110b",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-09",
+      "run_id": "3005f57f-9db1-44c3-bb74-a265a82862b8",
+      "run_status": "SUCCESS",
+      "start_time": 1794732158.479696,
+      "end_time": 1794732328.884969,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-09",
+      "metadata": {
+        "partition_key": "2024-01-09",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 93962,
+        "producer_rate_rows_per_second": 902.9944534062096,
+        "wait_time_seconds": 10.006,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 93962,
+        "expected_rows": 93962
+      }
+    },
+    {
+      "source_label": "2024-01-09",
+      "run_id": "3005f57f-9db1-44c3-bb74-a265a82862b8",
+      "run_status": "SUCCESS",
+      "start_time": 1794732158.479696,
+      "end_time": 1794732328.884969,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-09",
+      "metadata": {
+        "Execution Duration": 3.086468,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "67afdc91-96c7-430a-8a17-3ae683e9a24e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-09",
+      "run_id": "3005f57f-9db1-44c3-bb74-a265a82862b8",
+      "run_status": "SUCCESS",
+      "start_time": 1794732158.479696,
+      "end_time": 1794732328.884969,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-09",
+      "metadata": {
+        "Execution Duration": 4.626685,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "67afdc91-96c7-430a-8a17-3ae683e9a24e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-09",
+      "run_id": "3005f57f-9db1-44c3-bb74-a265a82862b8",
+      "run_status": "SUCCESS",
+      "start_time": 1794732158.479696,
+      "end_time": 1794732328.884969,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-09",
+      "metadata": {
+        "Execution Duration": 3.580691,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "67afdc91-96c7-430a-8a17-3ae683e9a24e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-09",
+      "run_id": "3005f57f-9db1-44c3-bb74-a265a82862b8",
+      "run_status": "SUCCESS",
+      "start_time": 1794732158.479696,
+      "end_time": 1794732328.884969,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-09",
+      "metadata": {
+        "Execution Duration": 1.051067,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "67afdc91-96c7-430a-8a17-3ae683e9a24e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-09",
+      "run_id": "3005f57f-9db1-44c3-bb74-a265a82862b8",
+      "run_status": "SUCCESS",
+      "start_time": 1794732158.479696,
+      "end_time": 1794732328.884969,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-09",
+      "metadata": {
+        "Execution Duration": 4.403882,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "67afdc91-96c7-430a-8a17-3ae683e9a24e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-08",
+      "run_id": "e4bc890f-51b9-4127-b8a6-55711a19af2c",
+      "run_status": "SUCCESS",
+      "start_time": 1794732344.347234,
+      "end_time": 1794732508.698081,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-08",
+      "metadata": {
+        "partition_key": "2024-01-08",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 80034,
+        "producer_rate_rows_per_second": 833.537882320498,
+        "wait_time_seconds": 12.008,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 80034,
+        "expected_rows": 80034
+      }
+    },
+    {
+      "source_label": "2024-01-08",
+      "run_id": "e4bc890f-51b9-4127-b8a6-55711a19af2c",
+      "run_status": "SUCCESS",
+      "start_time": 1794732344.347234,
+      "end_time": 1794732508.698081,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-08",
+      "metadata": {
+        "Execution Duration": 3.779152,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "28ae647e-f61c-4dca-9401-b46eba3369e7",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-08",
+      "run_id": "e4bc890f-51b9-4127-b8a6-55711a19af2c",
+      "run_status": "SUCCESS",
+      "start_time": 1794732344.347234,
+      "end_time": 1794732508.698081,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-08",
+      "metadata": {
+        "Execution Duration": 4.335793,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "28ae647e-f61c-4dca-9401-b46eba3369e7",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-08",
+      "run_id": "e4bc890f-51b9-4127-b8a6-55711a19af2c",
+      "run_status": "SUCCESS",
+      "start_time": 1794732344.347234,
+      "end_time": 1794732508.698081,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-08",
+      "metadata": {
+        "Execution Duration": 3.113089,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "28ae647e-f61c-4dca-9401-b46eba3369e7",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-08",
+      "run_id": "e4bc890f-51b9-4127-b8a6-55711a19af2c",
+      "run_status": "SUCCESS",
+      "start_time": 1794732344.347234,
+      "end_time": 1794732508.698081,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-08",
+      "metadata": {
+        "Execution Duration": 1.046656,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "28ae647e-f61c-4dca-9401-b46eba3369e7",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-08",
+      "run_id": "e4bc890f-51b9-4127-b8a6-55711a19af2c",
+      "run_status": "SUCCESS",
+      "start_time": 1794732344.347234,
+      "end_time": 1794732508.698081,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-08",
+      "metadata": {
+        "Execution Duration": 3.869827,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "28ae647e-f61c-4dca-9401-b46eba3369e7",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-07",
+      "run_id": "8b611de9-72e9-4f6e-95b5-b79b41dbc67f",
+      "run_status": "SUCCESS",
+      "start_time": 1794732520.144597,
+      "end_time": 1794732671.681974,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-07",
+      "metadata": {
+        "partition_key": "2024-01-07",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 67543,
+        "producer_rate_rows_per_second": 775.5676856329096,
+        "wait_time_seconds": 6.005,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 67543,
+        "expected_rows": 67543
+      }
+    },
+    {
+      "source_label": "2024-01-07",
+      "run_id": "8b611de9-72e9-4f6e-95b5-b79b41dbc67f",
+      "run_status": "SUCCESS",
+      "start_time": 1794732520.144597,
+      "end_time": 1794732671.681974,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-07",
+      "metadata": {
+        "Execution Duration": 2.843462,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "bd916acd-2589-4206-bef3-ba1faa9f182e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-07",
+      "run_id": "8b611de9-72e9-4f6e-95b5-b79b41dbc67f",
+      "run_status": "SUCCESS",
+      "start_time": 1794732520.144597,
+      "end_time": 1794732671.681974,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-07",
+      "metadata": {
+        "Execution Duration": 4.584305,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "bd916acd-2589-4206-bef3-ba1faa9f182e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-07",
+      "run_id": "8b611de9-72e9-4f6e-95b5-b79b41dbc67f",
+      "run_status": "SUCCESS",
+      "start_time": 1794732520.144597,
+      "end_time": 1794732671.681974,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-07",
+      "metadata": {
+        "Execution Duration": 3.016956,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "bd916acd-2589-4206-bef3-ba1faa9f182e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-07",
+      "run_id": "8b611de9-72e9-4f6e-95b5-b79b41dbc67f",
+      "run_status": "SUCCESS",
+      "start_time": 1794732520.144597,
+      "end_time": 1794732671.681974,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-07",
+      "metadata": {
+        "Execution Duration": 0.932175,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "bd916acd-2589-4206-bef3-ba1faa9f182e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-07",
+      "run_id": "8b611de9-72e9-4f6e-95b5-b79b41dbc67f",
+      "run_status": "SUCCESS",
+      "start_time": 1794732520.144597,
+      "end_time": 1794732671.681974,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-07",
+      "metadata": {
+        "Execution Duration": 4.478738,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "bd916acd-2589-4206-bef3-ba1faa9f182e",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-06",
+      "run_id": "7ee5d41b-9133-4de7-a015-171b208c0abf",
+      "run_status": "SUCCESS",
+      "start_time": 1794732680.36727,
+      "end_time": 1794732861.963653,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-06",
+      "metadata": {
+        "partition_key": "2024-01-06",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 97117,
+        "producer_rate_rows_per_second": 868.2425727080168,
+        "wait_time_seconds": 12.006,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 97117,
+        "expected_rows": 97117
+      }
+    },
+    {
+      "source_label": "2024-01-06",
+      "run_id": "7ee5d41b-9133-4de7-a015-171b208c0abf",
+      "run_status": "SUCCESS",
+      "start_time": 1794732680.36727,
+      "end_time": 1794732861.963653,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-06",
+      "metadata": {
+        "Execution Duration": 3.900438,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "e3a11abf-43a1-438e-897c-abc7fb124471",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-06",
+      "run_id": "7ee5d41b-9133-4de7-a015-171b208c0abf",
+      "run_status": "SUCCESS",
+      "start_time": 1794732680.36727,
+      "end_time": 1794732861.963653,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-06",
+      "metadata": {
+        "Execution Duration": 5.152536,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "e3a11abf-43a1-438e-897c-abc7fb124471",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-06",
+      "run_id": "7ee5d41b-9133-4de7-a015-171b208c0abf",
+      "run_status": "SUCCESS",
+      "start_time": 1794732680.36727,
+      "end_time": 1794732861.963653,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-06",
+      "metadata": {
+        "Execution Duration": 3.325843,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "e3a11abf-43a1-438e-897c-abc7fb124471",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-06",
+      "run_id": "7ee5d41b-9133-4de7-a015-171b208c0abf",
+      "run_status": "SUCCESS",
+      "start_time": 1794732680.36727,
+      "end_time": 1794732861.963653,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-06",
+      "metadata": {
+        "Execution Duration": 1.397486,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "e3a11abf-43a1-438e-897c-abc7fb124471",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-06",
+      "run_id": "7ee5d41b-9133-4de7-a015-171b208c0abf",
+      "run_status": "SUCCESS",
+      "start_time": 1794732680.36727,
+      "end_time": 1794732861.963653,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-06",
+      "metadata": {
+        "Execution Duration": 4.3999,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "e3a11abf-43a1-438e-897c-abc7fb124471",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-05",
+      "run_id": "53788320-0a42-4645-a9ee-25de6a5eb641",
+      "run_status": "SUCCESS",
+      "start_time": 1794732870.80822,
+      "end_time": 1794733065.265098,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-05",
+      "metadata": {
+        "partition_key": "2024-01-05",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 103178,
+        "producer_rate_rows_per_second": 870.56545518102,
+        "wait_time_seconds": 14.01,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 103178,
+        "expected_rows": 103178
+      }
+    },
+    {
+      "source_label": "2024-01-05",
+      "run_id": "53788320-0a42-4645-a9ee-25de6a5eb641",
+      "run_status": "SUCCESS",
+      "start_time": 1794732870.80822,
+      "end_time": 1794733065.265098,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-05",
+      "metadata": {
+        "Execution Duration": 5.052733,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "771f11f2-4e9b-4758-bf31-814027026010",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-05",
+      "run_id": "53788320-0a42-4645-a9ee-25de6a5eb641",
+      "run_status": "SUCCESS",
+      "start_time": 1794732870.80822,
+      "end_time": 1794733065.265098,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-05",
+      "metadata": {
+        "Execution Duration": 5.985456,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "771f11f2-4e9b-4758-bf31-814027026010",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-05",
+      "run_id": "53788320-0a42-4645-a9ee-25de6a5eb641",
+      "run_status": "SUCCESS",
+      "start_time": 1794732870.80822,
+      "end_time": 1794733065.265098,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-05",
+      "metadata": {
+        "Execution Duration": 4.184944,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "771f11f2-4e9b-4758-bf31-814027026010",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-05",
+      "run_id": "53788320-0a42-4645-a9ee-25de6a5eb641",
+      "run_status": "SUCCESS",
+      "start_time": 1794732870.80822,
+      "end_time": 1794733065.265098,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-05",
+      "metadata": {
+        "Execution Duration": 1.187316,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "771f11f2-4e9b-4758-bf31-814027026010",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-05",
+      "run_id": "53788320-0a42-4645-a9ee-25de6a5eb641",
+      "run_status": "SUCCESS",
+      "start_time": 1794732870.80822,
+      "end_time": 1794733065.265098,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-05",
+      "metadata": {
+        "Execution Duration": 4.351088,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "771f11f2-4e9b-4758-bf31-814027026010",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-04",
+      "run_id": "31250aab-cf12-4c17-a203-38e89c338e0a",
+      "run_status": "SUCCESS",
+      "start_time": 1794733071.002159,
+      "end_time": 1794733253.361042,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-04",
+      "metadata": {
+        "partition_key": "2024-01-04",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 102901,
+        "producer_rate_rows_per_second": 918.583049681152,
+        "wait_time_seconds": 10.005,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 102901,
+        "expected_rows": 102901
+      }
+    },
+    {
+      "source_label": "2024-01-04",
+      "run_id": "31250aab-cf12-4c17-a203-38e89c338e0a",
+      "run_status": "SUCCESS",
+      "start_time": 1794733071.002159,
+      "end_time": 1794733253.361042,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-04",
+      "metadata": {
+        "Execution Duration": 3.879728,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "5a257318-69c1-4a1a-81c1-39481a0708bf",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-04",
+      "run_id": "31250aab-cf12-4c17-a203-38e89c338e0a",
+      "run_status": "SUCCESS",
+      "start_time": 1794733071.002159,
+      "end_time": 1794733253.361042,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-04",
+      "metadata": {
+        "Execution Duration": 5.040577,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "5a257318-69c1-4a1a-81c1-39481a0708bf",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-04",
+      "run_id": "31250aab-cf12-4c17-a203-38e89c338e0a",
+      "run_status": "SUCCESS",
+      "start_time": 1794733071.002159,
+      "end_time": 1794733253.361042,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-04",
+      "metadata": {
+        "Execution Duration": 3.669862,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "5a257318-69c1-4a1a-81c1-39481a0708bf",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-04",
+      "run_id": "31250aab-cf12-4c17-a203-38e89c338e0a",
+      "run_status": "SUCCESS",
+      "start_time": 1794733071.002159,
+      "end_time": 1794733253.361042,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-04",
+      "metadata": {
+        "Execution Duration": 1.239604,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "5a257318-69c1-4a1a-81c1-39481a0708bf",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-04",
+      "run_id": "31250aab-cf12-4c17-a203-38e89c338e0a",
+      "run_status": "SUCCESS",
+      "start_time": 1794733071.002159,
+      "end_time": 1794733253.361042,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-04",
+      "metadata": {
+        "Execution Duration": 4.382937,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "5a257318-69c1-4a1a-81c1-39481a0708bf",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-03",
+      "run_id": "c12a3e75-3612-490e-a4bd-08dc21322fbd",
+      "run_status": "SUCCESS",
+      "start_time": 1794733261.910182,
+      "end_time": 1794733435.120399,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-03",
+      "metadata": {
+        "partition_key": "2024-01-03",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 82427,
+        "producer_rate_rows_per_second": 843.0211395163068,
+        "wait_time_seconds": 14.01,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 82427,
+        "expected_rows": 82427
+      }
+    },
+    {
+      "source_label": "2024-01-03",
+      "run_id": "c12a3e75-3612-490e-a4bd-08dc21322fbd",
+      "run_status": "SUCCESS",
+      "start_time": 1794733261.910182,
+      "end_time": 1794733435.120399,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-03",
+      "metadata": {
+        "Execution Duration": 3.641319,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "ae7b6164-87de-4183-ad6d-1c535c93b5ed",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-03",
+      "run_id": "c12a3e75-3612-490e-a4bd-08dc21322fbd",
+      "run_status": "SUCCESS",
+      "start_time": 1794733261.910182,
+      "end_time": 1794733435.120399,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-03",
+      "metadata": {
+        "Execution Duration": 5.754681,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "ae7b6164-87de-4183-ad6d-1c535c93b5ed",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-03",
+      "run_id": "c12a3e75-3612-490e-a4bd-08dc21322fbd",
+      "run_status": "SUCCESS",
+      "start_time": 1794733261.910182,
+      "end_time": 1794733435.120399,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-03",
+      "metadata": {
+        "Execution Duration": 3.358254,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "ae7b6164-87de-4183-ad6d-1c535c93b5ed",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-03",
+      "run_id": "c12a3e75-3612-490e-a4bd-08dc21322fbd",
+      "run_status": "SUCCESS",
+      "start_time": 1794733261.910182,
+      "end_time": 1794733435.120399,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-03",
+      "metadata": {
+        "Execution Duration": 1.055596,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "ae7b6164-87de-4183-ad6d-1c535c93b5ed",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-03",
+      "run_id": "c12a3e75-3612-490e-a4bd-08dc21322fbd",
+      "run_status": "SUCCESS",
+      "start_time": 1794733261.910182,
+      "end_time": 1794733435.120399,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-03",
+      "metadata": {
+        "Execution Duration": 4.3972,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "ae7b6164-87de-4183-ad6d-1c535c93b5ed",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-02",
+      "run_id": "ca273933-f5b1-49b4-886b-f0d05a265060",
+      "run_status": "SUCCESS",
+      "start_time": 1794733442.859864,
+      "end_time": 1794733605.052362,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-02",
+      "metadata": {
+        "partition_key": "2024-01-02",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 75519,
+        "producer_rate_rows_per_second": 829.0826440237831,
+        "wait_time_seconds": 10.006,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 75519,
+        "expected_rows": 75519
+      }
+    },
+    {
+      "source_label": "2024-01-02",
+      "run_id": "ca273933-f5b1-49b4-886b-f0d05a265060",
+      "run_status": "SUCCESS",
+      "start_time": 1794733442.859864,
+      "end_time": 1794733605.052362,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-02",
+      "metadata": {
+        "Execution Duration": 4.189319,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "b1df8040-7ef7-4a87-ae03-5d8695b7efbf",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-02",
+      "run_id": "ca273933-f5b1-49b4-886b-f0d05a265060",
+      "run_status": "SUCCESS",
+      "start_time": 1794733442.859864,
+      "end_time": 1794733605.052362,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-02",
+      "metadata": {
+        "Execution Duration": 5.498761,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "b1df8040-7ef7-4a87-ae03-5d8695b7efbf",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-02",
+      "run_id": "ca273933-f5b1-49b4-886b-f0d05a265060",
+      "run_status": "SUCCESS",
+      "start_time": 1794733442.859864,
+      "end_time": 1794733605.052362,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-02",
+      "metadata": {
+        "Execution Duration": 3.350374,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "b1df8040-7ef7-4a87-ae03-5d8695b7efbf",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-02",
+      "run_id": "ca273933-f5b1-49b4-886b-f0d05a265060",
+      "run_status": "SUCCESS",
+      "start_time": 1794733442.859864,
+      "end_time": 1794733605.052362,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-02",
+      "metadata": {
+        "Execution Duration": 1.079076,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "b1df8040-7ef7-4a87-ae03-5d8695b7efbf",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-02",
+      "run_id": "ca273933-f5b1-49b4-886b-f0d05a265060",
+      "run_status": "SUCCESS",
+      "start_time": 1794733442.859864,
+      "end_time": 1794733605.052362,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-02",
+      "metadata": {
+        "Execution Duration": 4.634753,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "b1df8040-7ef7-4a87-ae03-5d8695b7efbf",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-01",
+      "run_id": "e763b04d-debd-4c05-9d4f-059e30570aa0",
+      "run_status": "SUCCESS",
+      "start_time": 1794733618.102053,
+      "end_time": 1794733821.129543,
+      "asset_key": "bronze/taxi_trips_raw",
+      "partition": "2024-01-01",
+      "metadata": {
+        "partition_key": "2024-01-01",
+        "configured_replay_rate_events_per_second": 4000.0,
+        "rows_published": 81013,
+        "producer_rate_rows_per_second": 626.742593437103,
+        "wait_time_seconds": 8.006,
+        "stream_caught_up": true,
+        "bronze_distinct_event_ids": 81013,
+        "expected_rows": 81013
+      }
+    },
+    {
+      "source_label": "2024-01-01",
+      "run_id": "e763b04d-debd-4c05-9d4f-059e30570aa0",
+      "run_status": "SUCCESS",
+      "start_time": 1794733618.102053,
+      "end_time": 1794733821.129543,
+      "asset_key": "staging/trip_quality_rules",
+      "partition": "2024-01-01",
+      "metadata": {
+        "Execution Duration": 4.558003,
+        "unique_id": "model.phase3_taxi.trip_quality_rules",
+        "invocation_id": "cef9425b-5214-4764-a509-201e8ed26412",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-01",
+      "run_id": "e763b04d-debd-4c05-9d4f-059e30570aa0",
+      "run_status": "SUCCESS",
+      "start_time": 1794733618.102053,
+      "end_time": 1794733821.129543,
+      "asset_key": "staging/stg_trips",
+      "partition": "2024-01-01",
+      "metadata": {
+        "Execution Duration": 4.803089,
+        "unique_id": "model.phase3_taxi.stg_trips",
+        "invocation_id": "cef9425b-5214-4764-a509-201e8ed26412",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-01",
+      "run_id": "e763b04d-debd-4c05-9d4f-059e30570aa0",
+      "run_status": "SUCCESS",
+      "start_time": 1794733618.102053,
+      "end_time": 1794733821.129543,
+      "asset_key": "silver/silver_trips",
+      "partition": "2024-01-01",
+      "metadata": {
+        "Execution Duration": 4.217313,
+        "unique_id": "model.phase3_taxi.silver_trips",
+        "invocation_id": "cef9425b-5214-4764-a509-201e8ed26412",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-01",
+      "run_id": "e763b04d-debd-4c05-9d4f-059e30570aa0",
+      "run_status": "SUCCESS",
+      "start_time": 1794733618.102053,
+      "end_time": 1794733821.129543,
+      "asset_key": "silver/silver_trips_quarantine",
+      "partition": "2024-01-01",
+      "metadata": {
+        "Execution Duration": 1.11046,
+        "unique_id": "model.phase3_taxi.silver_trips_quarantine",
+        "invocation_id": "cef9425b-5214-4764-a509-201e8ed26412",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "2024-01-01",
+      "run_id": "e763b04d-debd-4c05-9d4f-059e30570aa0",
+      "run_status": "SUCCESS",
+      "start_time": 1794733618.102053,
+      "end_time": 1794733821.129543,
+      "asset_key": "gold/fact_trips",
+      "partition": "2024-01-01",
+      "metadata": {
+        "Execution Duration": 4.654228,
+        "unique_id": "model.phase3_taxi.fact_trips",
+        "invocation_id": "cef9425b-5214-4764-a509-201e8ed26412",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "marts",
+      "run_id": "891aa5b0-20a5-4886-a815-c348f08d2c6c",
+      "run_status": "SUCCESS",
+      "start_time": 1794755790.502724,
+      "end_time": 1794755840.964656,
+      "asset_key": "gold/mart_daily_revenue_by_borough",
+      "partition": null,
+      "metadata": {
+        "Execution Duration": 20.661903,
+        "unique_id": "model.phase3_taxi.mart_daily_revenue_by_borough",
+        "invocation_id": "63667134-444f-4864-831e-7ae1a685c790",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "marts",
+      "run_id": "891aa5b0-20a5-4886-a815-c348f08d2c6c",
+      "run_status": "SUCCESS",
+      "start_time": 1794755790.502724,
+      "end_time": 1794755840.964656,
+      "asset_key": "gold/mart_hourly_demand_by_zone",
+      "partition": null,
+      "metadata": {
+        "Execution Duration": 2.838483,
+        "unique_id": "model.phase3_taxi.mart_hourly_demand_by_zone",
+        "invocation_id": "63667134-444f-4864-831e-7ae1a685c790",
+        "status": "success"
+      }
+    },
+    {
+      "source_label": "marts",
+      "run_id": "891aa5b0-20a5-4886-a815-c348f08d2c6c",
+      "run_status": "SUCCESS",
+      "start_time": 1794755790.502724,
+      "end_time": 1794755840.964656,
+      "asset_key": "gold/mart_top_pickup_zones_daily",
+      "partition": null,
+      "metadata": {
+        "Execution Duration": 2.561148,
+        "unique_id": "model.phase3_taxi.mart_top_pickup_zones_daily",
+        "invocation_id": "63667134-444f-4864-831e-7ae1a685c790",
+        "status": "success"
+      }
+    }
+  ]
+}

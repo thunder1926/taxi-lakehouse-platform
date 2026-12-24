@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "producer_result": "results/producer_20261102T155420_066694599.json",
+  "producer_rows": 100000,
+  "source_start_row": 0,
+  "source_end_row_exclusive": 100000,
+  "bronze_verify": "results/phase3_duplicate_replay_bronze_verify.json",
+  "bronze_before_rows": 2964624,
+  "bronze_after_rows": 3064624,
+  "bronze_after_distinct_event_ids": 2964624,
+  "bronze_added_rows": 100000,
+  "build_result": "results/phase3_dbt_duplicate_replay_build.json",
+  "build_summary": {
+    "models": 12,
+    "tests": 31,
+    "pass_count": 46,
+    "fail_count": 0,
+    "test_pass_count": 31,
+    "test_fail_count": 0
+  },
+  "before_capture": "results/phase3_fingerprints_final_second.json",
+  "after_capture": "results/phase3_fingerprints_after_replay.json",
+  "downstream_unchanged": true,
+  "tables": {
+    "silver_trips": {
+      "before_row_count": 2964489,
+      "after_row_count": 2964489,
+      "before_key_hash_sum": "-10213710830582253255113",
+      "after_key_hash_sum": "-10213710830582253255113",
+      "before_row_hash_sum": "11231353701432104335476",
+      "after_row_hash_sum": "11231353701432104335476",
+      "identical": true
+    },
+    "silver_trips_quarantine": {
+      "before_row_count": 135,
+      "after_row_count": 135,
+      "before_key_hash_sum": "125534510308446850978",
+      "after_key_hash_sum": "125534510308446850978",
+      "before_row_hash_sum": "-19273045776461773488",
+      "after_row_hash_sum": "-19273045776461773488",
+      "identical": true
+    },
+    "fact_trips": {
+      "before_row_count": 2964489,
+      "after_row_count": 2964489,
+      "before_key_hash_sum": "-10213710830582253255113",
+      "after_key_hash_sum": "-10213710830582253255113",
+      "before_row_hash_sum": "14678104352006166593205",
+      "after_row_hash_sum": "14678104352006166593205",
+      "identical": true
+    }
+  },
+  "generated_at_utc": "2026-11-02T16:07:30.1627112Z"
+}

@@ -1,0 +1,554 @@
+﻿{
+    "status":  "completed",
+    "captured_at":  "2026-10-27T16:01:03.4690273Z",
+    "docker_ps_a_before":  [
+                               {
+                                   "Command":  "\"/bin/bash -lc \u0027/opt…\"",
+                                   "CreatedAt":  "2026-10-27 21:14:38 +0530 IST",
+                                   "HealthStatus":  "none",
+                                   "ID":  "04d4fa6cfec6",
+                                   "Image":  "phase1-spark:3.5.6-pyspark3.5.6",
+                                   "Labels":  "com.docker.compose.config-hash=cc5fdd1fedf07f32262fda93e28f59c77b29ea47fc63bad62b9d9b3ba29ebe57,com.docker.compose.container-number=1,com.docker.compose.depends_on=readiness:service_healthy:false,checkpoint-init:service_completed_successfully:false,com.docker.compose.image=sha256:3a02f52ff78af9366244138e95846fa03cb4ff5e44bc62a97f87a2f5d632a44f,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                   "LocalVolumes":  "1",
+                                   "Mounts":  "de-platform_br…,/run/desktop/m…",
+                                   "Names":  "de-platform-bronze-stream-1",
+                                   "Networks":  "de-platform_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "",
+                                   "RunningFor":  "16 minutes ago",
+                                   "Size":  "178MB (virtual 1.68GB)",
+                                   "State":  "running",
+                                   "Status":  "Up 16 minutes"
+                               },
+                               {
+                                   "Command":  "\"/bin/bash -lc \u0027mkdi…\"",
+                                   "CreatedAt":  "2026-10-27 21:14:38 +0530 IST",
+                                   "HealthStatus":  "none",
+                                   "ID":  "7883e02cc9a6",
+                                   "Image":  "phase1-spark:3.5.6-pyspark3.5.6",
+                                   "Labels":  "com.docker.compose.config-hash=7dba9bb61be83428f94b55d85db6e479b2a7d6709d18578d4b64ff46d974aa87,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:3a02f52ff78af9366244138e95846fa03cb4ff5e44bc62a97f87a2f5d632a44f,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                   "LocalVolumes":  "1",
+                                   "Mounts":  "de-platform_br…",
+                                   "Names":  "de-platform-checkpoint-init-1",
+                                   "Networks":  "de-platform_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "",
+                                   "RunningFor":  "16 minutes ago",
+                                   "Size":  "8.19kB (virtual 1.51GB)",
+                                   "State":  "exited",
+                                   "Status":  "Exited (0) 16 minutes ago"
+                               },
+                               {
+                                   "Command":  "\"python /app/scripts…\"",
+                                   "CreatedAt":  "2026-10-25 22:20:59 +0530 IST",
+                                   "HealthStatus":  "none",
+                                   "ID":  "fd038b31c3a7",
+                                   "Image":  "de-platform-init",
+                                   "Labels":  "com.docker.compose.config-hash=913b97111d6cb9f27509e0a5dfe10096d268b5b142ee0b0ff846eec835a23f93,com.docker.compose.container-number=1,com.docker.compose.depends_on=readiness:service_healthy:false,com.docker.compose.image=sha256:70c5dbf5b436e335cec8a3994505cece32c4624cb6d0f97c2ec10d1643fc5e2d,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                   "LocalVolumes":  "0",
+                                   "Mounts":  "",
+                                   "Names":  "de-platform-init-1",
+                                   "Networks":  "de-platform_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "",
+                                   "RunningFor":  "47 hours ago",
+                                   "Size":  "4.1kB (virtual 369MB)",
+                                   "State":  "exited",
+                                   "Status":  "Exited (0) 40 minutes ago"
+                               },
+                               {
+                                   "Command":  "\"python -c \u0027import t…\"",
+                                   "CreatedAt":  "2026-10-25 22:20:59 +0530 IST",
+                                   "HealthStatus":  "healthy",
+                                   "ID":  "faa8ab85a5d3",
+                                   "Image":  "de-platform-readiness",
+                                   "Labels":  "com.docker.compose.config-hash=f2aeae2d867fe59ed1de2f1781d09d8be72938366d4cbb77c5a948a20afda1d0,com.docker.compose.container-number=1,com.docker.compose.depends_on=catalog:service_started:false,kafka:service_started:false,seaweedfs:service_started:false,com.docker.compose.image=sha256:418e22a34c11f27e487f9095dba89cfbffe8f414fbe22740da447f7ef2adebfe,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                   "LocalVolumes":  "0",
+                                   "Mounts":  "/run/desktop/m…",
+                                   "Names":  "de-platform-readiness-1",
+                                   "Networks":  "de-platform_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "",
+                                   "RunningFor":  "47 hours ago",
+                                   "Size":  "4.1kB (virtual 369MB)",
+                                   "State":  "running",
+                                   "Status":  "Up 59 minutes (healthy)"
+                               },
+                               {
+                                   "Command":  "\"java -jar iceberg-r…\"",
+                                   "CreatedAt":  "2026-10-25 22:20:59 +0530 IST",
+                                   "HealthStatus":  "healthy",
+                                   "ID":  "e257850b3944",
+                                   "Image":  "apache/iceberg-rest-fixture:1.9.2",
+                                   "Labels":  "com.docker.compose.config-hash=172c123f095aa74bb71dcf86bca66ffe45a1ad61d2d979bde12ec858250b673d,com.docker.compose.container-number=1,com.docker.compose.depends_on=seaweedfs:service_started:false,com.docker.compose.image=sha256:96b708651ed7f8ead8db584bb9270bcc6406025e69ef2c212a866ee76e1862a5,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                   "LocalVolumes":  "1",
+                                   "Mounts":  "de-platform_ca…",
+                                   "Names":  "de-platform-catalog-1",
+                                   "Networks":  "de-platform_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "0.0.0.0:8181-\u003e8181/tcp, [::]:8181-\u003e8181/tcp",
+                                   "RunningFor":  "47 hours ago",
+                                   "Size":  "4.1kB (virtual 513MB)",
+                                   "State":  "running",
+                                   "Status":  "Up 59 minutes (healthy)"
+                               },
+                               {
+                                   "Command":  "\"/entrypoint.sh serv…\"",
+                                   "CreatedAt":  "2026-10-25 22:20:59 +0530 IST",
+                                   "HealthStatus":  "none",
+                                   "ID":  "19d6448d5ecf",
+                                   "Image":  "chrislusf/seaweedfs:4.48",
+                                   "Labels":  "author=Chris Lu,com.docker.compose.config-hash=25dbeb784e54bdfca81ddc8a08312c54cd86cdcd7e95fdbed3f89f8ae8a274f9,com.docker.compose.container-number=1,com.docker.compose.depends_on=s3-config:service_completed_successfully:false,com.docker.compose.image=sha256:4e61d15fd35994cb1e43e1e553dff106794841fd9a99ade2fc8c8bfce4d7872d,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted> is a distributed storage system for blobs, objects, files, and data lake, to store and serve billions of files fast!,org.opencontainers.image.licenses=Apache-2.0,org.opencontainers.image.revision=530be3e37337488ecc34d58441e0bc476e121c93,org.opencontainers.image.source=https://github.com/seaweedfs/seaweedfs,org.opencontainers.image.title=seaweedfs,org.opencontainers.image.url=https://github.com/seaweedfs/seaweedfs,org.opencontainers.image.vendor=Chris Lu,org.opencontainers.image.version=4.48",
+                                   "LocalVolumes":  "2",
+                                   "Mounts":  "de-platform_se…,de-platform_se…",
+                                   "Names":  "de-platform-seaweedfs-1",
+                                   "Networks":  "de-platform_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "0.0.0.0:8333-\u003e8333/tcp, [::]:8333-\u003e8333/tcp, 0.0.0.0:9333-\u003e9333/tcp, [::]:9333-\u003e9333/tcp",
+                                   "RunningFor":  "47 hours ago",
+                                   "Size":  "16.4kB (virtual 530MB)",
+                                   "State":  "running",
+                                   "Status":  "Up 59 minutes"
+                               },
+                               {
+                                   "Command":  "\"/__cacert_entrypoin…\"",
+                                   "CreatedAt":  "2026-10-25 22:20:59 +0530 IST",
+                                   "HealthStatus":  "none",
+                                   "ID":  "7aae953448a0",
+                                   "Image":  "apache/kafka:4.1.0",
+                                   "Labels":  "com.docker.compose.config-hash=f93b2eb69f75871479a81e5c4a849c55c139a19165ea91fe9495c557626ffd49,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:bff074a5d0051dbc0bbbcd25b045bb1fe84833ec0d3c7c965d1797dd289ec88f,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted> Kafka,org.label-schema.build-date=2025-08-27,org.label-schema.description=Apache Kafka,org.label-schema.name=kafka,org.label-schema.vcs-url=https://github.com/apache/kafka",
+                                   "LocalVolumes":  "3",
+                                   "Mounts":  "caf7dc20026e79…,21d1b9598b0914…,de-platform_ka…",
+                                   "Names":  "de-platform-kafka-1",
+                                   "Networks":  "de-platform_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "0.0.0.0:9092-\u003e9092/tcp, [::]:9092-\u003e9092/tcp",
+                                   "RunningFor":  "47 hours ago",
+                                   "Size":  "557kB (virtual 443MB)",
+                                   "State":  "running",
+                                   "Status":  "Up 59 minutes"
+                               },
+                               {
+                                   "Command":  "\"python /app/scripts…\"",
+                                   "CreatedAt":  "2026-10-25 22:20:59 +0530 IST",
+                                   "HealthStatus":  "none",
+                                   "ID":  "879e808e1c9d",
+                                   "Image":  "de-platform-s3-config",
+                                   "Labels":  "com.docker.compose.config-hash=9bb9de2bdd0cee1a4bfbdc35a2db0887e7391687113a0ca01a15f99a59c0d6ab,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:06136d38976c23910c47c4e7f320aa600d3a411d4476cdd5f074217b3bd5f2bc,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                   "LocalVolumes":  "1",
+                                   "Mounts":  "de-platform_se…",
+                                   "Names":  "de-platform-s3-config-1",
+                                   "Networks":  "de-platform_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "",
+                                   "RunningFor":  "47 hours ago",
+                                   "Size":  "12.3kB (virtual 369MB)",
+                                   "State":  "exited",
+                                   "Status":  "Exited (0) About a minute ago"
+                               },
+                               {
+                                   "Command":  "\"/bin/bash -lc /work…\"",
+                                   "CreatedAt":  "2026-10-22 21:54:11 +0530 IST",
+                                   "HealthStatus":  "none",
+                                   "ID":  "e7c052d09756",
+                                   "Image":  "07e54e843c4b",
+                                   "Labels":  "com.docker.compose.config-hash=cc9ef524947970631b653b9b427e012257110c78796fba1582a01900ddb16b0d,com.docker.compose.container-number=1,com.docker.compose.depends_on=readiness:service_healthy:false,com.docker.compose.image=sha256:07e54e843c4b0a0da3ec4e2e913e928cfdf3d0a51f784e6a7ce21f6fa29a02fb,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                   "LocalVolumes":  "0",
+                                   "Mounts":  "/run/desktop/m…",
+                                   "Names":  "de-platform-spark-thrift-1",
+                                   "Networks":  "de-platform_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "",
+                                   "RunningFor":  "5 days ago",
+                                   "Size":  "24.6kB (virtual 1.51GB)",
+                                   "State":  "exited",
+                                   "Status":  "Exited (143) 4 days ago"
+                               },
+                               {
+                                   "Command":  "\"/bin/bash -lc \u0027slee…\"",
+                                   "CreatedAt":  "2026-10-20 13:46:39 +0530 IST",
+                                   "HealthStatus":  "none",
+                                   "ID":  "7eb051edc127",
+                                   "Image":  "phase0-spark:3.5.6-pyspark3.5.6",
+                                   "Labels":  "com.docker.compose.config-hash=d6b45599cfe46abbd9073588b267f6e92e281887b85a23943ff719aeb1c2d9b5,com.docker.compose.container-number=1,com.docker.compose.depends_on=catalog:service_started:false,kafka:service_started:false,com.docker.compose.image=sha256:1ff00ee81dcb8a69fd58f075476ff584d62bf5b73874bf84eb66d2b5ee24827c,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                   "LocalVolumes":  "2",
+                                   "Mounts":  "spikes_spark-c…,spikes_spark-w…,/run/desktop/m…",
+                                   "Names":  "spikes-spark-1",
+                                   "Networks":  "spikes_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "",
+                                   "RunningFor":  "7 days ago",
+                                   "Size":  "330MB (virtual 1.73GB)",
+                                   "State":  "exited",
+                                   "Status":  "Exited (137) 7 days ago"
+                               },
+                               {
+                                   "Command":  "\"java -jar iceberg-r…\"",
+                                   "CreatedAt":  "2026-10-20 13:46:38 +0530 IST",
+                                   "HealthStatus":  "unhealthy",
+                                   "ID":  "8bf4fe359c37",
+                                   "Image":  "apache/iceberg-rest-fixture:1.9.2",
+                                   "Labels":  "com.docker.compose.config-hash=cde5b797557c560823815eb999fddd0eda48f308743f23ffe5368a43170a00be,com.docker.compose.container-number=1,com.docker.compose.depends_on=seaweedfs:service_started:false,com.docker.compose.image=sha256:96b708651ed7f8ead8db584bb9270bcc6406025e69ef2c212a866ee76e1862a5,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                   "LocalVolumes":  "0",
+                                   "Mounts":  "",
+                                   "Names":  "spikes-catalog-1",
+                                   "Networks":  "spikes_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "",
+                                   "RunningFor":  "7 days ago",
+                                   "Size":  "12.3kB (virtual 513MB)",
+                                   "State":  "exited",
+                                   "Status":  "Exited (143) 7 days ago"
+                               },
+                               {
+                                   "Command":  "\"/__cacert_entrypoin…\"",
+                                   "CreatedAt":  "2026-10-20 13:46:27 +0530 IST",
+                                   "HealthStatus":  "none",
+                                   "ID":  "fc7de1fb7956",
+                                   "Image":  "apache/kafka:4.1.0",
+                                   "Labels":  "com.docker.compose.config-hash=d729be63d407f5ed37bb8164811216c666e498bb2c11e16ee7745332f5b2df1a,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:bff074a5d0051dbc0bbbcd25b045bb1fe84833ec0d3c7c965d1797dd289ec88f,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted> Kafka,org.label-schema.build-date=2025-08-27,org.label-schema.description=Apache Kafka,org.label-schema.name=kafka,org.label-schema.vcs-url=https://github.com/apache/kafka",
+                                   "LocalVolumes":  "3",
+                                   "Mounts":  "43334a84cab3dd…,727cf5c78f6697…,e76ba13c581925…",
+                                   "Names":  "spikes-kafka-1",
+                                   "Networks":  "spikes_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "",
+                                   "RunningFor":  "7 days ago",
+                                   "Size":  "1.22MB (virtual 444MB)",
+                                   "State":  "exited",
+                                   "Status":  "Exited (143) 7 days ago"
+                               },
+                               {
+                                   "Command":  "\"/entrypoint.sh serv…\"",
+                                   "CreatedAt":  "2026-10-20 13:46:27 +0530 IST",
+                                   "HealthStatus":  "none",
+                                   "ID":  "d5e815a650dd",
+                                   "Image":  "chrislusf/seaweedfs:4.48",
+                                   "Labels":  "author=Chris Lu,com.docker.compose.config-hash=668faea1fbdb04aa087d6fabd0dfc898594e6c0e8d2d1a81f005d8086e319894,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:4e61d15fd35994cb1e43e1e553dff106794841fd9a99ade2fc8c8bfce4d7872d,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted> is a distributed storage system for blobs, objects, files, and data lake, to store and serve billions of files fast!,org.opencontainers.image.licenses=Apache-2.0,org.opencontainers.image.revision=530be3e37337488ecc34d58441e0bc476e121c93,org.opencontainers.image.source=https://github.com/seaweedfs/seaweedfs,org.opencontainers.image.title=seaweedfs,org.opencontainers.image.url=https://github.com/seaweedfs/seaweedfs,org.opencontainers.image.vendor=Chris Lu,org.opencontainers.image.version=4.48",
+                                   "LocalVolumes":  "1",
+                                   "Mounts":  "spikes_seaweed…,/run/desktop/m…",
+                                   "Names":  "spikes-seaweedfs-1",
+                                   "Networks":  "spikes_default",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "",
+                                   "RunningFor":  "7 days ago",
+                                   "Size":  "20.5kB (virtual 530MB)",
+                                   "State":  "exited",
+                                   "Status":  "Exited (137) 7 days ago"
+                               },
+                               {
+                                   "Command":  "\"/hello\"",
+                                   "CreatedAt":  "2026-10-20 12:37:31 +0530 IST",
+                                   "HealthStatus":  "none",
+                                   "ID":  "2cd86d67150f",
+                                   "Image":  "hello-world",
+                                   "Labels":  "desktop.docker.io/ports.scheme=v2",
+                                   "LocalVolumes":  "0",
+                                   "Mounts":  "",
+                                   "Names":  "admiring_swartz",
+                                   "Networks":  "bridge",
+                                   "Platform":  {
+                                                    "architecture":  "amd64",
+                                                    "os":  "linux"
+                                                },
+                                   "Ports":  "",
+                                   "RunningFor":  "7 days ago",
+                                   "Size":  "4.1kB (virtual 49.2kB)",
+                                   "State":  "exited",
+                                   "Status":  "Exited (0) 7 days ago"
+                               }
+                           ],
+    "stopped_containers_removed":  [
+                                       {
+                                           "name":  "de-platform-init-1",
+                                           "output":  "de-platform-init-1"
+                                       },
+                                       {
+                                           "name":  "de-platform-s3-config-1",
+                                           "output":  "de-platform-s3-config-1"
+                                       },
+                                       {
+                                           "name":  "de-platform-checkpoint-init-1",
+                                           "output":  "de-platform-checkpoint-init-1"
+                                       }
+                                   ],
+    "docker_ps_a_after":  [
+                              {
+                                  "Command":  "\"/bin/bash -lc \u0027/opt…\"",
+                                  "CreatedAt":  "2026-10-27 21:14:38 +0530 IST",
+                                  "HealthStatus":  "none",
+                                  "ID":  "04d4fa6cfec6",
+                                  "Image":  "phase1-spark:3.5.6-pyspark3.5.6",
+                                  "Labels":  "com.docker.compose.config-hash=cc5fdd1fedf07f32262fda93e28f59c77b29ea47fc63bad62b9d9b3ba29ebe57,com.docker.compose.container-number=1,com.docker.compose.depends_on=readiness:service_healthy:false,checkpoint-init:service_completed_successfully:false,com.docker.compose.image=sha256:3a02f52ff78af9366244138e95846fa03cb4ff5e44bc62a97f87a2f5d632a44f,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                  "LocalVolumes":  "1",
+                                  "Mounts":  "de-platform_br…,/run/desktop/m…",
+                                  "Names":  "de-platform-bronze-stream-1",
+                                  "Networks":  "de-platform_default",
+                                  "Platform":  {
+                                                   "architecture":  "amd64",
+                                                   "os":  "linux"
+                                               },
+                                  "Ports":  "",
+                                  "RunningFor":  "16 minutes ago",
+                                  "Size":  "178MB (virtual 1.68GB)",
+                                  "State":  "running",
+                                  "Status":  "Up 16 minutes"
+                              },
+                              {
+                                  "Command":  "\"python -c \u0027import t…\"",
+                                  "CreatedAt":  "2026-10-25 22:20:59 +0530 IST",
+                                  "HealthStatus":  "healthy",
+                                  "ID":  "faa8ab85a5d3",
+                                  "Image":  "de-platform-readiness",
+                                  "Labels":  "com.docker.compose.config-hash=f2aeae2d867fe59ed1de2f1781d09d8be72938366d4cbb77c5a948a20afda1d0,com.docker.compose.container-number=1,com.docker.compose.depends_on=catalog:service_started:false,kafka:service_started:false,seaweedfs:service_started:false,com.docker.compose.image=sha256:418e22a34c11f27e487f9095dba89cfbffe8f414fbe22740da447f7ef2adebfe,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                  "LocalVolumes":  "0",
+                                  "Mounts":  "/run/desktop/m…",
+                                  "Names":  "de-platform-readiness-1",
+                                  "Networks":  "de-platform_default",
+                                  "Platform":  {
+                                                   "architecture":  "amd64",
+                                                   "os":  "linux"
+                                               },
+                                  "Ports":  "",
+                                  "RunningFor":  "47 hours ago",
+                                  "Size":  "4.1kB (virtual 369MB)",
+                                  "State":  "running",
+                                  "Status":  "Up 59 minutes (healthy)"
+                              },
+                              {
+                                  "Command":  "\"java -jar iceberg-r…\"",
+                                  "CreatedAt":  "2026-10-25 22:20:59 +0530 IST",
+                                  "HealthStatus":  "healthy",
+                                  "ID":  "e257850b3944",
+                                  "Image":  "apache/iceberg-rest-fixture:1.9.2",
+                                  "Labels":  "com.docker.compose.config-hash=172c123f095aa74bb71dcf86bca66ffe45a1ad61d2d979bde12ec858250b673d,com.docker.compose.container-number=1,com.docker.compose.depends_on=seaweedfs:service_started:false,com.docker.compose.image=sha256:96b708651ed7f8ead8db584bb9270bcc6406025e69ef2c212a866ee76e1862a5,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                  "LocalVolumes":  "1",
+                                  "Mounts":  "de-platform_ca…",
+                                  "Names":  "de-platform-catalog-1",
+                                  "Networks":  "de-platform_default",
+                                  "Platform":  {
+                                                   "architecture":  "amd64",
+                                                   "os":  "linux"
+                                               },
+                                  "Ports":  "0.0.0.0:8181-\u003e8181/tcp, [::]:8181-\u003e8181/tcp",
+                                  "RunningFor":  "47 hours ago",
+                                  "Size":  "4.1kB (virtual 513MB)",
+                                  "State":  "running",
+                                  "Status":  "Up 59 minutes (healthy)"
+                              },
+                              {
+                                  "Command":  "\"/entrypoint.sh serv…\"",
+                                  "CreatedAt":  "2026-10-25 22:20:59 +0530 IST",
+                                  "HealthStatus":  "none",
+                                  "ID":  "19d6448d5ecf",
+                                  "Image":  "chrislusf/seaweedfs:4.48",
+                                  "Labels":  "author=Chris Lu,com.docker.compose.config-hash=25dbeb784e54bdfca81ddc8a08312c54cd86cdcd7e95fdbed3f89f8ae8a274f9,com.docker.compose.container-number=1,com.docker.compose.depends_on=s3-config:service_completed_successfully:false,com.docker.compose.image=sha256:4e61d15fd35994cb1e43e1e553dff106794841fd9a99ade2fc8c8bfce4d7872d,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted> is a distributed storage system for blobs, objects, files, and data lake, to store and serve billions of files fast!,org.opencontainers.image.licenses=Apache-2.0,org.opencontainers.image.revision=530be3e37337488ecc34d58441e0bc476e121c93,org.opencontainers.image.source=https://github.com/seaweedfs/seaweedfs,org.opencontainers.image.title=seaweedfs,org.opencontainers.image.url=https://github.com/seaweedfs/seaweedfs,org.opencontainers.image.vendor=Chris Lu,org.opencontainers.image.version=4.48",
+                                  "LocalVolumes":  "2",
+                                  "Mounts":  "de-platform_se…,de-platform_se…",
+                                  "Names":  "de-platform-seaweedfs-1",
+                                  "Networks":  "de-platform_default",
+                                  "Platform":  {
+                                                   "architecture":  "amd64",
+                                                   "os":  "linux"
+                                               },
+                                  "Ports":  "0.0.0.0:8333-\u003e8333/tcp, [::]:8333-\u003e8333/tcp, 0.0.0.0:9333-\u003e9333/tcp, [::]:9333-\u003e9333/tcp",
+                                  "RunningFor":  "47 hours ago",
+                                  "Size":  "16.4kB (virtual 530MB)",
+                                  "State":  "running",
+                                  "Status":  "Up 59 minutes"
+                              },
+                              {
+                                  "Command":  "\"/__cacert_entrypoin…\"",
+                                  "CreatedAt":  "2026-10-25 22:20:59 +0530 IST",
+                                  "HealthStatus":  "none",
+                                  "ID":  "7aae953448a0",
+                                  "Image":  "apache/kafka:4.1.0",
+                                  "Labels":  "com.docker.compose.config-hash=f93b2eb69f75871479a81e5c4a849c55c139a19165ea91fe9495c557626ffd49,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:bff074a5d0051dbc0bbbcd25b045bb1fe84833ec0d3c7c965d1797dd289ec88f,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted> Kafka,org.label-schema.build-date=2025-08-27,org.label-schema.description=Apache Kafka,org.label-schema.name=kafka,org.label-schema.vcs-url=https://github.com/apache/kafka",
+                                  "LocalVolumes":  "3",
+                                  "Mounts":  "caf7dc20026e79…,21d1b9598b0914…,de-platform_ka…",
+                                  "Names":  "de-platform-kafka-1",
+                                  "Networks":  "de-platform_default",
+                                  "Platform":  {
+                                                   "architecture":  "amd64",
+                                                   "os":  "linux"
+                                               },
+                                  "Ports":  "0.0.0.0:9092-\u003e9092/tcp, [::]:9092-\u003e9092/tcp",
+                                  "RunningFor":  "47 hours ago",
+                                  "Size":  "557kB (virtual 443MB)",
+                                  "State":  "running",
+                                  "Status":  "Up 59 minutes"
+                              },
+                              {
+                                  "Command":  "\"/bin/bash -lc /work…\"",
+                                  "CreatedAt":  "2026-10-22 21:54:11 +0530 IST",
+                                  "HealthStatus":  "none",
+                                  "ID":  "e7c052d09756",
+                                  "Image":  "07e54e843c4b",
+                                  "Labels":  "com.docker.compose.config-hash=cc9ef524947970631b653b9b427e012257110c78796fba1582a01900ddb16b0d,com.docker.compose.container-number=1,com.docker.compose.depends_on=readiness:service_healthy:false,com.docker.compose.image=sha256:07e54e843c4b0a0da3ec4e2e913e928cfdf3d0a51f784e6a7ce21f6fa29a02fb,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                  "LocalVolumes":  "0",
+                                  "Mounts":  "/run/desktop/m…",
+                                  "Names":  "de-platform-spark-thrift-1",
+                                  "Networks":  "de-platform_default",
+                                  "Platform":  {
+                                                   "architecture":  "amd64",
+                                                   "os":  "linux"
+                                               },
+                                  "Ports":  "",
+                                  "RunningFor":  "5 days ago",
+                                  "Size":  "24.6kB (virtual 1.51GB)",
+                                  "State":  "exited",
+                                  "Status":  "Exited (143) 4 days ago"
+                              },
+                              {
+                                  "Command":  "\"/bin/bash -lc \u0027slee…\"",
+                                  "CreatedAt":  "2026-10-20 13:46:39 +0530 IST",
+                                  "HealthStatus":  "none",
+                                  "ID":  "7eb051edc127",
+                                  "Image":  "phase0-spark:3.5.6-pyspark3.5.6",
+                                  "Labels":  "com.docker.compose.config-hash=d6b45599cfe46abbd9073588b267f6e92e281887b85a23943ff719aeb1c2d9b5,com.docker.compose.container-number=1,com.docker.compose.depends_on=catalog:service_started:false,kafka:service_started:false,com.docker.compose.image=sha256:1ff00ee81dcb8a69fd58f075476ff584d62bf5b73874bf84eb66d2b5ee24827c,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                  "LocalVolumes":  "2",
+                                  "Mounts":  "spikes_spark-c…,spikes_spark-w…,/run/desktop/m…",
+                                  "Names":  "spikes-spark-1",
+                                  "Networks":  "spikes_default",
+                                  "Platform":  {
+                                                   "architecture":  "amd64",
+                                                   "os":  "linux"
+                                               },
+                                  "Ports":  "",
+                                  "RunningFor":  "7 days ago",
+                                  "Size":  "330MB (virtual 1.73GB)",
+                                  "State":  "exited",
+                                  "Status":  "Exited (137) 7 days ago"
+                              },
+                              {
+                                  "Command":  "\"java -jar iceberg-r…\"",
+                                  "CreatedAt":  "2026-10-20 13:46:38 +0530 IST",
+                                  "HealthStatus":  "unhealthy",
+                                  "ID":  "8bf4fe359c37",
+                                  "Image":  "apache/iceberg-rest-fixture:1.9.2",
+                                  "Labels":  "com.docker.compose.config-hash=cde5b797557c560823815eb999fddd0eda48f308743f23ffe5368a43170a00be,com.docker.compose.container-number=1,com.docker.compose.depends_on=seaweedfs:service_started:false,com.docker.compose.image=sha256:96b708651ed7f8ead8db584bb9270bcc6406025e69ef2c212a866ee76e1862a5,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted>",
+                                  "LocalVolumes":  "0",
+                                  "Mounts":  "",
+                                  "Names":  "spikes-catalog-1",
+                                  "Networks":  "spikes_default",
+                                  "Platform":  {
+                                                   "architecture":  "amd64",
+                                                   "os":  "linux"
+                                               },
+                                  "Ports":  "",
+                                  "RunningFor":  "7 days ago",
+                                  "Size":  "12.3kB (virtual 513MB)",
+                                  "State":  "exited",
+                                  "Status":  "Exited (143) 7 days ago"
+                              },
+                              {
+                                  "Command":  "\"/__cacert_entrypoin…\"",
+                                  "CreatedAt":  "2026-10-20 13:46:27 +0530 IST",
+                                  "HealthStatus":  "none",
+                                  "ID":  "fc7de1fb7956",
+                                  "Image":  "apache/kafka:4.1.0",
+                                  "Labels":  "com.docker.compose.config-hash=d729be63d407f5ed37bb8164811216c666e498bb2c11e16ee7745332f5b2df1a,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:bff074a5d0051dbc0bbbcd25b045bb1fe84833ec0d3c7c965d1797dd289ec88f,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted> Kafka,org.label-schema.build-date=2025-08-27,org.label-schema.description=Apache Kafka,org.label-schema.name=kafka,org.label-schema.vcs-url=https://github.com/apache/kafka",
+                                  "LocalVolumes":  "3",
+                                  "Mounts":  "43334a84cab3dd…,727cf5c78f6697…,e76ba13c581925…",
+                                  "Names":  "spikes-kafka-1",
+                                  "Networks":  "spikes_default",
+                                  "Platform":  {
+                                                   "architecture":  "amd64",
+                                                   "os":  "linux"
+                                               },
+                                  "Ports":  "",
+                                  "RunningFor":  "7 days ago",
+                                  "Size":  "1.22MB (virtual 444MB)",
+                                  "State":  "exited",
+                                  "Status":  "Exited (143) 7 days ago"
+                              },
+                              {
+                                  "Command":  "\"/entrypoint.sh serv…\"",
+                                  "CreatedAt":  "2026-10-20 13:46:27 +0530 IST",
+                                  "HealthStatus":  "none",
+                                  "ID":  "d5e815a650dd",
+                                  "Image":  "chrislusf/seaweedfs:4.48",
+                                  "Labels":  "author=Chris Lu,com.docker.compose.config-hash=668faea1fbdb04aa087d6fabd0dfc898594e6c0e8d2d1a81f005d8086e319894,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:4e61d15fd35994cb1e43e1e553dff106794841fd9a99ade2fc8c8bfce4d7872d,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<local path redacted> is a distributed storage system for blobs, objects, files, and data lake, to store and serve billions of files fast!,org.opencontainers.image.licenses=Apache-2.0,org.opencontainers.image.revision=530be3e37337488ecc34d58441e0bc476e121c93,org.opencontainers.image.source=https://github.com/seaweedfs/seaweedfs,org.opencontainers.image.title=seaweedfs,org.opencontainers.image.url=https://github.com/seaweedfs/seaweedfs,org.opencontainers.image.vendor=Chris Lu,org.opencontainers.image.version=4.48",
+                                  "LocalVolumes":  "1",
+                                  "Mounts":  "spikes_seaweed…,/run/desktop/m…",
+                                  "Names":  "spikes-seaweedfs-1",
+                                  "Networks":  "spikes_default",
+                                  "Platform":  {
+                                                   "architecture":  "amd64",
+                                                   "os":  "linux"
+                                               },
+                                  "Ports":  "",
+                                  "RunningFor":  "7 days ago",
+                                  "Size":  "20.5kB (virtual 530MB)",
+                                  "State":  "exited",
+                                  "Status":  "Exited (137) 7 days ago"
+                              },
+                              {
+                                  "Command":  "\"/hello\"",
+                                  "CreatedAt":  "2026-10-20 12:37:31 +0530 IST",
+                                  "HealthStatus":  "none",
+                                  "ID":  "2cd86d67150f",
+                                  "Image":  "hello-world",
+                                  "Labels":  "desktop.docker.io/ports.scheme=v2",
+                                  "LocalVolumes":  "0",
+                                  "Mounts":  "",
+                                  "Names":  "admiring_swartz",
+                                  "Networks":  "bridge",
+                                  "Platform":  {
+                                                   "architecture":  "amd64",
+                                                   "os":  "linux"
+                                               },
+                                  "Ports":  "",
+                                  "RunningFor":  "7 days ago",
+                                  "Size":  "4.1kB (virtual 49.2kB)",
+                                  "State":  "exited",
+                                  "Status":  "Exited (0) 7 days ago"
+                              }
+                          ],
+    "docker_system_df_before":  "TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE\nImages          12        9         5.639GB   491.7MB (8%)\nContainers      14        5         510MB     331.7MB (65%)\nLocal Volumes   37        13        780.5MB   0B (0%)\nBuild Cache     36        0         2.217GB   754.9kB",
+    "project_drive":  {
+                          "name":  "D",
+                          "free_bytes_before_cleanup":  188027666432,
+                          "used_bytes_before_cleanup":  32172240896
+                      },
+    "volumes_removed":  false
+}

@@ -1,0 +1,69 @@
+{
+  "action": "drop-demo",
+  "demo_namespace_row_counts_before_drop": [
+    {
+      "namespace": "demo_bronze",
+      "rows_before_drop": 3000,
+      "table": "taxi_trips_raw"
+    },
+    {
+      "namespace": "demo_evo_append_new_columns_staging",
+      "rows_before_drop": 3000,
+      "table": "evolution_probe"
+    },
+    {
+      "namespace": "demo_evo_append_new_columns_staging",
+      "rows_before_drop": 2913,
+      "table": "trip_quality_rules"
+    },
+    {
+      "namespace": "demo_evo_default",
+      "rows_before_drop": 265,
+      "table": "taxi_zone_lookup"
+    },
+    {
+      "namespace": "demo_evo_fail_staging",
+      "rows_before_drop": 3000,
+      "table": "evolution_probe"
+    },
+    {
+      "namespace": "demo_evo_fail_staging",
+      "rows_before_drop": 2913,
+      "table": "trip_quality_rules"
+    },
+    {
+      "namespace": "demo_evo_ignore_staging",
+      "rows_before_drop": 3000,
+      "table": "evolution_probe"
+    },
+    {
+      "namespace": "demo_evo_ignore_staging",
+      "rows_before_drop": 2913,
+      "table": "trip_quality_rules"
+    },
+    {
+      "namespace": "demo_evo_sync_all_columns_staging",
+      "rows_before_drop": 3000,
+      "table": "evolution_probe"
+    },
+    {
+      "namespace": "demo_evo_sync_all_columns_staging",
+      "rows_before_drop": 2913,
+      "table": "trip_quality_rules"
+    }
+  ],
+  "dropped_namespaces": [
+    "demo_bronze",
+    "demo_evo_append_new_columns_silver",
+    "demo_evo_append_new_columns_staging",
+    "demo_evo_default",
+    "demo_evo_fail_silver",
+    "demo_evo_fail_staging",
+    "demo_evo_ignore_silver",
+    "demo_evo_ignore_staging",
+    "demo_evo_sync_all_columns_silver",
+    "demo_evo_sync_all_columns_staging"
+  ],
+  "remaining_demo_namespaces": [],
+  "status": "passed"
+}

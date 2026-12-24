@@ -1,0 +1,214 @@
+{
+  "checked_at_utc": "2026-11-24T08:04:39.2435717Z",
+  "pre_start_snapshot": [
+    {
+      "name": "de-platform-kafka-1",
+      "status": "exited",
+      "restart_count": 0,
+      "exit_code": 143,
+      "oom_killed": false,
+      "started_at": "2026-11-23T15:09:50.555163226Z"
+    },
+    {
+      "name": "de-platform-seaweedfs-1",
+      "status": "exited",
+      "restart_count": 0,
+      "exit_code": 137,
+      "oom_killed": false,
+      "started_at": "2026-11-23T15:09:52.367965335Z"
+    },
+    {
+      "name": "de-platform-catalog-1",
+      "status": "exited",
+      "restart_count": 0,
+      "exit_code": 143,
+      "oom_killed": false,
+      "started_at": "2026-11-23T15:09:53.080002588Z"
+    },
+    {
+      "name": "de-platform-readiness-1",
+      "status": "exited",
+      "restart_count": 0,
+      "exit_code": 137,
+      "oom_killed": false,
+      "started_at": "2026-11-23T15:09:53.885630333Z"
+    },
+    {
+      "name": "de-platform-spark-thrift-1",
+      "status": "exited",
+      "restart_count": 0,
+      "exit_code": 143,
+      "oom_killed": false,
+      "started_at": "2026-11-23T15:10:20.673757132Z"
+    },
+    {
+      "name": "de-platform-dagster-code-1",
+      "status": "exited",
+      "restart_count": 0,
+      "exit_code": 137,
+      "oom_killed": false,
+      "started_at": "2026-11-23T15:09:51.554716696Z"
+    },
+    {
+      "name": "de-platform-dagster-webserver-1",
+      "status": "exited",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "started_at": "2026-11-23T15:10:16.468491968Z"
+    },
+    {
+      "name": "de-platform-dagster-daemon-1",
+      "status": "exited",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "started_at": "2026-11-23T15:10:16.723449127Z"
+    }
+  ],
+  "checked_services": [
+    {
+      "name": "de-platform-kafka-1",
+      "status": "running",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "restart_policy": "no",
+      "started_at": "2026-11-24T07:54:20.63352919Z",
+      "relevant_log_lines": []
+    },
+    {
+      "name": "de-platform-seaweedfs-1",
+      "status": "running",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "restart_policy": "no",
+      "started_at": "2026-11-24T07:54:21.020589897Z",
+      "relevant_log_lines": [
+        "2026-11-24T07:54:36.107185616Z I1124 07:54:36.106919 masterclient.go:271 .filer masterClient failed to receive from 172.19.0.4:9333: rpc error: code = Unknown desc = raft.Server: Not current leader",
+        "2026-11-24T07:54:36.121059661Z I1124 07:54:36.120824 masterclient.go:271 .master masterClient failed to receive from 172.19.0.4:9333: rpc error: code = Unknown desc = raft.Server: Not current leader",
+        "2026-11-24T07:54:37.109352458Z I1124 07:54:37.109017 masterclient.go:271 .filer masterClient failed to receive from 172.19.0.4:9333: rpc error: code = Unknown desc = raft.Server: Not current leader",
+        "2026-11-24T07:54:37.123263155Z I1124 07:54:37.123039 masterclient.go:271 .master masterClient failed to receive from 172.19.0.4:9333: rpc error: code = Unknown desc = raft.Server: Not current leader",
+        "2026-11-24T07:54:38.111886382Z I1124 07:54:38.111643 masterclient.go:271 .filer masterClient failed to receive from 172.19.0.4:9333: rpc error: code = Unknown desc = raft.Server: Not current leader",
+        "2026-11-24T07:54:38.126085040Z I1124 07:54:38.125835 masterclient.go:271 .master masterClient failed to receive from 172.19.0.4:9333: rpc error: code = Unknown desc = raft.Server: Not current leader",
+        "2026-11-24T07:54:38.882320900Z I1124 07:54:38.882022 volume_grpc_client_to_master.go:127 heartbeat to 172.19.0.4:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader",
+        "2026-11-24T07:54:39.113893760Z I1124 07:54:39.113652 masterclient.go:271 .filer masterClient failed to receive from 172.19.0.4:9333: rpc error: code = Unknown desc = raft.Server: Not current leader",
+        "2026-11-24T07:54:39.128210294Z I1124 07:54:39.127927 masterclient.go:271 .master masterClient failed to receive from 172.19.0.4:9333: rpc error: code = Unknown desc = raft.Server: Not current leader",
+        "2026-11-24T07:54:40.115902452Z I1124 07:54:40.115691 masterclient.go:271 .filer masterClient failed to receive from 172.19.0.4:9333: rpc error: code = Unknown desc = raft.Server: Not current leader",
+        "2026-11-24T07:54:40.130729787Z I1124 07:54:40.130533 masterclient.go:271 .master masterClient failed to receive from 172.19.0.4:9333: rpc error: code = Unknown desc = raft.Server: Not current leader",
+        "2026-11-24T07:54:41.179450593Z I1124 07:54:41.179338 meta_aggregator.go:351 subscribing remote 172.19.0.4:8888 meta change: connecting to peer filer 172.19.0.4:8888: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial unix /tmp/seaweedfs-filer-grpc-18888.sock: connect: no such file or directory\""
+      ]
+    },
+    {
+      "name": "de-platform-catalog-1",
+      "status": "running",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "restart_policy": "no",
+      "started_at": "2026-11-24T07:54:21.474199424Z",
+      "relevant_log_lines": [
+        "2026-11-23T15:10:15.523417544Z [qtp718187988-19] WARN org.apache.iceberg.util.Tasks - Retrying task after failure: sleepTimeMs=1671 We encountered an internal error, please try again. (Service: S3, Status Code: 500, Request ID: 18EAB52F20B3C4690198E939)",
+        "2026-11-23T15:10:15.523441784Z software.amazon.awssdk.services.s3.model.S3Exception: We encountered an internal error, please try again. (Service: S3, Status Code: 500, Request ID: 18EAB52F20B3C4690198E939)",
+        "2026-11-23T15:10:15.523608298Z \tat software.amazon.awssdk.core.internal.http.CombinedResponseHandler.handleErrorResponse(CombinedResponseHandler.java:124)",
+        "2026-11-23T15:10:15.523648947Z \tat software.amazon.awssdk.core.internal.http.pipeline.stages.TimeoutExceptionHandlingStage.execute(TimeoutExceptionHandlingStage.java:79)",
+        "2026-11-23T15:10:15.523651448Z \tat software.amazon.awssdk.core.internal.http.pipeline.stages.TimeoutExceptionHandlingStage.execute(TimeoutExceptionHandlingStage.java:41)",
+        "2026-11-23T15:10:15.523781481Z \tat software.amazon.awssdk.core.internal.http.pipeline.stages.ExecutionFailureExceptionReportingStage.execute(ExecutionFailureExceptionReportingStage.java:37)",
+        "2026-11-23T15:10:15.523796696Z \tat software.amazon.awssdk.core.internal.http.pipeline.stages.ExecutionFailureExceptionReportingStage.execute(ExecutionFailureExceptionReportingStage.java:26)",
+        "2026-11-23T15:10:15.527337625Z \tSuppressed: software.amazon.awssdk.core.exception.SdkClientException: Request attempt 1 failure: Unable to execute HTTP request: Connect to seaweedfs:8333 [seaweedfs/172.19.0.4] failed: Connection refused",
+        "2026-11-23T15:10:15.527580042Z \tSuppressed: software.amazon.awssdk.core.exception.SdkClientException: Request attempt 2 failure: Unable to execute HTTP request: Connect to seaweedfs:8333 [seaweedfs/172.19.0.4] failed: Connection refused",
+        "2026-11-23T15:10:15.527589264Z \tSuppressed: software.amazon.awssdk.core.exception.SdkClientException: Request attempt 3 failure: Unable to execute HTTP request: Connect to seaweedfs:8333 [seaweedfs/172.19.0.4] failed: Connection refused",
+        "2026-11-23T15:10:15.527591027Z \tSuppressed: software.amazon.awssdk.core.exception.SdkClientException: Request attempt 4 failure: Unable to execute HTTP request: Connect to seaweedfs:8333 [seaweedfs/172.19.0.4] failed: Connection refused",
+        "2026-11-23T15:10:15.527592827Z \tSuppressed: software.amazon.awssdk.core.exception.SdkClientException: Request attempt 5 failure: Unable to execute HTTP request: Connect to seaweedfs:8333 [seaweedfs/172.19.0.4] failed: Connection refused"
+      ]
+    },
+    {
+      "name": "de-platform-readiness-1",
+      "status": "running",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "restart_policy": "no",
+      "started_at": "2026-11-24T07:54:21.964654549Z",
+      "relevant_log_lines": []
+    },
+    {
+      "name": "de-platform-spark-thrift-1",
+      "status": "running",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "restart_policy": "no",
+      "started_at": "2026-11-24T07:54:46.355505079Z",
+      "relevant_log_lines": [
+        "2026-11-23T15:58:39.955946995Z 26/11/23 15:58:39 ERROR TThreadPoolServer: Thrift error occurred during processing of message.",
+        "2026-11-23T15:58:39.955967493Z org.apache.thrift.transport.TTransportException",
+        "2026-11-23T16:17:50.136615824Z 26/11/23 16:17:50 ERROR HiveThriftServer2: RECEIVED SIGNAL TERM",
+        "2026-11-23T16:17:50.152888836Z 26/11/23 16:17:50 INFO HiveServer2: Shutting down HiveServer2"
+      ]
+    },
+    {
+      "name": "de-platform-dagster-code-1",
+      "status": "running",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "restart_policy": "no",
+      "started_at": "2026-11-24T07:54:19.752749176Z",
+      "relevant_log_lines": [
+        "2026-11-16T15:27:42.362610585Z   File \"/usr/local/lib/python3.12/site-packages/dagster/_core/execution/plan/execute_step.py\", line 184, in _step_output_error_checked_user_event_sequence",
+        "2026-11-16T15:27:42.363070148Z   File \"/usr/local/lib/python3.12/site-packages/dagster/_core/execution/plan/utils.py\", line 75, in op_execution_error_boundary",
+        "2026-11-16T15:27:42.363075779Z The above exception was caused by the following exception:",
+        "2026-11-16T15:27:42.363078082Z RuntimeError: PHASE4_TEST_HOOK: induced one-time dbt failure for partition 2024-01-15",
+        "2026-11-16T15:27:42.363083955Z   File \"/usr/local/lib/python3.12/site-packages/dagster/_core/execution/plan/utils.py\", line 57, in op_execution_error_boundary",
+        "2026-11-16T15:27:42.363097511Z     raise RuntimeError(",
+        "2026-11-16T15:29:18.218720625Z Done. PASS=23 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=23",
+        "2026-11-16T15:40:30.123187553Z Done. PASS=23 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=23",
+        "2026-11-16T16:19:16.587937422Z \u001b[32m2026-11-16 16:19:16 +0000\u001b[0m - dagster.code_server - \u001b[34mINFO\u001b[0m - Code server was interrupted",
+        "2026-11-16T16:19:16.587965876Z \u001b[32m2026-11-16 16:19:16 +0000\u001b[0m - dagster.code_server - \u001b[34mINFO\u001b[0m - Shutting down Dagster code server for file /workspace/dagster/definitions.py on port 4000 in process 1",
+        "2026-11-23T16:17:50.387011268Z \u001b[32m2026-11-23 16:17:50 +0000\u001b[0m - dagster.code_server - \u001b[34mINFO\u001b[0m - Code server was interrupted",
+        "2026-11-23T16:17:50.387947047Z \u001b[32m2026-11-23 16:17:50 +0000\u001b[0m - dagster.code_server - \u001b[34mINFO\u001b[0m - Shutting down Dagster code server for file /workspace/dagster/definitions.py on port 4000 in process 1"
+      ]
+    },
+    {
+      "name": "de-platform-dagster-webserver-1",
+      "status": "running",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "restart_policy": "no",
+      "started_at": "2026-11-24T07:54:35.146342897Z",
+      "relevant_log_lines": []
+    },
+    {
+      "name": "de-platform-dagster-daemon-1",
+      "status": "running",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "restart_policy": "no",
+      "started_at": "2026-11-24T07:54:34.983941657Z",
+      "relevant_log_lines": [
+        "2026-11-15T16:47:04.534010090Z \u001b[32m2026-11-15 16:47:04 +0000\u001b[0m - dagster.daemon - \u001b[34mINFO\u001b[0m - Received interrupt, shutting down daemon threads...",
+        "2026-11-16T16:19:16.167144035Z \u001b[32m2026-11-16 16:19:16 +0000\u001b[0m - dagster.daemon - \u001b[34mINFO\u001b[0m - Received interrupt, shutting down daemon threads...",
+        "2026-11-23T16:17:50.125392504Z \u001b[32m2026-11-23 16:17:50 +0000\u001b[0m - dagster.daemon - \u001b[34mINFO\u001b[0m - Received interrupt, shutting down daemon threads..."
+      ]
+    }
+  ],
+  "classification": "No other service has evidence of repeated restart or the same catalog DNS failure; the catalog log contains a resolved SeaweedFS address with connection-refused startup retries, but its inspected pre-start container had RestartCount 0 and exited 143 at stack shutdown. No additional wrapper was applied.",
+  "catalog_relevant_log_lines": [
+    "2026-11-23T15:10:15.523417544Z [qtp718187988-19] WARN org.apache.iceberg.util.Tasks - Retrying task after failure: sleepTimeMs=1671 We encountered an internal error, please try again. (Service: S3, Status Code: 500, Request ID: 18EAB52F20B3C4690198E939)",
+    "2026-11-23T15:10:15.523441784Z software.amazon.awssdk.services.s3.model.S3Exception: We encountered an internal error, please try again. (Service: S3, Status Code: 500, Request ID: 18EAB52F20B3C4690198E939)",
+    "2026-11-23T15:10:15.523608298Z \tat software.amazon.awssdk.core.internal.http.CombinedResponseHandler.handleErrorResponse(CombinedResponseHandler.java:124)",
+    "2026-11-23T15:10:15.523648947Z \tat software.amazon.awssdk.core.internal.http.pipeline.stages.TimeoutExceptionHandlingStage.execute(TimeoutExceptionHandlingStage.java:79)",
+    "2026-11-23T15:10:15.523651448Z \tat software.amazon.awssdk.core.internal.http.pipeline.stages.TimeoutExceptionHandlingStage.execute(TimeoutExceptionHandlingStage.java:41)",
+    "2026-11-23T15:10:15.523781481Z \tat software.amazon.awssdk.core.internal.http.pipeline.stages.ExecutionFailureExceptionReportingStage.execute(ExecutionFailureExceptionReportingStage.java:37)",
+    "2026-11-23T15:10:15.523796696Z \tat software.amazon.awssdk.core.internal.http.pipeline.stages.ExecutionFailureExceptionReportingStage.execute(ExecutionFailureExceptionReportingStage.java:26)",
+    "2026-11-23T15:10:15.527337625Z \tSuppressed: software.amazon.awssdk.core.exception.SdkClientException: Request attempt 1 failure: Unable to execute HTTP request: Connect to seaweedfs:8333 [seaweedfs/172.19.0.4] failed: Connection refused",
+    "2026-11-23T15:10:15.527580042Z \tSuppressed: software.amazon.awssdk.core.exception.SdkClientException: Request attempt 2 failure: Unable to execute HTTP request: Connect to seaweedfs:8333 [seaweedfs/172.19.0.4] failed: Connection refused",
+    "2026-11-23T15:10:15.527589264Z \tSuppressed: software.amazon.awssdk.core.exception.SdkClientException: Request attempt 3 failure: Unable to execute HTTP request: Connect to seaweedfs:8333 [seaweedfs/172.19.0.4] failed: Connection refused",
+    "2026-11-23T15:10:15.527591027Z \tSuppressed: software.amazon.awssdk.core.exception.SdkClientException: Request attempt 4 failure: Unable to execute HTTP request: Connect to seaweedfs:8333 [seaweedfs/172.19.0.4] failed: Connection refused",
+    "2026-11-23T15:10:15.527592827Z \tSuppressed: software.amazon.awssdk.core.exception.SdkClientException: Request attempt 5 failure: Unable to execute HTTP request: Connect to seaweedfs:8333 [seaweedfs/172.19.0.4] failed: Connection refused"
+  ]
+}

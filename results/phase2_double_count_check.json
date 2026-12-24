@@ -1,0 +1,389 @@
+{
+  "status": "passed",
+  "comparison": "numInputRows equals sum of per-partition Kafka endOffset-startOffset deltas",
+  "required_consecutive_batches": 20,
+  "observed_consecutive_batches": 21,
+  "selected_batch_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "checked_batches": [
+    {
+      "line": 1,
+      "batch_id": 0,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {},
+      "end_offsets": {
+        "2": 1663,
+        "1": 1655,
+        "0": 1680
+      },
+      "trigger_execution_ms": 7051
+    },
+    {
+      "line": 2,
+      "batch_id": 1,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 1663,
+        "1": 1655,
+        "0": 1680
+      },
+      "end_offsets": {
+        "2": 3326,
+        "1": 3310,
+        "0": 3360
+      },
+      "trigger_execution_ms": 2625
+    },
+    {
+      "line": 3,
+      "batch_id": 2,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 3326,
+        "1": 3310,
+        "0": 3360
+      },
+      "end_offsets": {
+        "2": 4989,
+        "1": 4965,
+        "0": 5040
+      },
+      "trigger_execution_ms": 2491
+    },
+    {
+      "line": 4,
+      "batch_id": 3,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 4989,
+        "1": 4965,
+        "0": 5040
+      },
+      "end_offsets": {
+        "2": 6652,
+        "1": 6620,
+        "0": 6720
+      },
+      "trigger_execution_ms": 1715
+    },
+    {
+      "line": 5,
+      "batch_id": 4,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 6652,
+        "1": 6620,
+        "0": 6720
+      },
+      "end_offsets": {
+        "2": 8315,
+        "1": 8275,
+        "0": 8400
+      },
+      "trigger_execution_ms": 1794
+    },
+    {
+      "line": 6,
+      "batch_id": 5,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 8315,
+        "1": 8275,
+        "0": 8400
+      },
+      "end_offsets": {
+        "2": 9978,
+        "1": 9930,
+        "0": 10080
+      },
+      "trigger_execution_ms": 1745
+    },
+    {
+      "line": 7,
+      "batch_id": 6,
+      "num_input_rows": 4999,
+      "kafka_offset_delta": 4999,
+      "matches": true,
+      "start_offsets": {
+        "2": 9978,
+        "1": 9930,
+        "0": 10080
+      },
+      "end_offsets": {
+        "2": 11641,
+        "1": 11586,
+        "0": 11760
+      },
+      "trigger_execution_ms": 1851
+    },
+    {
+      "line": 8,
+      "batch_id": 7,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 11641,
+        "1": 11586,
+        "0": 11760
+      },
+      "end_offsets": {
+        "2": 13304,
+        "1": 13241,
+        "0": 13440
+      },
+      "trigger_execution_ms": 1513
+    },
+    {
+      "line": 9,
+      "batch_id": 8,
+      "num_input_rows": 4999,
+      "kafka_offset_delta": 4999,
+      "matches": true,
+      "start_offsets": {
+        "2": 13304,
+        "1": 13241,
+        "0": 13440
+      },
+      "end_offsets": {
+        "2": 14967,
+        "1": 14897,
+        "0": 15120
+      },
+      "trigger_execution_ms": 1488
+    },
+    {
+      "line": 10,
+      "batch_id": 9,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 14967,
+        "1": 14897,
+        "0": 15120
+      },
+      "end_offsets": {
+        "2": 16630,
+        "1": 16552,
+        "0": 16800
+      },
+      "trigger_execution_ms": 1631
+    },
+    {
+      "line": 11,
+      "batch_id": 10,
+      "num_input_rows": 4999,
+      "kafka_offset_delta": 4999,
+      "matches": true,
+      "start_offsets": {
+        "2": 16630,
+        "1": 16552,
+        "0": 16800
+      },
+      "end_offsets": {
+        "2": 18293,
+        "1": 18208,
+        "0": 18480
+      },
+      "trigger_execution_ms": 1468
+    },
+    {
+      "line": 12,
+      "batch_id": 11,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 18293,
+        "1": 18208,
+        "0": 18480
+      },
+      "end_offsets": {
+        "2": 19956,
+        "1": 19863,
+        "0": 20160
+      },
+      "trigger_execution_ms": 1423
+    },
+    {
+      "line": 13,
+      "batch_id": 12,
+      "num_input_rows": 4999,
+      "kafka_offset_delta": 4999,
+      "matches": true,
+      "start_offsets": {
+        "2": 19956,
+        "1": 19863,
+        "0": 20160
+      },
+      "end_offsets": {
+        "2": 21619,
+        "1": 21519,
+        "0": 21840
+      },
+      "trigger_execution_ms": 1349
+    },
+    {
+      "line": 14,
+      "batch_id": 13,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 21619,
+        "1": 21519,
+        "0": 21840
+      },
+      "end_offsets": {
+        "2": 23282,
+        "1": 23174,
+        "0": 23520
+      },
+      "trigger_execution_ms": 1259
+    },
+    {
+      "line": 15,
+      "batch_id": 14,
+      "num_input_rows": 4999,
+      "kafka_offset_delta": 4999,
+      "matches": true,
+      "start_offsets": {
+        "2": 23282,
+        "1": 23174,
+        "0": 23520
+      },
+      "end_offsets": {
+        "2": 24945,
+        "1": 24830,
+        "0": 25200
+      },
+      "trigger_execution_ms": 1532
+    },
+    {
+      "line": 16,
+      "batch_id": 15,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 24945,
+        "1": 24830,
+        "0": 25200
+      },
+      "end_offsets": {
+        "2": 26608,
+        "1": 26485,
+        "0": 26880
+      },
+      "trigger_execution_ms": 1265
+    },
+    {
+      "line": 17,
+      "batch_id": 16,
+      "num_input_rows": 4999,
+      "kafka_offset_delta": 4999,
+      "matches": true,
+      "start_offsets": {
+        "2": 26608,
+        "1": 26485,
+        "0": 26880
+      },
+      "end_offsets": {
+        "2": 28271,
+        "1": 28141,
+        "0": 28560
+      },
+      "trigger_execution_ms": 1381
+    },
+    {
+      "line": 18,
+      "batch_id": 17,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 28271,
+        "1": 28141,
+        "0": 28560
+      },
+      "end_offsets": {
+        "2": 29933,
+        "1": 29796,
+        "0": 30241
+      },
+      "trigger_execution_ms": 1357
+    },
+    {
+      "line": 19,
+      "batch_id": 18,
+      "num_input_rows": 4999,
+      "kafka_offset_delta": 4999,
+      "matches": true,
+      "start_offsets": {
+        "2": 29933,
+        "1": 29796,
+        "0": 30241
+      },
+      "end_offsets": {
+        "2": 31596,
+        "1": 31452,
+        "0": 31921
+      },
+      "trigger_execution_ms": 1291
+    },
+    {
+      "line": 20,
+      "batch_id": 19,
+      "num_input_rows": 4998,
+      "kafka_offset_delta": 4998,
+      "matches": true,
+      "start_offsets": {
+        "2": 31596,
+        "1": 31452,
+        "0": 31921
+      },
+      "end_offsets": {
+        "2": 33258,
+        "1": 33107,
+        "0": 33602
+      },
+      "trigger_execution_ms": 2322
+    }
+  ],
+  "mismatches": [],
+  "clean_run_result": "results/phase2_clean_rerun.json",
+  "progress_file": "results/phase2_clean_query_progress.jsonl"
+}

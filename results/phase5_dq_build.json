@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "attempts": [
+    {
+      "status": "failed",
+      "log": "logs/phase5_dq_metrics_build.stdout.log",
+      "error": "Compilation Error: 'dq_partition_key' is undefined",
+      "upstream_models_passed": [
+        "stg_trips",
+        "trip_quality_rules"
+      ],
+      "metrics_model_and_tests": "skipped"
+    },
+    {
+      "status": "passed",
+      "log": "logs/phase5_dq_metrics_retry.stdout.log",
+      "elapsed_seconds": 214.11,
+      "elapsed_display": "0 hours 3 minutes 34.11 seconds",
+      "pass_count": 15,
+      "warning_count": 0,
+      "error_count": 0,
+      "skip_count": 0,
+      "total_count": 15
+    }
+  ]
+}

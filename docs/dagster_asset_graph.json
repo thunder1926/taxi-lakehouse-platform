@@ -1,0 +1,9 @@
+{
+  "query_field_present": true,
+  "asset_keys_rendered_by_graphql": [
+    [
+      "yellow_trip_profile"
+    ]
+  ],
+  "yellow_trip_profile_present": true
+}

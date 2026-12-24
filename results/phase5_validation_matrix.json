@@ -1,0 +1,2541 @@
+{
+  "cases": [
+    {
+      "case_id": "null_passenger_count_5pct",
+      "sample_size": 20000,
+      "scenario": "null_passenger_count",
+      "seed": 2026112901,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": false,
+      "v1": {
+        "breaches": [],
+        "decision": "passed",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.26545521263105776,
+              "value": 3.5110301030103135
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": false
+      }
+    },
+    {
+      "case_id": "null_passenger_count_20pct",
+      "sample_size": 20000,
+      "scenario": "null_passenger_count",
+      "seed": 2026112902,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [],
+        "decision": "passed",
+        "matches_expectation": false
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "flag_rate_null_or_zero_passenger_count",
+            "observed": 0.2311,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.20828138693789885
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.25967129039211273,
+              "value": 3.494982498249822
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "null_passenger_count_50pct",
+      "sample_size": 20000,
+      "scenario": "null_passenger_count",
+      "seed": 2026112903,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "flag_rate_null_or_zero_passenger_count",
+            "observed": 0.51945,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.4165627738757977
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "flag_rate_null_or_zero_passenger_count",
+            "observed": 0.51945,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.20828138693789885
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.25137677246613516,
+              "value": 3.471969196919689
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "negative_fare_amount_5pct",
+      "sample_size": 20000,
+      "scenario": "negative_fare_amount",
+      "seed": 2026112904,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": false,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "flag_rate_negative_fare_amount",
+            "observed": 0.06295,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.04836260847024552
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": false
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "flag_rate_negative_fare_amount",
+            "observed": 0.06295,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.02418130423512276
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.26954097072067956,
+              "value": 3.5223661183059116
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": false
+      }
+    },
+    {
+      "case_id": "negative_fare_amount_20pct",
+      "sample_size": 20000,
+      "scenario": "negative_fare_amount",
+      "seed": 2026112905,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "flag_rate_negative_fare_amount",
+            "observed": 0.2121,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.04836260847024552
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "flag_rate_negative_fare_amount",
+            "observed": 0.2121,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.02418130423512276
+          },
+          {
+            "metric": "mean_fare_amount",
+            "observed": {
+              "relative_deviation": 0.31309677065101726,
+              "value": 11.322640132006589
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 16.483603000000013
+            }
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2619639645069318,
+              "value": 3.501343567178359
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "aggregate_tip_rate",
+            "observed": {
+              "relative_deviation": 0.6912990006559983,
+              "value": 0.2999370521690637
+            },
+            "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 0.17734123419497566
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "negative_fare_amount_50pct",
+      "sample_size": 20000,
+      "scenario": "negative_fare_amount",
+      "seed": 2026112906,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "flag_rate_negative_fare_amount",
+            "observed": 0.5062,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.04836260847024552
+          },
+          {
+            "metric": "mean_fare_amount",
+            "observed": {
+              "relative_deviation": 1.0182255266536815,
+              "value": -0.3291889594479726
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.8250676772988929,
+              "median": 18.061972402947067
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "flag_rate_negative_fare_amount",
+            "observed": 0.5062,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.02418130423512276
+          },
+          {
+            "metric": "mean_fare_amount",
+            "observed": {
+              "relative_deviation": 1.0199706920536713,
+              "value": -0.3291889594479726
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 16.483603000000013
+            }
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2589557256153235,
+              "value": 3.4929971498574934
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "aggregate_tip_rate",
+            "observed": {
+              "relative_deviation": 58.738389624865036,
+              "value": -10.239397276503942
+            },
+            "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 0.17734123419497566
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "dropoff_before_pickup_1pct",
+      "sample_size": 20000,
+      "scenario": "dropoff_before_pickup",
+      "seed": 2026112907,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.0101,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.0101,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.26169289295557546,
+              "value": 3.5005914738862516
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "dropoff_before_pickup_5pct",
+      "sample_size": 20000,
+      "scenario": "dropoff_before_pickup",
+      "seed": 2026112908,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.05,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.05,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2704037802037486,
+              "value": 3.5247600000000094
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_dropoff_before_pickup",
+            "observed": 0.05,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "dropoff_before_pickup_20pct",
+      "sample_size": 20000,
+      "scenario": "dropoff_before_pickup",
+      "seed": 2026112909,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.19995,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.19995,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2611143565428246,
+              "value": 3.4989863133554158
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_dropoff_before_pickup",
+            "observed": 0.19995,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "dropoff_before_pickup_50pct",
+      "sample_size": 20000,
+      "scenario": "dropoff_before_pickup",
+      "seed": 2026112910,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.49985,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.49985,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.267736216409042,
+              "value": 3.517358792362291
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_dropoff_before_pickup",
+            "observed": 0.49985,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "invalid_location_id_1pct",
+      "sample_size": 20000,
+      "scenario": "invalid_location_id",
+      "seed": 2026112911,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.01,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.01,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.25749267187217534,
+              "value": 3.4889378787878877
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "invalid_location_id_5pct",
+      "sample_size": 20000,
+      "scenario": "invalid_location_id",
+      "seed": 2026112912,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.05,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.05,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.25592673551151707,
+              "value": 3.484593157894733
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_null_or_missing_pickup_location",
+            "observed": 0.05,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "invalid_location_id_20pct",
+      "sample_size": 20000,
+      "scenario": "invalid_location_id",
+      "seed": 2026112913,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.20015,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.20015,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.27731673003290785,
+              "value": 3.543940113771333
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_null_or_missing_pickup_location",
+            "observed": 0.2,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "invalid_location_id_50pct",
+      "sample_size": 20000,
+      "scenario": "invalid_location_id",
+      "seed": 2026112914,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.5,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.5,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.280936054533094,
+              "value": 3.5539820000000013
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_null_or_missing_pickup_location",
+            "observed": 0.5,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_1pct",
+      "sample_size": 20000,
+      "scenario": "pickup_shifted_out_of_month",
+      "seed": 2026112915,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.01015,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.01015,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2664524797229425,
+              "value": 3.5137970399555325
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_5pct",
+      "sample_size": 20000,
+      "scenario": "pickup_shifted_out_of_month",
+      "seed": 2026112916,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.05005,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.05005,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2724758414223155,
+              "value": 3.5305089741565445
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_dropoff_before_pickup",
+            "observed": 0.05005,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          },
+          {
+            "metric": "violation_rate_pickup_outside_january_2024",
+            "observed": 0.05,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_20pct",
+      "sample_size": 20000,
+      "scenario": "pickup_shifted_out_of_month",
+      "seed": 2026112917,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.20015,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.20015,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.26826594345280574,
+              "value": 3.518828530349435
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_dropoff_before_pickup",
+            "observed": 0.20015,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          },
+          {
+            "metric": "violation_rate_pickup_outside_january_2024",
+            "observed": 0.2,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_50pct",
+      "sample_size": 20000,
+      "scenario": "pickup_shifted_out_of_month",
+      "seed": 2026112918,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.5,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.5,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.27585913932526307,
+              "value": 3.539895999999998
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_dropoff_before_pickup",
+            "observed": 0.5,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          },
+          {
+            "metric": "violation_rate_pickup_outside_january_2024",
+            "observed": 0.5,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "null_pickup_datetime_1pct",
+      "sample_size": 20000,
+      "scenario": "null_pickup_datetime",
+      "seed": 2026112919,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.01,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "null_rate_pickup_datetime",
+            "observed": 0.01,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.01,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "null_rate_pickup_datetime",
+            "observed": 0.01,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.27656067495193454,
+              "value": 3.5418424242424305
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "null_pickup_datetime_5pct",
+      "sample_size": 20000,
+      "scenario": "null_pickup_datetime",
+      "seed": 2026112920,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.05005,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "null_rate_pickup_datetime",
+            "observed": 0.05,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.05005,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "null_rate_pickup_datetime",
+            "observed": 0.05,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2617840010119142,
+              "value": 3.5008442549607923
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_null_pickup_datetime",
+            "observed": 0.05,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "null_pickup_datetime_20pct",
+      "sample_size": 20000,
+      "scenario": "null_pickup_datetime",
+      "seed": 2026112921,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.20005,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "null_rate_pickup_datetime",
+            "observed": 0.2,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.20005,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "null_rate_pickup_datetime",
+            "observed": 0.2,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2649920264933995,
+              "value": 3.509744984061509
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_null_pickup_datetime",
+            "observed": 0.2,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "null_pickup_datetime_50pct",
+      "sample_size": 20000,
+      "scenario": "null_pickup_datetime",
+      "seed": 2026112922,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.5001,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "null_rate_pickup_datetime",
+            "observed": 0.5,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.5001,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "null_rate_pickup_datetime",
+            "observed": 0.5,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.25296590485890025,
+              "value": 3.476378275655132
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "violation_rate_null_pickup_datetime",
+            "observed": 0.5,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "null_payment_type_1pct",
+      "sample_size": 20000,
+      "scenario": "null_payment_type",
+      "seed": 2026112923,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "null_rate_payment_type",
+            "observed": 0.01,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "null_rate_payment_type",
+            "observed": 0.01,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.25691481375093145,
+              "value": 3.487334600190032
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "null_payment_type_5pct",
+      "sample_size": 20000,
+      "scenario": "null_payment_type",
+      "seed": 2026112924,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "null_rate_payment_type",
+            "observed": 0.05,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "null_rate_payment_type",
+            "observed": 0.05,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2543952608325415,
+              "value": 3.4803440516077537
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "null_payment_type_20pct",
+      "sample_size": 20000,
+      "scenario": "null_payment_type",
+      "seed": 2026112925,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "null_rate_payment_type",
+            "observed": 0.2,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "null_rate_payment_type",
+            "observed": 0.2,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.26602716644762914,
+              "value": 3.512617000000005
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "null_payment_type_50pct",
+      "sample_size": 20000,
+      "scenario": "null_payment_type",
+      "seed": 2026112926,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "null_rate_payment_type",
+            "observed": 0.5,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "null_rate_payment_type",
+            "observed": 0.5,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "fare_scale_x1_5",
+      "sample_size": 20000,
+      "scenario": "fare_scale",
+      "seed": 2026112927,
+      "severity": {
+        "factor": 1.5,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [],
+        "decision": "passed",
+        "matches_expectation": false
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "mean_fare_amount",
+            "observed": {
+              "relative_deviation": 0.6955244354243438,
+              "value": 27.94835167033404
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 16.483603000000013
+            }
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2555758877460552,
+              "value": 3.4836197239447877
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "mean_tip_pct",
+            "observed": {
+              "relative_deviation": 0.304343387270695,
+              "value": 0.13949389191000008
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 0.20052119013534075
+            }
+          },
+          {
+            "metric": "aggregate_tip_rate",
+            "observed": {
+              "relative_deviation": 0.3079960646453793,
+              "value": 0.12272083196356859
+            },
+            "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 0.17734123419497566
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "fare_scale_x2",
+      "sample_size": 20000,
+      "scenario": "fare_scale",
+      "seed": 2026112928,
+      "severity": {
+        "factor": 2.0,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "mean_fare_amount",
+            "observed": {
+              "relative_deviation": 1.0553671310217774,
+              "value": 37.12398439843983
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.8250676772988929,
+              "median": 18.061972402947067
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "mean_fare_amount",
+            "observed": {
+              "relative_deviation": 1.2521765659146122,
+              "value": 37.12398439843983
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 16.483603000000013
+            }
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.25037920267950725,
+              "value": 3.469201420142017
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "mean_tip_pct",
+            "observed": {
+              "relative_deviation": 0.4854662474535149,
+              "value": 0.1031749204254241
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 0.20052119013534075
+            }
+          },
+          {
+            "metric": "aggregate_tip_rate",
+            "observed": {
+              "relative_deviation": 0.4930819706392977,
+              "value": 0.08989746896251186
+            },
+            "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 0.17734123419497566
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "distance_scale_x2",
+      "sample_size": 20000,
+      "scenario": "distance_scale",
+      "seed": 2026112929,
+      "severity": {
+        "factor": 2.0,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 1.1963272676677132,
+              "value": 7.010762000000007
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 1.1257006014822604,
+              "median": 3.192038865612572
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 1.5268382944963,
+              "value": 7.010762000000007
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "distance_scale_x10",
+      "sample_size": 20000,
+      "scenario": "distance_scale",
+      "seed": 2026112930,
+      "severity": {
+        "factor": 10.0,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.07345,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 6.401060419418681,
+              "value": 23.624472505531315
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 1.1257006014822604,
+              "median": 3.192038865612572
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "quarantine_rate",
+            "observed": 0.07345,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 7.514797936979093,
+              "value": 23.624472505531315
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "tip_scale_x2",
+      "sample_size": 20000,
+      "scenario": "tip_scale",
+      "seed": 2026112931,
+      "severity": {
+        "factor": 2.0,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [],
+        "decision": "passed",
+        "matches_expectation": false
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "mean_tip_pct",
+            "observed": {
+              "relative_deviation": 1.0824833528952977,
+              "value": 0.4175820403595999
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 0.20052119013534075
+            }
+          },
+          {
+            "metric": "aggregate_tip_rate",
+            "observed": {
+              "relative_deviation": 1.058396532686067,
+              "value": 0.36503858156920566
+            },
+            "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 0.17734123419497566
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "row_loss_keep_99pct",
+      "sample_size": 20000,
+      "scenario": "row_loss",
+      "seed": 2026112932,
+      "severity": {
+        "kind": "retained_rows_percent",
+        "percent": 99
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 19800,
+            "rule": "exact per-partition count",
+            "threshold": 20000
+          },
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 19800,
+            "rule": "must equal phase4_partition_counts.json",
+            "threshold": 20000
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 19800,
+            "rule": "exact per-partition count",
+            "threshold": 20000
+          },
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 19800,
+            "rule": "must equal phase4_partition_counts.json",
+            "threshold": 20000
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "row_loss_keep_50pct",
+      "sample_size": 20000,
+      "scenario": "row_loss",
+      "seed": 2026112933,
+      "severity": {
+        "kind": "retained_rows_percent",
+        "percent": 50
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 10000,
+            "rule": "exact per-partition count",
+            "threshold": 20000
+          },
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 10000,
+            "rule": "must equal phase4_partition_counts.json",
+            "threshold": 20000
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 10000,
+            "rule": "exact per-partition count",
+            "threshold": 20000
+          },
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": 10000,
+            "rule": "must equal phase4_partition_counts.json",
+            "threshold": 20000
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2722740121445768,
+              "value": 3.5299489948994864
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "empty_partition",
+      "sample_size": 20000,
+      "scenario": "empty_partition",
+      "seed": 2026112934,
+      "severity": {
+        "kind": "empty_partition",
+        "percent": 100
+      },
+      "should_block": true,
+      "v1": {
+        "breaches": [
+          {
+            "metric": "partition_row_count",
+            "observed": 0,
+            "rule": "exactly one metric row is required",
+            "threshold": 1
+          },
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": null,
+            "rule": "exact per-partition count",
+            "threshold": 20000
+          },
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": null,
+            "rule": "must equal phase4_partition_counts.json",
+            "threshold": 20000
+          },
+          {
+            "metric": "quarantine_rate",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "flag_rate_zero_trip_distance",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.15938182760791478
+          },
+          {
+            "metric": "flag_rate_null_or_zero_passenger_count",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.4165627738757977
+          },
+          {
+            "metric": "flag_rate_negative_fare_amount",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.04836260847024552
+          },
+          {
+            "metric": "flag_rate_negative_total_amount",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.04462246799896313
+          },
+          {
+            "metric": "flag_rate_negative_tip_amount",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "flag_rate_negative_tolls_amount",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.0035179539086319478
+          },
+          {
+            "metric": "null_rate_pickup_datetime",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "null_rate_dropoff_datetime",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "null_rate_pickup_location_id",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "null_rate_dropoff_location_id",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "null_rate_payment_type",
+            "observed": null,
+            "rule": "max(3 * observed maximum across 31 daily partitions, 0.001)",
+            "threshold": 0.001
+          },
+          {
+            "metric": "mean_fare_amount",
+            "observed": null,
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.8250676772988929,
+              "median": 18.061972402947067
+            }
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": null,
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 1.1257006014822604,
+              "median": 3.192038865612572
+            }
+          },
+          {
+            "metric": "mean_tip_pct",
+            "observed": null,
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 9.79794984940433,
+              "median": 0.2105251092188671
+            }
+          },
+          {
+            "metric": "mean_duration_minutes",
+            "observed": null,
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.46560744870492554,
+              "median": 15.6982669988
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "partition_row_count",
+            "observed": 0,
+            "rule": "exactly one metric row is required",
+            "threshold": 1
+          },
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": null,
+            "rule": "exact per-partition count",
+            "threshold": 20000
+          },
+          {
+            "metric": "bronze_distinct_event_ids",
+            "observed": null,
+            "rule": "must equal phase4_partition_counts.json",
+            "threshold": 20000
+          },
+          {
+            "metric": "quarantine_rate",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "flag_rate_zero_trip_distance",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.07969091380395739
+          },
+          {
+            "metric": "flag_rate_null_or_zero_passenger_count",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.20828138693789885
+          },
+          {
+            "metric": "flag_rate_negative_fare_amount",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.02418130423512276
+          },
+          {
+            "metric": "flag_rate_negative_total_amount",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.022311233999481567
+          },
+          {
+            "metric": "flag_rate_negative_tip_amount",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "flag_rate_negative_tolls_amount",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0017589769543159739
+          },
+          {
+            "metric": "null_rate_pickup_datetime",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "null_rate_dropoff_datetime",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "null_rate_pickup_location_id",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "null_rate_dropoff_location_id",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "null_rate_payment_type",
+            "observed": null,
+            "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+            "threshold": 0.0005
+          },
+          {
+            "metric": "mean_fare_amount",
+            "observed": null,
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 16.483603000000013
+            }
+          },
+          {
+            "metric": "mean_trip_distance",
+            "observed": null,
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          },
+          {
+            "metric": "mean_tip_pct",
+            "observed": null,
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 0.20052119013534075
+            }
+          },
+          {
+            "metric": "mean_duration_minutes",
+            "observed": null,
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 14.4289983331
+            }
+          },
+          {
+            "metric": "violation_rate_dropoff_before_pickup",
+            "observed": null,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          },
+          {
+            "metric": "violation_rate_null_or_missing_pickup_location",
+            "observed": null,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          },
+          {
+            "metric": "violation_rate_null_pickup_datetime",
+            "observed": null,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          },
+          {
+            "metric": "violation_rate_pickup_outside_january_2024",
+            "observed": null,
+            "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+            "threshold": 0.03
+          },
+          {
+            "metric": "aggregate_tip_rate",
+            "observed": null,
+            "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 0.17734123419497566
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": true
+      }
+    },
+    {
+      "case_id": "row_duplication_2x",
+      "sample_size": 20000,
+      "scenario": "row_duplication",
+      "seed": 2026112935,
+      "severity": {
+        "factor": 2,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": false,
+      "v1": {
+        "breaches": [],
+        "decision": "passed",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2837005269893074,
+              "value": 3.561652082604132
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": false
+      }
+    },
+    {
+      "case_id": "clean_control_validation_1",
+      "sample_size": 20000,
+      "scenario": "clean_control",
+      "seed": 2026112936,
+      "severity": {
+        "kind": "unmodified"
+      },
+      "should_block": false,
+      "v1": {
+        "breaches": [],
+        "decision": "passed",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2720656782831362,
+              "value": 3.5293709685484207
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": false
+      }
+    },
+    {
+      "case_id": "clean_control_validation_2",
+      "sample_size": 20000,
+      "scenario": "clean_control",
+      "seed": 2026112937,
+      "severity": {
+        "kind": "unmodified"
+      },
+      "should_block": false,
+      "v1": {
+        "breaches": [],
+        "decision": "passed",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.27700371720178657,
+              "value": 3.5430716535826785
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": false
+      }
+    },
+    {
+      "case_id": "clean_control_validation_3",
+      "sample_size": 20000,
+      "scenario": "clean_control",
+      "seed": 2026112938,
+      "severity": {
+        "kind": "unmodified"
+      },
+      "should_block": false,
+      "v1": {
+        "breaches": [],
+        "decision": "passed",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.2649729242801366,
+              "value": 3.509691984599236
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": false
+      }
+    },
+    {
+      "case_id": "clean_control_validation_4",
+      "sample_size": 20000,
+      "scenario": "clean_control",
+      "seed": 2026112939,
+      "severity": {
+        "kind": "unmodified"
+      },
+      "should_block": false,
+      "v1": {
+        "breaches": [],
+        "decision": "passed",
+        "matches_expectation": true
+      },
+      "v2": {
+        "breaches": [
+          {
+            "metric": "mean_trip_distance",
+            "observed": {
+              "relative_deviation": 0.27276081178210076,
+              "value": 3.5312996299629966
+            },
+            "rule": "relative deviation from daily median",
+            "threshold": {
+              "allowed_relative_deviation": 0.25,
+              "median": 2.7745194519451957
+            }
+          }
+        ],
+        "decision": "blocked",
+        "matches_expectation": false
+      }
+    }
+  ],
+  "expectation_rule_revision": "held_out_revised_after_v1",
+  "expectations_sha256": "7833cbf71b1094336b168f7079d54b827f990e35052f98f79072c1b579439cce",
+  "matrix_run_after_expectations_preregistered": true,
+  "sample_size_per_case": 20000,
+  "source_day": "2024-01-08",
+  "status": "passed",
+  "summary": {
+    "v1": {
+      "cases": 39,
+      "detection_rate": 0.90625,
+      "expected_negative": 7,
+      "expected_positive": 32,
+      "false_negatives": [
+        "null_passenger_count_20pct",
+        "fare_scale_x1_5",
+        "tip_scale_x2"
+      ],
+      "false_positive_count": 1,
+      "false_positive_rate": 0.14285714285714285,
+      "false_positives": [
+        "negative_fare_amount_5pct"
+      ],
+      "scenario_summary": {
+        "clean_control": {
+          "blocked_case_count": 0,
+          "case_count": 4,
+          "smallest_severity_that_blocked": null
+        },
+        "distance_scale": {
+          "blocked_case_count": 2,
+          "case_count": 2,
+          "smallest_severity_that_blocked": {
+            "factor": 2.0,
+            "kind": "whole_partition_factor"
+          }
+        },
+        "dropoff_before_pickup": {
+          "blocked_case_count": 4,
+          "case_count": 4,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 1
+          }
+        },
+        "empty_partition": {
+          "blocked_case_count": 1,
+          "case_count": 1,
+          "smallest_severity_that_blocked": {
+            "kind": "empty_partition",
+            "percent": 100
+          }
+        },
+        "fare_scale": {
+          "blocked_case_count": 1,
+          "case_count": 2,
+          "smallest_severity_that_blocked": {
+            "factor": 2.0,
+            "kind": "whole_partition_factor"
+          }
+        },
+        "invalid_location_id": {
+          "blocked_case_count": 4,
+          "case_count": 4,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 1
+          }
+        },
+        "negative_fare_amount": {
+          "blocked_case_count": 3,
+          "case_count": 3,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 5
+          }
+        },
+        "null_passenger_count": {
+          "blocked_case_count": 1,
+          "case_count": 3,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 50
+          }
+        },
+        "null_payment_type": {
+          "blocked_case_count": 4,
+          "case_count": 4,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 1
+          }
+        },
+        "null_pickup_datetime": {
+          "blocked_case_count": 4,
+          "case_count": 4,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 1
+          }
+        },
+        "pickup_shifted_out_of_month": {
+          "blocked_case_count": 4,
+          "case_count": 4,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 1
+          }
+        },
+        "row_duplication": {
+          "blocked_case_count": 0,
+          "case_count": 1,
+          "smallest_severity_that_blocked": null
+        },
+        "row_loss": {
+          "blocked_case_count": 2,
+          "case_count": 2,
+          "smallest_severity_that_blocked": {
+            "kind": "retained_rows_percent",
+            "percent": 99
+          }
+        },
+        "tip_scale": {
+          "blocked_case_count": 0,
+          "case_count": 1,
+          "smallest_severity_that_blocked": null
+        }
+      },
+      "true_positives": 29
+    },
+    "v2": {
+      "cases": 39,
+      "detection_rate": 1.0,
+      "expected_negative": 7,
+      "expected_positive": 32,
+      "false_negatives": [],
+      "false_positive_count": 7,
+      "false_positive_rate": 1.0,
+      "false_positives": [
+        "null_passenger_count_5pct",
+        "negative_fare_amount_5pct",
+        "row_duplication_2x",
+        "clean_control_validation_1",
+        "clean_control_validation_2",
+        "clean_control_validation_3",
+        "clean_control_validation_4"
+      ],
+      "scenario_summary": {
+        "clean_control": {
+          "blocked_case_count": 4,
+          "case_count": 4,
+          "smallest_severity_that_blocked": {
+            "kind": "unmodified"
+          }
+        },
+        "distance_scale": {
+          "blocked_case_count": 2,
+          "case_count": 2,
+          "smallest_severity_that_blocked": {
+            "factor": 2.0,
+            "kind": "whole_partition_factor"
+          }
+        },
+        "dropoff_before_pickup": {
+          "blocked_case_count": 4,
+          "case_count": 4,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 1
+          }
+        },
+        "empty_partition": {
+          "blocked_case_count": 1,
+          "case_count": 1,
+          "smallest_severity_that_blocked": {
+            "kind": "empty_partition",
+            "percent": 100
+          }
+        },
+        "fare_scale": {
+          "blocked_case_count": 2,
+          "case_count": 2,
+          "smallest_severity_that_blocked": {
+            "factor": 1.5,
+            "kind": "whole_partition_factor"
+          }
+        },
+        "invalid_location_id": {
+          "blocked_case_count": 4,
+          "case_count": 4,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 1
+          }
+        },
+        "negative_fare_amount": {
+          "blocked_case_count": 3,
+          "case_count": 3,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 5
+          }
+        },
+        "null_passenger_count": {
+          "blocked_case_count": 3,
+          "case_count": 3,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 5
+          }
+        },
+        "null_payment_type": {
+          "blocked_case_count": 4,
+          "case_count": 4,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 1
+          }
+        },
+        "null_pickup_datetime": {
+          "blocked_case_count": 4,
+          "case_count": 4,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 1
+          }
+        },
+        "pickup_shifted_out_of_month": {
+          "blocked_case_count": 4,
+          "case_count": 4,
+          "smallest_severity_that_blocked": {
+            "kind": "fraction_of_rows",
+            "percent": 1
+          }
+        },
+        "row_duplication": {
+          "blocked_case_count": 1,
+          "case_count": 1,
+          "smallest_severity_that_blocked": {
+            "factor": 2,
+            "kind": "whole_partition_factor"
+          }
+        },
+        "row_loss": {
+          "blocked_case_count": 2,
+          "case_count": 2,
+          "smallest_severity_that_blocked": {
+            "kind": "retained_rows_percent",
+            "percent": 99
+          }
+        },
+        "tip_scale": {
+          "blocked_case_count": 1,
+          "case_count": 1,
+          "smallest_severity_that_blocked": {
+            "factor": 2.0,
+            "kind": "whole_partition_factor"
+          }
+        }
+      },
+      "true_positives": 32
+    }
+  },
+  "v2_adopted_as_default": false,
+  "v2_posthoc_from_first_matrix": true
+}

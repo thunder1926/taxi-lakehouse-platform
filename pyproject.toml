@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nyc-taxi-platform"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["pyarrow==25.0.0", "kafka-python==2.2.15", "boto3==1.40.53"]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["integration: requires live Docker services or external service endpoints"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+exclude = ["spikes", "metastore_db", "results", "logs", "dbt/target", "spark-warehouse"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.ruff.lint.per-file-ignores]
+# Historical evidence scripts use compact statement layout; keeping these narrowly scoped avoids a repo-wide reformat.
+"scripts/phase4_*.py" = ["E401", "E701", "E702", "F401", "F841", "F541"]
+"scripts/phase5_injection_dagster.py" = ["E702", "F841"]
+"scripts/phase5_injection_runner.py" = ["E702", "F401", "F841"]
+"scripts/phase5_distance_diagnosis.py" = ["E702"]
+"scripts/phase5_derive_dq_thresholds.py" = ["E402", "E702", "F401"]
+"scripts/phase5_hash_dq_metrics.py" = ["E702"]
+"scripts/phase5_capture_dq_metrics.py" = ["F401"]
+"scripts/run_phase2_*.py" = ["F401", "F841"]
+"scripts/archive/phase2_reject_repair/correct_reject_reason.py" = ["F401"]
+"scripts/profile_event_dates.py" = ["F401"]
+"scripts/phase5_run_demo_dbt.py" = ["F401"]
+"scripts/check_phase2_checkpoint_persistence.py" = ["F401"]
+"scripts/compare_stream_offsets.py" = ["F401"]
+"scripts/phase5_compare_baseline.py" = ["F401"]
+"scripts/maintain_bronze.py" = ["F401"]
+"scripts/phase1_smoke.py" = ["F401"]
+"scripts/verify_producer_equivalence.py" = ["F401"]
+"scripts/verify_phase4_dim_date_fix.py" = ["F401"]
+# These two result-page helpers use compact row-builder expressions; only inline-statement style checks are ignored.
+"scripts/generate_results.py" = ["E701", "E702"]
+"scripts/verify_results_page.py" = ["E701", "E702"]
+"scripts/download_data.py" = ["F401"]
+"infra/wait_for_dependencies.py" = ["F401"]
+"dagster/definitions.py" = ["F401"]
+"src/spark/bronze_stream.py" = ["F401"]
+"src/producer/cli.py" = ["F401"]
+"tests/test_phase5_injection.py" = ["E402"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

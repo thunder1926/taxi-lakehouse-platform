@@ -1,0 +1,219 @@
+﻿{
+    "status":  "failed",
+    "started_at_utc":  "2026-10-28T15:33:59.4666320Z",
+    "command":  "docker compose --profile transform run --rm dbt build --no-use-colors",
+    "thrift_start_output":  "\n Container de-platform-kafka-1 Running \n Container de-platform-seaweedfs-1 Running \n Container de-platform-spark-thrift-1 Running \n Container de-platform-readiness-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n",
+    "thrift_start_exit_code":  0,
+    "dbt_build_exit_code":  2,
+    "dbt_output_tail":  [
+                            "\u001b[0m15:34:14  [\u001b[31mERROR\u001b[0m]: Encountered an error:",
+                            "invalid literal for int() with base 10: \"{{ envvar(\u0027DBTPORT\u0027, \u002710000\u0027) }}\"",
+                            "\u001b[0m15:34:14  Traceback (most recent call last):",
+                            "  File \"/usr/local/lib/python3.12/site-packages/dbt/cli/requires.py\", line 198, in wrapper",
+                            "    result, success = func(*args, **kwargs)",
+                            "                      ^^^^^^^^^^^^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/dbt/cli/requires.py\", line 97, in wrapper",
+                            "    flags = Flags(ctx)",
+                            "            ^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/dbt/cli/flags.py\", line 276, in __init__",
+                            "    project_flags = read_project_flags(project_dir, profiles_dir)",
+                            "                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/dbt/config/project.py\", line 908, in read_project_flags",
+                            "    profile = read_profile(profiles_dir)",
+                            "              ^^^^^^^^^^^^^^^^^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/dbt/config/profile.py\", line 40, in read_profile",
+                            "    yaml_content = load_yaml_text(contents)",
+                            "                   ^^^^^^^^^^^^^^^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/dbt/clients/yaml_helper.py\", line 61, in load_yaml_text",
+                            "    return yaml.load(contents, loader)",
+                            "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/yaml/__init__.py\", line 81, in load",
+                            "    return loader.get_single_data()",
+                            "           ^^^^^^^^^^^^^^^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/yaml/constructor.py\", line 51, in get_single_data",
+                            "    return self.construct_document(node)",
+                            "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/yaml/constructor.py\", line 60, in construct_document",
+                            "    for dummy in generator:",
+                            "                 ^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/yaml/constructor.py\", line 413, in construct_yaml_map",
+                            "    value = self.construct_mapping(node)",
+                            "            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/yaml/constructor.py\", line 218, in construct_mapping",
+                            "    return super().construct_mapping(node, deep=deep)",
+                            "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/yaml/constructor.py\", line 143, in construct_mapping",
+                            "    value = self.construct_object(value_node, deep=deep)",
+                            "            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/yaml/constructor.py\", line 100, in construct_object",
+                            "    data = constructor(self, node)",
+                            "           ^^^^^^^^^^^^^^^^^^^^^^^",
+                            "  File \"/usr/local/lib/python3.12/site-packages/yaml/constructor.py\", line 263, in construct_yaml_int",
+                            "    return sign*int(value)",
+                            "                ^^^^^^^^^^",
+                            "ValueError: invalid literal for int() with base 10: \"{{ envvar(\u0027DBTPORT\u0027, \u002710000\u0027) }}\"",
+                            "",
+                            "\u001b[0m15:34:14  [\u001b[31mERROR\u001b[0m]: Error uploading artifacts to artifact ingestion API: \u0027Namespace\u0027 object has no attribute \u0027upload_to_artifacts_ingest_api\u0027",
+                            "",
+                            " Container de-platform-catalog-1 Running ",
+                            " Container de-platform-seaweedfs-1 Running ",
+                            " Container de-platform-kafka-1 Running ",
+                            " Container de-platform-readiness-1 Running ",
+                            " Container de-platform-spark-thrift-1 Running ",
+                            " Container de-platform-s3-config-1 Starting ",
+                            " Container de-platform-s3-config-1 Started ",
+                            " Container de-platform-s3-config-1 Waiting ",
+                            " Container de-platform-s3-config-1 Exited ",
+                            " Container de-platform-readiness-1 Waiting ",
+                            " Container de-platform-readiness-1 Healthy ",
+                            " Container de-platform-dbt-run-3f4e9ee04ada Creating ",
+                            " Container de-platform-dbt-run-3f4e9ee04ada Created ",
+                            "",
+                            ""
+                        ],
+    "memory_sampler_state":  "Completed",
+    "memory_samples":  [
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:13.6189046Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "371.7MiB / 3GiB",
+                               "memory_limit":  "12.10%",
+                               "cpu_percent":  "0.26%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:13.6463505Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.36MiB / 512MiB",
+                               "memory_limit":  "7.49%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:13.6463505Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "220.5MiB / 768MiB",
+                               "memory_limit":  "28.72%",
+                               "cpu_percent":  "0.46%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:13.6463505Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "532.6MiB / 1.5GiB",
+                               "memory_limit":  "34.67%",
+                               "cpu_percent":  "0.61%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:13.6478624Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.015GiB / 1.5GiB",
+                               "memory_limit":  "67.69%",
+                               "cpu_percent":  "1.89%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:13.6478624Z",
+                               "container":  "de-platform-dbt-run-3f4e9ee04ada",
+                               "memory_usage":  "42.92MiB / 1GiB",
+                               "memory_limit":  "4.19%",
+                               "cpu_percent":  "96.54%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:17.0215346Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "371.7MiB / 3GiB",
+                               "memory_limit":  "12.10%",
+                               "cpu_percent":  "0.17%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:17.0220670Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.45MiB / 512MiB",
+                               "memory_limit":  "7.51%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:17.0225820Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "220.4MiB / 768MiB",
+                               "memory_limit":  "28.70%",
+                               "cpu_percent":  "2.24%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:17.0225820Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "532.6MiB / 1.5GiB",
+                               "memory_limit":  "34.67%",
+                               "cpu_percent":  "0.47%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:17.0225820Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.015GiB / 1.5GiB",
+                               "memory_limit":  "67.69%",
+                               "cpu_percent":  "1.45%"
+                           }
+                       ],
+    "memory_sampler_errors":  [
+
+                              ],
+    "memory_summary":  {
+                           "sample_count":  11,
+                           "per_container_peaks":  [
+                                                       {
+                                                           "container":  "de-platform-spark-thrift-1",
+                                                           "sample_count":  2,
+                                                           "peak_bytes":  389755699,
+                                                           "peak_usage":  "371.7MiB / 3GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:34:17.0215346Z",
+                                                           "memory_limit_percent_at_peak":  "12.10%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-readiness-1",
+                                                           "sample_count":  2,
+                                                           "peak_bytes":  40317747,
+                                                           "peak_usage":  "38.45MiB / 512MiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:34:17.0220670Z",
+                                                           "memory_limit_percent_at_peak":  "7.51%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-catalog-1",
+                                                           "sample_count":  2,
+                                                           "peak_bytes":  231211008,
+                                                           "peak_usage":  "220.5MiB / 768MiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:34:13.6463505Z",
+                                                           "memory_limit_percent_at_peak":  "28.72%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-seaweedfs-1",
+                                                           "sample_count":  2,
+                                                           "peak_bytes":  558471578,
+                                                           "peak_usage":  "532.6MiB / 1.5GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:34:17.0225820Z",
+                                                           "memory_limit_percent_at_peak":  "34.67%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-kafka-1",
+                                                           "sample_count":  2,
+                                                           "peak_bytes":  1089847951,
+                                                           "peak_usage":  "1.015GiB / 1.5GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:34:17.0225820Z",
+                                                           "memory_limit_percent_at_peak":  "67.69%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-dbt-run-3f4e9ee04ada",
+                                                           "sample_count":  1,
+                                                           "peak_bytes":  45004882,
+                                                           "peak_usage":  "42.92MiB / 1GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:34:13.6478624Z",
+                                                           "memory_limit_percent_at_peak":  "4.19%"
+                                                       }
+                                                   ],
+                           "peak_container":  "de-platform-kafka-1",
+                           "peak_memory_bytes":  1089847951,
+                           "peak_memory_usage":  "1.015GiB / 1.5GiB",
+                           "sampling_errors":  [
+
+                                               ]
+                       },
+    "run_results_missing":  true,
+    "log_path":  "logs/phase3_dbt_build_attempt4.log",
+    "finished_at_utc":  "2026-10-28T15:34:18.1498302Z"
+}

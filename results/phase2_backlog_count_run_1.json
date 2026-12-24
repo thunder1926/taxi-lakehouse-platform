@@ -1,0 +1,327 @@
+{
+  "status": "passed",
+  "table": "phase1.bronze.taxi_trips_raw",
+  "expected_rows": 1000000,
+  "started_at_utc": "2026-10-27T15:24:04.403Z",
+  "observations": [
+    {
+      "at_utc": "2026-10-27T15:24:08.279Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:24:13.317Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:24:18.344Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:24:23.368Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:24:28.399Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:24:33.422Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:24:38.445Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:24:43.475Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:24:48.498Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:24:53.523Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:24:58.552Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:25:03.580Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:25:08.605Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:25:13.630Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:25:18.653Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:25:23.676Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:25:28.705Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:25:33.733Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:25:38.762Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:25:43.797Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:25:48.827Z",
+      "bronze_rows": null,
+      "table_exists": false,
+      "table_error": "[TABLE_OR_VIEW_NOT_FOUND] The table or view `phase1`.`bronze`.`taxi_trips_raw` cannot be found. Verify the spelling and correctness of the schema and catalog.\nIf you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct schema and catalog.\nTo tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.;\n'UnresolvedRelation [phase1, bronze, taxi_trips_raw], [], false\n"
+    },
+    {
+      "at_utc": "2026-10-27T15:25:59.329Z",
+      "bronze_rows": 0,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:26:04.946Z",
+      "bronze_rows": 49999,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:26:10.261Z",
+      "bronze_rows": 99997,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:26:15.528Z",
+      "bronze_rows": 149995,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:26:20.991Z",
+      "bronze_rows": 149995,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:26:26.208Z",
+      "bronze_rows": 199994,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:26:31.538Z",
+      "bronze_rows": 199994,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:26:36.739Z",
+      "bronze_rows": 249992,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:26:42.009Z",
+      "bronze_rows": 299991,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:26:47.199Z",
+      "bronze_rows": 299991,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:26:52.433Z",
+      "bronze_rows": 349989,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:26:57.616Z",
+      "bronze_rows": 349989,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:02.776Z",
+      "bronze_rows": 399988,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:07.951Z",
+      "bronze_rows": 399988,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:13.158Z",
+      "bronze_rows": 449986,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:18.316Z",
+      "bronze_rows": 449986,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:23.513Z",
+      "bronze_rows": 499985,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:28.665Z",
+      "bronze_rows": 499985,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:33.883Z",
+      "bronze_rows": 549983,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:39.034Z",
+      "bronze_rows": 549983,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:44.238Z",
+      "bronze_rows": 599982,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:49.406Z",
+      "bronze_rows": 599982,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:54.546Z",
+      "bronze_rows": 649980,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:27:59.724Z",
+      "bronze_rows": 649980,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:28:04.954Z",
+      "bronze_rows": 699979,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:28:10.176Z",
+      "bronze_rows": 699979,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:28:15.331Z",
+      "bronze_rows": 749977,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:28:20.566Z",
+      "bronze_rows": 749977,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:28:25.800Z",
+      "bronze_rows": 799976,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:28:31.002Z",
+      "bronze_rows": 799976,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:28:36.158Z",
+      "bronze_rows": 849974,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:28:41.382Z",
+      "bronze_rows": 849974,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:28:46.532Z",
+      "bronze_rows": 899973,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:28:51.779Z",
+      "bronze_rows": 949971,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:28:56.952Z",
+      "bronze_rows": 949971,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:29:02.155Z",
+      "bronze_rows": 949971,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:29:07.314Z",
+      "bronze_rows": 999970,
+      "table_exists": true
+    },
+    {
+      "at_utc": "2026-10-27T15:29:12.454Z",
+      "bronze_rows": 1000000,
+      "table_exists": true
+    }
+  ],
+  "count_sample_count": 38,
+  "elapsed_seconds": 308.06375015899994,
+  "finished_at_utc": "2026-10-27T15:29:12.454Z"
+}

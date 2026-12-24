@@ -1,0 +1,202 @@
+{
+  "base_sample_rows": 780000,
+  "case_counts": [
+    {
+      "case_id": "clean_control_validation_1",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "clean_control_validation_2",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "clean_control_validation_3",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "clean_control_validation_4",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "distance_scale_x10",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "distance_scale_x2",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "dropoff_before_pickup_1pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "dropoff_before_pickup_20pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "dropoff_before_pickup_50pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "dropoff_before_pickup_5pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "fare_scale_x1_5",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "fare_scale_x2",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "invalid_location_id_1pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "invalid_location_id_20pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "invalid_location_id_50pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "invalid_location_id_5pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "negative_fare_amount_20pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "negative_fare_amount_50pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "negative_fare_amount_5pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "null_passenger_count_20pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "null_passenger_count_50pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "null_passenger_count_5pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "null_payment_type_1pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "null_payment_type_20pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "null_payment_type_50pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "null_payment_type_5pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "null_pickup_datetime_1pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "null_pickup_datetime_20pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "null_pickup_datetime_50pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "null_pickup_datetime_5pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_1pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_20pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_50pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_5pct",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    },
+    {
+      "case_id": "row_duplication_2x",
+      "distinct_event_ids": 20000,
+      "rows": 40000
+    },
+    {
+      "case_id": "row_loss_keep_50pct",
+      "distinct_event_ids": 10000,
+      "rows": 10000
+    },
+    {
+      "case_id": "row_loss_keep_99pct",
+      "distinct_event_ids": 19800,
+      "rows": 19800
+    },
+    {
+      "case_id": "tip_scale_x2",
+      "distinct_event_ids": 20000,
+      "rows": 20000
+    }
+  ],
+  "namespaces_created": [
+    "demo_bronze"
+  ],
+  "sample_size_per_case": 20000,
+  "seed_count": 39,
+  "status": "passed",
+  "synthetic_bronze_rows": 769800
+}

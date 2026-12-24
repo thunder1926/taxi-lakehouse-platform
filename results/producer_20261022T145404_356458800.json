@@ -1,0 +1,19 @@
+{
+  "status": "superseded_failed_attempt",
+  "rows_sent": 0,
+  "elapsed_seconds": 2.010638400010066,
+  "achieved_rate_rows_per_second": 0.0,
+  "arguments": {
+    "file": "data/raw/yellow_tripdata_2024-01.parquet",
+    "rate": 10.0,
+    "max_rows": 1,
+    "start_row": 0,
+    "end_row": 1,
+    "bootstrap_servers": "localhost:9092",
+    "topic": "taxi.trips.raw"
+  },
+  "error": "NoBrokersAvailable: NoBrokersAvailable",
+  "previous_attempt_status": "failed",
+  "superseded_by": "results/producer_20261022T155055_582766000.json; results/phase1_smoke.json",
+  "current_delivery_status": "verified by later Phase 1 runs"
+}

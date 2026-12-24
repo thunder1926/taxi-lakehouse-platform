@@ -1,0 +1,22 @@
+﻿{
+    "status":  "discarded_partial_attempt",
+    "captured_at_utc":  "2026-10-27T16:10:50.2805922Z",
+    "producer_container_state":  [
+
+                                 ],
+    "topic_end_offsets":  [
+                              {
+                                  "partition":  0,
+                                  "end_offset":  59941
+                              },
+                              {
+                                  "partition":  1,
+                                  "end_offset":  59477
+                              },
+                              {
+                                  "partition":  2,
+                                  "end_offset":  59818
+                              }
+                          ],
+    "reason":  "The first full-month publish was interrupted after a marker probe was accidentally run against the same topic. The topic will be recreated before the clean publish; the ingest stream is stopped, so this topic content has not been written to Bronze."
+}

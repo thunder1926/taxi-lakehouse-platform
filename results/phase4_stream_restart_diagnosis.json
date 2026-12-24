@@ -1,0 +1,400 @@
+{
+  "status": "diagnosed_with_one_restart_event_not_retained",
+  "generated_at_utc": "2026-11-23T15:24:26.259322Z",
+  "container": "de-platform-bronze-stream-1",
+  "inspect": {
+    "container_id": "8fe121a64f9dd94558ddd6a338d7ceff118ca8f2f6c2b716ebc98090fbd3f11d",
+    "created_at_utc": "2026-11-14T08:39:32Z",
+    "restart_policy": "unless-stopped",
+    "restart_count": 26,
+    "started_at_utc": "2026-11-23T15:09:44Z",
+    "exit_code": 0,
+    "oom_killed": false
+  },
+  "docker_events": {
+    "file": "logs/phase4_bronze_stream_events_nov23.jsonl",
+    "retained_die_events": 25,
+    "retained_start_events": 26,
+    "additional_restart_count_not_in_event_file": 1,
+    "restarts": [
+      {
+        "time_utc": "2026-11-23T15:01:50Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:01:49.716065009Z Caused by: java.net.UnknownHostException: catalog: No address associated with hostname"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:02:01Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:01:49.716065009Z Caused by: java.net.UnknownHostException: catalog: No address associated with hostname"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:02:15Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:02:01.654186069Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:02:32Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:02:15.046816939Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:02:54Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:02:32.399963996Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:03:30Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:02:54.512863614Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:04:05Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:03:30.072452544Z Caused by: java.net.UnknownHostException: catalog: No address associated with hostname"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:04:37Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:04:05.033139303Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:05:00Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:04:37.284621357Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:05:21Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:05:00.088430830Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:05:38Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:05:21.501530710Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:05:58Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:05:38.398870758Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:06:16Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:05:58.404781172Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:06:32Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:06:16.085113885Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:06:48Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:06:32.065333834Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:07:04Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:07:03.966946232Z Caused by: java.net.UnknownHostException: catalog: No address associated with hostname"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:07:19Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:07:03.966946232Z Caused by: java.net.UnknownHostException: catalog: No address associated with hostname"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:07:34Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:07:19.095181889Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:07:51Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:07:34.476138319Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:08:07Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:08:06.865121949Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:08:22Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:08:06.865121949Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:08:39Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:08:22.452939329Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:08:54Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:08:53.898475033Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:09:11Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:08:53.898475033Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      },
+      {
+        "time_utc": "2026-11-23T15:09:28Z",
+        "classification": "job_error",
+        "exit_code": 1,
+        "oom_killed": false,
+        "preceding_exception_lines": [
+          "2026-11-23T15:09:27.813831987Z Caused by: java.net.UnknownHostException: catalog: Name or service not known"
+        ]
+      }
+    ],
+    "all_retained_dies_have_preceding_unknown_host_exception": true,
+    "prior_phase4_restart_count": 9,
+    "prior_count_source": "results/phase4_backfill_memory_summary.json, generated 2026-11-15"
+  },
+  "root_cause": "The retained failures are process/job errors: Spark startup exits 1 after the Iceberg REST client throws UnknownHostException for catalog (No address associated with hostname / Name or service not known). Docker restart policy is unless-stopped. OOMKilled is false.",
+  "windows_power": {
+    "provider": "Microsoft-Windows-Power-Troubleshooter",
+    "event_id": 1,
+    "sleep_utc": "2026-11-23T08:33:10.7274381Z",
+    "wake_utc": "2026-11-23T14:57:36.3370068Z",
+    "first_retained_container_start_utc": "2026-11-23T15:01:27Z",
+    "wake_preceded_restart_loop": true,
+    "windows_system_application_docker_service_events_found": 0
+  },
+  "compose_correlation": {
+    "restoration_command_log": "logs/phase4_task_restore.stdout.log",
+    "restoration_completed_local": "2026-11-23 20:40:27",
+    "container_created_at_unchanged": true,
+    "deliberate_container_recreate_evidenced": false,
+    "runner_reset_actions_in_state": 0,
+    "reviewed_logs": [
+      "logs/phase4_task_restore.stdout.log",
+      "logs/phase4_task_restore.stderr.log",
+      "logs/phase4_stack_restore_after_interruption.stdout.log",
+      "logs/phase4_stack_restore_after_interruption.stderr.log"
+    ]
+  },
+  "partition_correlation": {
+    "runner_state": "results/phase4_runner_state.json",
+    "last_backfill_batch_finished_local": "2026-11-15 09:10:24",
+    "restart_during_partition_run": false,
+    "partition_checks_affected": 0,
+    "all_32_run_audit": "results/phase4_backfill_state_audit.json",
+    "full_backfill_batch_utc_windows": [
+      {
+        "end": "2026-11-15T07:56:54.074Z",
+        "batch": 1,
+        "start": "2026-11-15T07:31:33.617Z"
+      },
+      {
+        "end": "2026-11-15T08:22:30Z",
+        "batch": 2,
+        "start": "2026-11-15T07:59:10Z"
+      },
+      {
+        "end": "2026-11-15T08:45:33Z",
+        "batch": 3,
+        "start": "2026-11-15T08:22:31Z"
+      },
+      {
+        "end": "2026-11-15T09:10:24Z",
+        "batch": 4,
+        "start": "2026-11-15T08:45:35Z"
+      }
+    ],
+    "full_backfill_failure_log_lines_during_batches": 0,
+    "all_partition_checks_passed": true
+  },
+  "limitations": [
+    "Docker event retention has 25 die/start cycles while inspect reports RestartCount 26; the extra restart timestamp and log evidence are unavailable in retained events.",
+    "Docker Desktop engine lifecycle logs for Nov 23 were not captured in the repository; Windows System Power-Troubleshooter records wake, not Docker Engine start/stop.",
+    "No matching retained partition run overlaps the Nov 23 restart interval."
+  ],
+  "docker_logs": "logs/phase4_bronze_stream_timestamps.log",
+  "restart_count_snapshots": [
+    {
+      "container_id": "04d4fa6cfec6d2f14c3260d879e30e35032d1cc260d05832cd7b8ea44ad6ba47",
+      "date_utc": "2026-10-27T15:49:50Z",
+      "source": "results/phase2_container_exit_state.json",
+      "restart_count": 0
+    },
+    {
+      "container_id": "8fe121a64f9d",
+      "date_utc": "2026-11-16T21:30:39",
+      "source": "results/phase4_backfill_memory_summary.json",
+      "restart_count": 9
+    },
+    {
+      "container_id": "8fe121a64f9d94558ddd6a338d7ceff118ca8f2f6c2b716ebc98090fbd3f11d",
+      "date_utc": "2026-11-23",
+      "source": "docker inspect de-platform-bronze-stream-1",
+      "restart_count": 26
+    }
+  ],
+  "log_error_periods": [
+    {
+      "last": "2026-11-14T15:34:54.202931095Z",
+      "first": "2026-11-14T15:25:08.431071543Z",
+      "date_utc": "2026-11-14",
+      "unknown_host_exception_lines": 50
+    },
+    {
+      "episodes": [
+        {
+          "lines": 11,
+          "first": "2026-11-15T06:53:45.771922506Z",
+          "last": "2026-11-15T06:55:28.116502092Z"
+        },
+        {
+          "lines": 10,
+          "first": "2026-11-15T15:01:21.012860046Z",
+          "last": "2026-11-15T15:02:53.225923727Z"
+        }
+      ],
+      "date_utc": "2026-11-15",
+      "unknown_host_exception_lines": 21
+    },
+    {
+      "last": "2026-11-16T15:02:44.292060606Z",
+      "first": "2026-11-16T15:01:31.085750342Z",
+      "date_utc": "2026-11-16",
+      "unknown_host_exception_lines": 8
+    },
+    {
+      "last": "2026-11-23T15:09:43.757959770Z",
+      "first": "2026-11-23T15:01:49.716065009Z",
+      "date_utc": "2026-11-23",
+      "unknown_host_exception_lines": 26
+    }
+  ],
+  "historical_event_history_limitation": "The Phase 2b container was a different container ID from the Phase 4 container. Docker event history for Nov 14-16 was unavailable; timestamped stream logs record UnknownHostException episodes but cannot map each historical exception to a container restart. The full-backfill batch windows do not overlap recorded UnknownHostException periods.",
+  "wake_correlations": [
+    {
+      "seconds_after_wake": 49,
+      "first_unknown_host_utc": "2026-11-14T15:25:08.431Z",
+      "wake_utc": "2026-11-14T15:24:19.511Z"
+    },
+    {
+      "seconds_after_wake": 130,
+      "first_unknown_host_utc": "2026-11-15T06:53:45.772Z",
+      "wake_utc": "2026-11-15T06:51:35.348Z"
+    },
+    {
+      "seconds_after_wake": 117,
+      "first_unknown_host_utc": "2026-11-15T15:01:21.013Z",
+      "wake_utc": "2026-11-15T14:59:24.354Z"
+    },
+    {
+      "seconds_after_wake": 203,
+      "first_unknown_host_utc": "2026-11-16T15:01:31.086Z",
+      "wake_utc": "2026-11-16T14:58:08.358Z"
+    },
+    {
+      "seconds_after_wake": 253,
+      "first_unknown_host_utc": "2026-11-23T15:01:49.716Z",
+      "wake_utc": "2026-11-23T14:57:36.337Z"
+    }
+  ],
+  "windows_docker_engine_event_check": {
+    "captured": "logs/phase4_windows_engine_events_nov14_16.json",
+    "system_docker_event_count": 0,
+    "date_window_utc": "2026-11-14 to 2026-11-17",
+    "application_docker_event_count": 0
+  }
+}

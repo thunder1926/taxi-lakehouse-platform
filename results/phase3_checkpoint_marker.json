@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "event_id": "3d7a712000f827b1da69d2617687f2993a8c0f932560cd9bd350d335b17f451e",
+  "source_row": 100001,
+  "initial_check": {
+    "status": "failed",
+    "exact_error": "Expected bronze_match_count=1; observed bronze_match_count=2.",
+    "observed": 2,
+    "expected": 1
+  },
+  "marker_kafka_coordinate": {
+    "partition": 0,
+    "offset": 333860
+  },
+  "event_id_total_rows": 2,
+  "marker_coordinate_rows": 1
+}

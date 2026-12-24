@@ -1,0 +1,15 @@
+{
+  "status": "not_required",
+  "installed_versions": {
+    "dbt-duckdb": "1.11.0",
+    "duckdb": "1.5.6"
+  },
+  "target": "bronze Iceberg table through REST catalog and SeaweedFS",
+  "read_test": "not_run because the A option, dbt-spark, passed",
+  "write_test": "not_run because the A option, dbt-spark, passed",
+  "dependency": "A catalog-backed bronze Iceberg table must first exist and Docker Engine must be available.",
+  "error": "Client:\n Version:           29.6.2\n API version:       1.55\n Go version:        go1.26.5\n Git commit:        dfc4efb\n Built:             Thu Jul 16 16:14:59 2026\n OS/Arch:           windows/amd64\n Context:           desktop-linux\nfailed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.",
+  "decision": "A",
+  "reason": "The Phase 0 probe SQL passed against Iceberg via dbt-spark when configured as an Iceberg table; TASK2 requires the DuckDB fallback only when dbt-spark cannot be made to work. The default dbt view materialization is unsupported by the v2 REST catalog.",
+  "previous_blocked_error": "Superseded: earlier attempt was blocked by missing Docker Engine pipe."
+}

@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: "{{ var('bronze_source_schema', 'bronze') }}"
+    tables:
+      - name: taxi_trips_raw
+        description: Append-only raw TLC events with Kafka coordinates and ingestion metadata.

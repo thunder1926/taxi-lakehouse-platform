@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "timestamp_utc": "2026-11-14T08:39:08.978306+00:00",
+  "action": "DROP TABLE IF EXISTS ... PURGE for explicitly requested Phase 4 clean backfill",
+  "tables_reset": [
+    "phase1.bronze.taxi_trips_raw",
+    "phase1.bronze.taxi_trips_rejects",
+    "phase1.staging.stg_trips",
+    "phase1.staging.trip_quality_rules",
+    "phase1.silver.silver_trips",
+    "phase1.silver.silver_trips_quarantine",
+    "phase1.gold.fact_trips",
+    "phase1.gold.dim_date",
+    "phase1.gold.dim_payment_type",
+    "phase1.gold.dim_rate_code",
+    "phase1.gold.dim_zone",
+    "phase1.gold.mart_daily_revenue_by_borough",
+    "phase1.gold.mart_hourly_demand_by_zone",
+    "phase1.gold.mart_top_pickup_zones_daily",
+    "phase1.default.payment_type",
+    "phase1.default.rate_code",
+    "phase1.default.taxi_zone_lookup"
+  ]
+}

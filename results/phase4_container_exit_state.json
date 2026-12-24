@@ -1,0 +1,151 @@
+{
+  "captured_at_utc": "2026-11-08T07:22:06.794396+00:00",
+  "inspected_container_count": 13,
+  "all_oom_killed_false": true,
+  "all_restart_count_zero": true,
+  "containers": [
+    {
+      "id": "ae5e5fe04f2a5fc673b3515213b4665d3e4f0c98aacfc3b647419e4c2ebdd2cf",
+      "name": "de-platform-bronze-stream-1",
+      "image": "phase1-spark:3.5.6-pyspark3.5.6",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 143,
+      "started_at": "2026-11-07T08:25:42.178933562Z",
+      "finished_at": "2026-11-07T08:30:20.313869534Z"
+    },
+    {
+      "id": "cc69ef8f0834552d567b0c53eb6f7fee19ae9bbd23b92d591d8ed99820d98217",
+      "name": "de-platform-checkpoint-init-1",
+      "image": "phase1-spark:3.5.6-pyspark3.5.6",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 0,
+      "started_at": "2026-11-07T08:25:41.169501458Z",
+      "finished_at": "2026-11-07T08:25:41.291335618Z"
+    },
+    {
+      "id": "51288f93ca8e2b091ee6a7947972c94cbd5aaa3797cc1421a03475d5d89d93ee",
+      "name": "de-platform-spark-thrift-1",
+      "image": "phase1-spark:3.5.6-pyspark3.5.6",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 0,
+      "started_at": "2026-11-08T07:21:44.468128291Z",
+      "finished_at": "2026-11-08T07:17:53.691200185Z"
+    },
+    {
+      "id": "13b1478fb735ef2f77fff589d1c9e96b1dae44eaad773375d53008b07b5f6f23",
+      "name": "de-platform-init-1",
+      "image": "de-platform-init",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 0,
+      "started_at": "2026-11-08T07:21:34.188713625Z",
+      "finished_at": "2026-11-08T07:21:35.036388581Z"
+    },
+    {
+      "id": "d649468a127ba1119bde8c6f94d5ebd825da22e971d39ceced2b052a32a45471",
+      "name": "de-platform-readiness-1",
+      "image": "de-platform-readiness",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 0,
+      "started_at": "2026-11-08T07:21:09.012650249Z",
+      "finished_at": "2026-11-08T07:17:53.687288353Z"
+    },
+    {
+      "id": "91410601c4428cc7b6a5da447af7cd8b199fb46c5b812edbb4f67fcef49dfe41",
+      "name": "de-platform-catalog-1",
+      "image": "apache/iceberg-rest-fixture:1.9.2",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 0,
+      "started_at": "2026-11-08T07:21:08.807285251Z",
+      "finished_at": "2026-11-08T07:17:53.678008876Z"
+    },
+    {
+      "id": "5b40bd05c41d1a8e489624107ebb1f8cf63e4a9fe0900c06b35c455d36a83a14",
+      "name": "de-platform-seaweedfs-1",
+      "image": "chrislusf/seaweedfs:4.48",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 0,
+      "started_at": "2026-11-08T07:21:08.594292315Z",
+      "finished_at": "2026-11-08T07:17:53.678054016Z"
+    },
+    {
+      "id": "b173987ee5315b95301c15141960583ffaa14ec2c723d204f9226f64ed4944a4",
+      "name": "de-platform-kafka-1",
+      "image": "apache/kafka:4.1.0",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 0,
+      "started_at": "2026-11-08T07:21:08.231180359Z",
+      "finished_at": "2026-11-08T07:17:53.678066409Z"
+    },
+    {
+      "id": "7a1f0b40e7c19e57988ca851e658632237e07630c730a141d0f5afa1a7b6273a",
+      "name": "de-platform-s3-config-1",
+      "image": "de-platform-s3-config",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 0,
+      "started_at": "2026-11-08T07:21:43.294076783Z",
+      "finished_at": "2026-11-08T07:21:43.547022176Z"
+    },
+    {
+      "id": "7eb051edc127aa81d11ac27e19d947bd245bb488c64a3557370b70f26c668f1f",
+      "name": "spikes-spark-1",
+      "image": "phase0-spark:3.5.6-pyspark3.5.6",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 137,
+      "started_at": "2026-10-20T08:16:51.075342738Z",
+      "finished_at": "2026-10-20T08:29:38.437352134Z"
+    },
+    {
+      "id": "8bf4fe359c3768934658a0ebd631788da3b3fea54c6b88ae96f87745c2fdb17a",
+      "name": "spikes-catalog-1",
+      "image": "apache/iceberg-rest-fixture:1.9.2",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 143,
+      "started_at": "2026-10-20T08:16:50.691306937Z",
+      "finished_at": "2026-10-20T08:29:37.745617597Z"
+    },
+    {
+      "id": "fc7de1fb7956b2320b0a804f122a48d09fe1359da59fc0760451b049537c6513",
+      "name": "spikes-kafka-1",
+      "image": "apache/kafka:4.1.0",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 143,
+      "started_at": "2026-10-20T08:16:50.291832697Z",
+      "finished_at": "2026-10-20T08:29:38.381806577Z"
+    },
+    {
+      "id": "d5e815a650ddab170c4d847f859414d92b981ba5acca0b0c26266f1ec2c13603",
+      "name": "spikes-seaweedfs-1",
+      "image": "chrislusf/seaweedfs:4.48",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0,
+      "exit_code": 137,
+      "started_at": "2026-10-20T08:16:50.294958488Z",
+      "finished_at": "2026-10-20T08:29:38.50395802Z"
+    }
+  ]
+}

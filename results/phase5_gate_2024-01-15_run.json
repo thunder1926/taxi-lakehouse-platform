@@ -1,0 +1,234 @@
+{
+  "asset_check_evaluations": [
+    {
+      "metadata": {
+        "Execution Duration": 0.279197,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.not_null_trip_quality_rules_event_id.f14e0f45dd"
+      },
+      "name": "not_null_trip_quality_rules_event_id",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.653074,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.unique_trip_quality_rules_event_id.f422948a0b"
+      },
+      "name": "unique_trip_quality_rules_event_id",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.371188,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.not_null_stg_trips_event_id.91ef93c564"
+      },
+      "name": "not_null_stg_trips_event_id",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.527181,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.unique_stg_trips_event_id.e180dba690"
+      },
+      "name": "unique_stg_trips_event_id",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.436023,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.not_null_silver_trips_event_id.d57df63dbc"
+      },
+      "name": "not_null_silver_trips_event_id",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 6.856263,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.unique_silver_trips_event_id.d56b577fcb"
+      },
+      "name": "unique_silver_trips_event_id",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.392338,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.not_null_silver_trips_quarantine_event_id.a47e9ba876"
+      },
+      "name": "not_null_silver_trips_quarantine_event_id",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.837589,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.unique_silver_trips_quarantine_event_id.2166a2e9f2"
+      },
+      "name": "unique_silver_trips_quarantine_event_id",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.550589,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.dq_partition_metrics_invariants"
+      },
+      "name": "dq_partition_metrics_invariants",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.249082,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.not_null_dq_partition_metrics_bronze_distinct_event_ids.305b31bfe7"
+      },
+      "name": "not_null_dq_partition_metrics_bronze_distinct_event_ids",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.282487,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.not_null_dq_partition_metrics_classified_rows.973d9f9447"
+      },
+      "name": "not_null_dq_partition_metrics_classified_rows",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.349148,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.not_null_dq_partition_metrics_partition_key.6fbe892c6b"
+      },
+      "name": "not_null_dq_partition_metrics_partition_key",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.354063,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.not_null_dq_partition_metrics_quarantine_rate.484d57ef0a"
+      },
+      "name": "not_null_dq_partition_metrics_quarantine_rate",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.284511,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.not_null_dq_partition_metrics_quarantine_rows.bb2348a3f3"
+      },
+      "name": "not_null_dq_partition_metrics_quarantine_rows",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.272339,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.not_null_dq_partition_metrics_silver_rows.3f7349150e"
+      },
+      "name": "not_null_dq_partition_metrics_silver_rows",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "Execution Duration": 0.666139,
+        "dagster_dbt/failed_row_count": 0,
+        "invocation_id": "1cf31748-bfea-4baf-9d00-5979a1da5d1b",
+        "status": "pass",
+        "unique_id": "test.phase3_taxi.unique_dq_partition_metrics_partition_key.a805218aff"
+      },
+      "name": "unique_dq_partition_metrics_partition_key",
+      "passed": true,
+      "severity": "ERROR"
+    },
+    {
+      "metadata": {
+        "bronze_distinct_event_ids": 77033,
+        "expected_count": 77033,
+        "match": true,
+        "partition_key": "2024-01-15",
+        "quarantine_rows": 1,
+        "silver_plus_quarantine": 77033,
+        "silver_rows": 77032
+      },
+      "name": "partition_reconciliation_check",
+      "passed": true,
+      "severity": "ERROR"
+    }
+  ],
+  "captured_at_utc": "2026-11-25T16:04:10.113306+00:00",
+  "end_time": 1795622233.97207,
+  "run_id": "25483cd5-343b-46d3-bc8b-d7acfd19bcd1",
+  "start_time": 1795622132.592686,
+  "status": "FAILURE",
+  "step_stats": [
+    {
+      "status": "SUCCESS",
+      "stepKey": "dbt_silver_stage_assets"
+    },
+    {
+      "status": "SUCCESS",
+      "stepKey": "silver__silver_trips_partition_reconciliation_check"
+    },
+    {
+      "status": "FAILURE",
+      "stepKey": "staging__dq_partition_metrics_dq_gate"
+    }
+  ],
+  "tags": {
+    "dagster/code_location": "taxi_pipeline",
+    "dagster/failure_reason": "STEP_FAILURE",
+    "dagster/partition": "2024-01-15"
+  }
+}

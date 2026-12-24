@@ -1,0 +1,436 @@
+{
+  "status": "preregistered",
+  "expectation_rule_revision": "held_out_revised_after_v1",
+  "pre_registered_before_matrix_run": true,
+  "revision_note": "Expectation rule revised after reviewing the first matrix. Hard-rule scenarios block at 1% or more because corresponding good-data baseline counts are zero; flag-only null passenger and negative fare block at 20% or more; fare/distance factors >=1.5, tip factor >=2, row loss >=1%, and empty partition block. Clean controls and duplication do not block.",
+  "source_day": "2024-01-08",
+  "sample_size_per_case": 20000,
+  "case_count": 39,
+  "cases": [
+    {
+      "case_id": "null_passenger_count_5pct",
+      "scenario": "null_passenger_count",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "seed": 2026112901,
+      "sample_size": 20000,
+      "should_block": false
+    },
+    {
+      "case_id": "null_passenger_count_20pct",
+      "scenario": "null_passenger_count",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "seed": 2026112902,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "null_passenger_count_50pct",
+      "scenario": "null_passenger_count",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "seed": 2026112903,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "negative_fare_amount_5pct",
+      "scenario": "negative_fare_amount",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "seed": 2026112904,
+      "sample_size": 20000,
+      "should_block": false
+    },
+    {
+      "case_id": "negative_fare_amount_20pct",
+      "scenario": "negative_fare_amount",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "seed": 2026112905,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "negative_fare_amount_50pct",
+      "scenario": "negative_fare_amount",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "seed": 2026112906,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "dropoff_before_pickup_1pct",
+      "scenario": "dropoff_before_pickup",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "seed": 2026112907,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "dropoff_before_pickup_5pct",
+      "scenario": "dropoff_before_pickup",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "seed": 2026112908,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "dropoff_before_pickup_20pct",
+      "scenario": "dropoff_before_pickup",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "seed": 2026112909,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "dropoff_before_pickup_50pct",
+      "scenario": "dropoff_before_pickup",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "seed": 2026112910,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "invalid_location_id_1pct",
+      "scenario": "invalid_location_id",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "seed": 2026112911,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "invalid_location_id_5pct",
+      "scenario": "invalid_location_id",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "seed": 2026112912,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "invalid_location_id_20pct",
+      "scenario": "invalid_location_id",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "seed": 2026112913,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "invalid_location_id_50pct",
+      "scenario": "invalid_location_id",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "seed": 2026112914,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_1pct",
+      "scenario": "pickup_shifted_out_of_month",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "seed": 2026112915,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_5pct",
+      "scenario": "pickup_shifted_out_of_month",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "seed": 2026112916,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_20pct",
+      "scenario": "pickup_shifted_out_of_month",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "seed": 2026112917,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "pickup_shifted_out_of_month_50pct",
+      "scenario": "pickup_shifted_out_of_month",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "seed": 2026112918,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "null_pickup_datetime_1pct",
+      "scenario": "null_pickup_datetime",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "seed": 2026112919,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "null_pickup_datetime_5pct",
+      "scenario": "null_pickup_datetime",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "seed": 2026112920,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "null_pickup_datetime_20pct",
+      "scenario": "null_pickup_datetime",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "seed": 2026112921,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "null_pickup_datetime_50pct",
+      "scenario": "null_pickup_datetime",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "seed": 2026112922,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "null_payment_type_1pct",
+      "scenario": "null_payment_type",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "seed": 2026112923,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "null_payment_type_5pct",
+      "scenario": "null_payment_type",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "seed": 2026112924,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "null_payment_type_20pct",
+      "scenario": "null_payment_type",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "seed": 2026112925,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "null_payment_type_50pct",
+      "scenario": "null_payment_type",
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "seed": 2026112926,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "fare_scale_x1_5",
+      "scenario": "fare_scale",
+      "severity": {
+        "kind": "whole_partition_factor",
+        "factor": 1.5
+      },
+      "seed": 2026112927,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "fare_scale_x2",
+      "scenario": "fare_scale",
+      "severity": {
+        "kind": "whole_partition_factor",
+        "factor": 2.0
+      },
+      "seed": 2026112928,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "distance_scale_x2",
+      "scenario": "distance_scale",
+      "severity": {
+        "kind": "whole_partition_factor",
+        "factor": 2.0
+      },
+      "seed": 2026112929,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "distance_scale_x10",
+      "scenario": "distance_scale",
+      "severity": {
+        "kind": "whole_partition_factor",
+        "factor": 10.0
+      },
+      "seed": 2026112930,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "tip_scale_x2",
+      "scenario": "tip_scale",
+      "severity": {
+        "kind": "whole_partition_factor",
+        "factor": 2.0
+      },
+      "seed": 2026112931,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "row_loss_keep_99pct",
+      "scenario": "row_loss",
+      "severity": {
+        "kind": "retained_rows_percent",
+        "percent": 99
+      },
+      "seed": 2026112932,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "row_loss_keep_50pct",
+      "scenario": "row_loss",
+      "severity": {
+        "kind": "retained_rows_percent",
+        "percent": 50
+      },
+      "seed": 2026112933,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "empty_partition",
+      "scenario": "empty_partition",
+      "severity": {
+        "kind": "empty_partition",
+        "percent": 100
+      },
+      "seed": 2026112934,
+      "sample_size": 20000,
+      "should_block": true
+    },
+    {
+      "case_id": "row_duplication_2x",
+      "scenario": "row_duplication",
+      "severity": {
+        "kind": "whole_partition_factor",
+        "factor": 2
+      },
+      "seed": 2026112935,
+      "sample_size": 20000,
+      "should_block": false
+    },
+    {
+      "case_id": "clean_control_validation_1",
+      "scenario": "clean_control",
+      "severity": {
+        "kind": "unmodified"
+      },
+      "seed": 2026112936,
+      "sample_size": 20000,
+      "should_block": false
+    },
+    {
+      "case_id": "clean_control_validation_2",
+      "scenario": "clean_control",
+      "severity": {
+        "kind": "unmodified"
+      },
+      "seed": 2026112937,
+      "sample_size": 20000,
+      "should_block": false
+    },
+    {
+      "case_id": "clean_control_validation_3",
+      "scenario": "clean_control",
+      "severity": {
+        "kind": "unmodified"
+      },
+      "seed": 2026112938,
+      "sample_size": 20000,
+      "should_block": false
+    },
+    {
+      "case_id": "clean_control_validation_4",
+      "scenario": "clean_control",
+      "severity": {
+        "kind": "unmodified"
+      },
+      "seed": 2026112939,
+      "sample_size": 20000,
+      "should_block": false
+    }
+  ]
+}

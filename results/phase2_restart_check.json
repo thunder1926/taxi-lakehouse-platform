@@ -1,0 +1,1606 @@
+{
+  "status": "failed",
+  "checkpoint_location": "named Docker volume de-platform_bronze-checkpoints:/checkpoints",
+  "base_rows": 200000,
+  "expected_rejects": 4,
+  "replay_rows_each": 100000,
+  "checks": [
+    {
+      "kind": "graceful",
+      "producer_command": [
+        "docker",
+        "compose",
+        "--profile",
+        "tools",
+        "run",
+        "--rm",
+        "producer",
+        "--file",
+        "/data/yellow_tripdata_2024-01.parquet",
+        "--rate",
+        "5000",
+        "--max-rows",
+        "100000",
+        "--start-row",
+        "0",
+        "--end-row",
+        "100000",
+        "--bootstrap-servers",
+        "kafka:29092",
+        "--topic",
+        "taxi.trips.raw"
+      ],
+      "initial_offsets": {
+        "1": 66237,
+        "0": 67229,
+        "2": 66538
+      },
+      "offset_increase_before_stop": true,
+      "stop_command": "docker stop --time 20 de-platform-bronze-stream-1",
+      "stop_exit_code": 0,
+      "stop_stdout": "Flag --time has been deprecated, use --timeout instead\nde-platform-bronze-stream-1",
+      "stop_stderr": "",
+      "restart_command": "docker start de-platform-bronze-stream-1",
+      "restart_exit_code": 0,
+      "restart_stdout": "de-platform-bronze-stream-1",
+      "restart_stderr": "",
+      "producer_stderr": " Container de-platform-readiness-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-seaweedfs-1 Running \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n Container de-platform-producer-run-14b4b7ead9c2 Creating \n Container de-platform-producer-run-14b4b7ead9c2 Created \n",
+      "producer": {
+        "status": "sent",
+        "rows_sent": 100000,
+        "elapsed_seconds": 61.43791285499992,
+        "achieved_rate_rows_per_second": 1627.6594590055613,
+        "arguments": {
+          "file": "/data/yellow_tripdata_2024-01.parquet",
+          "rate": 5000.0,
+          "max_rows": 100000,
+          "start_row": 0,
+          "end_row": 100000,
+          "bootstrap_servers": "kafka:29092",
+          "topic": "taxi.trips.raw"
+        },
+        "result_file": "results/producer_20261025T163936_550082831.json"
+      },
+      "caught_up": {
+        "status": "passed",
+        "observations": [
+          {
+            "at_unix": 1792946377.1983163,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 74836,
+              "1": 74522,
+              "0": 75639
+            },
+            "lag_by_partition": {
+              "1": 24833,
+              "0": 25203,
+              "2": 24971
+            }
+          },
+          {
+            "at_unix": 1792946382.3150897,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 76500,
+              "1": 76177,
+              "0": 77319
+            },
+            "lag_by_partition": {
+              "1": 23178,
+              "0": 23523,
+              "2": 23307
+            }
+          },
+          {
+            "at_unix": 1792946387.4554052,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 76500,
+              "1": 76177,
+              "0": 77319
+            },
+            "lag_by_partition": {
+              "1": 23178,
+              "0": 23523,
+              "2": 23307
+            }
+          },
+          {
+            "at_unix": 1792946392.5665953,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 78164,
+              "1": 77832,
+              "0": 78999
+            },
+            "lag_by_partition": {
+              "1": 21523,
+              "0": 21843,
+              "2": 21643
+            }
+          },
+          {
+            "at_unix": 1792946397.6767797,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 78164,
+              "1": 77832,
+              "0": 78999
+            },
+            "lag_by_partition": {
+              "1": 21523,
+              "0": 21843,
+              "2": 21643
+            }
+          },
+          {
+            "at_unix": 1792946402.7886112,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 79828,
+              "1": 79487,
+              "0": 80678
+            },
+            "lag_by_partition": {
+              "1": 19868,
+              "0": 20164,
+              "2": 19979
+            }
+          },
+          {
+            "at_unix": 1792946407.9003515,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 79828,
+              "1": 79487,
+              "0": 80678
+            },
+            "lag_by_partition": {
+              "1": 19868,
+              "0": 20164,
+              "2": 19979
+            }
+          },
+          {
+            "at_unix": 1792946413.0110333,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 81492,
+              "1": 81142,
+              "0": 82358
+            },
+            "lag_by_partition": {
+              "1": 18213,
+              "0": 18484,
+              "2": 18315
+            }
+          },
+          {
+            "at_unix": 1792946418.1257322,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 81492,
+              "1": 81142,
+              "0": 82358
+            },
+            "lag_by_partition": {
+              "1": 18213,
+              "0": 18484,
+              "2": 18315
+            }
+          },
+          {
+            "at_unix": 1792946423.2638166,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 83156,
+              "1": 82797,
+              "0": 84037
+            },
+            "lag_by_partition": {
+              "1": 16558,
+              "0": 16805,
+              "2": 16651
+            }
+          },
+          {
+            "at_unix": 1792946428.3778763,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 83156,
+              "1": 82797,
+              "0": 84037
+            },
+            "lag_by_partition": {
+              "1": 16558,
+              "0": 16805,
+              "2": 16651
+            }
+          },
+          {
+            "at_unix": 1792946433.5092196,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 84820,
+              "1": 84452,
+              "0": 85717
+            },
+            "lag_by_partition": {
+              "1": 14903,
+              "0": 15125,
+              "2": 14987
+            }
+          },
+          {
+            "at_unix": 1792946438.6254108,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 84820,
+              "1": 84452,
+              "0": 85717
+            },
+            "lag_by_partition": {
+              "1": 14903,
+              "0": 15125,
+              "2": 14987
+            }
+          },
+          {
+            "at_unix": 1792946443.7408202,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 86484,
+              "1": 86107,
+              "0": 87396
+            },
+            "lag_by_partition": {
+              "1": 13248,
+              "0": 13446,
+              "2": 13323
+            }
+          },
+          {
+            "at_unix": 1792946448.8568673,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 86484,
+              "1": 86107,
+              "0": 87396
+            },
+            "lag_by_partition": {
+              "1": 13248,
+              "0": 13446,
+              "2": 13323
+            }
+          },
+          {
+            "at_unix": 1792946453.968701,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 88148,
+              "1": 87762,
+              "0": 89076
+            },
+            "lag_by_partition": {
+              "1": 11593,
+              "0": 11766,
+              "2": 11659
+            }
+          },
+          {
+            "at_unix": 1792946459.0995188,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 88148,
+              "1": 87762,
+              "0": 89076
+            },
+            "lag_by_partition": {
+              "1": 11593,
+              "0": 11766,
+              "2": 11659
+            }
+          },
+          {
+            "at_unix": 1792946464.2136235,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 89812,
+              "1": 89417,
+              "0": 90755
+            },
+            "lag_by_partition": {
+              "1": 9938,
+              "0": 10087,
+              "2": 9995
+            }
+          },
+          {
+            "at_unix": 1792946469.3287497,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 89812,
+              "1": 89417,
+              "0": 90755
+            },
+            "lag_by_partition": {
+              "1": 9938,
+              "0": 10087,
+              "2": 9995
+            }
+          },
+          {
+            "at_unix": 1792946474.44544,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 91476,
+              "1": 91072,
+              "0": 92435
+            },
+            "lag_by_partition": {
+              "1": 8283,
+              "0": 8407,
+              "2": 8331
+            }
+          },
+          {
+            "at_unix": 1792946479.5652406,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 91476,
+              "1": 91072,
+              "0": 92435
+            },
+            "lag_by_partition": {
+              "1": 8283,
+              "0": 8407,
+              "2": 8331
+            }
+          },
+          {
+            "at_unix": 1792946484.6763597,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 93140,
+              "1": 92727,
+              "0": 94114
+            },
+            "lag_by_partition": {
+              "1": 6628,
+              "0": 6728,
+              "2": 6667
+            }
+          },
+          {
+            "at_unix": 1792946489.7916496,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 93140,
+              "1": 92727,
+              "0": 94114
+            },
+            "lag_by_partition": {
+              "1": 6628,
+              "0": 6728,
+              "2": 6667
+            }
+          },
+          {
+            "at_unix": 1792946494.9021828,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 94804,
+              "1": 94382,
+              "0": 95794
+            },
+            "lag_by_partition": {
+              "1": 4973,
+              "0": 5048,
+              "2": 5003
+            }
+          },
+          {
+            "at_unix": 1792946500.017411,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 94804,
+              "1": 94382,
+              "0": 95794
+            },
+            "lag_by_partition": {
+              "1": 4973,
+              "0": 5048,
+              "2": 5003
+            }
+          },
+          {
+            "at_unix": 1792946505.1386485,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 96469,
+              "1": 96037,
+              "0": 97473
+            },
+            "lag_by_partition": {
+              "1": 3318,
+              "0": 3369,
+              "2": 3338
+            }
+          },
+          {
+            "at_unix": 1792946510.2500217,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 96469,
+              "1": 96037,
+              "0": 97473
+            },
+            "lag_by_partition": {
+              "1": 3318,
+              "0": 3369,
+              "2": 3338
+            }
+          },
+          {
+            "at_unix": 1792946515.3693993,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 98133,
+              "1": 97691,
+              "0": 99153
+            },
+            "lag_by_partition": {
+              "1": 1664,
+              "0": 1689,
+              "2": 1674
+            }
+          },
+          {
+            "at_unix": 1792946520.4845035,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 98133,
+              "1": 97691,
+              "0": 99153
+            },
+            "lag_by_partition": {
+              "1": 1664,
+              "0": 1689,
+              "2": 1674
+            }
+          },
+          {
+            "at_unix": 1792946525.6008048,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 99798,
+              "1": 99346,
+              "0": 100832
+            },
+            "lag_by_partition": {
+              "1": 9,
+              "0": 10,
+              "2": 9
+            }
+          },
+          {
+            "at_unix": 1792946530.7145731,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 99798,
+              "1": 99346,
+              "0": 100832
+            },
+            "lag_by_partition": {
+              "1": 9,
+              "0": 10,
+              "2": 9
+            }
+          },
+          {
+            "at_unix": 1792946535.8253286,
+            "end_offsets": {
+              "1": 99355,
+              "0": 100842,
+              "2": 99807
+            },
+            "processed_offsets": {
+              "2": 99807,
+              "1": 99355,
+              "0": 100842
+            },
+            "lag_by_partition": {
+              "1": 0,
+              "0": 0,
+              "2": 0
+            }
+          }
+        ]
+      },
+      "verification_exit_code": 0,
+      "invariant_result": {
+        "stage": "restart_graceful",
+        "status": "passed",
+        "checks": {
+          "bronze_row_count": {
+            "status": "passed",
+            "observed": 300000,
+            "expected": 300000
+          },
+          "distinct_kafka_coordinates": {
+            "status": "passed",
+            "observed": 300000,
+            "bronze_rows": 300000
+          },
+          "no_offset_gaps_per_partition": {
+            "status": "passed",
+            "coordinate_rows_across_bronze_and_rejects": 300004,
+            "distinct_coordinates_across_bronze_and_rejects": 300004,
+            "all_coordinates_unique": true,
+            "partitions": [
+              {
+                "kafka_partition": 1,
+                "offset_count": 99355,
+                "min_offset": 0,
+                "max_offset": 99354
+              },
+              {
+                "kafka_partition": 2,
+                "offset_count": 99807,
+                "min_offset": 0,
+                "max_offset": 99806
+              },
+              {
+                "kafka_partition": 0,
+                "offset_count": 100842,
+                "min_offset": 0,
+                "max_offset": 100841
+              }
+            ]
+          },
+          "distinct_event_ids": {
+            "status": "passed",
+            "observed": 100000,
+            "expected": 100000
+          },
+          "source_sample_row_for_row": {
+            "status": "passed",
+            "sample_size": 200,
+            "seed": 20261023,
+            "mismatch_count": 0,
+            "first_mismatches": []
+          },
+          "reject_count": {
+            "status": "passed",
+            "observed": 4,
+            "expected": 4
+          },
+          "injected_messages_in_rejects": {
+            "status": "passed",
+            "injected_count": 4,
+            "found_in_rejects": 4
+          },
+          "injected_messages_absent_from_bronze": {
+            "status": "passed",
+            "injected_coordinates_in_bronze": 0
+          },
+          "reject_reasons_sensible": {
+            "status": "passed",
+            "expected_reason_by_input": {
+              "invalid_json": "invalid_json_or_contract",
+              "missing_required_field": "missing_event_id",
+              "wrong_type": "invalid_json_or_contract",
+              "empty_value": "empty_value"
+            },
+            "mismatches": []
+          }
+        }
+      }
+    },
+    {
+      "kind": "kill",
+      "producer_command": [
+        "docker",
+        "compose",
+        "--profile",
+        "tools",
+        "run",
+        "--rm",
+        "producer",
+        "--file",
+        "/data/yellow_tripdata_2024-01.parquet",
+        "--rate",
+        "5000",
+        "--max-rows",
+        "100000",
+        "--start-row",
+        "0",
+        "--end-row",
+        "100000",
+        "--bootstrap-servers",
+        "kafka:29092",
+        "--topic",
+        "taxi.trips.raw"
+      ],
+      "initial_offsets": {
+        "1": 99355,
+        "0": 100842,
+        "2": 99807
+      },
+      "offset_increase_before_stop": true,
+      "stop_command": "docker kill de-platform-bronze-stream-1",
+      "stop_exit_code": 0,
+      "stop_stdout": "de-platform-bronze-stream-1",
+      "stop_stderr": "",
+      "restart_policy_state": "exited",
+      "restart_command": "docker start de-platform-bronze-stream-1",
+      "restart_exit_code": 0,
+      "restart_stderr": "",
+      "producer_stderr": " Container de-platform-seaweedfs-1 Running \n Container de-platform-readiness-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n Container de-platform-producer-run-bf93f9050107 Creating \n Container de-platform-producer-run-bf93f9050107 Created \n",
+      "producer": {
+        "status": "sent",
+        "rows_sent": 100000,
+        "elapsed_seconds": 56.63236079100034,
+        "achieved_rate_rows_per_second": 1765.7748785901113,
+        "arguments": {
+          "file": "/data/yellow_tripdata_2024-01.parquet",
+          "rate": 5000.0,
+          "max_rows": 100000,
+          "start_row": 0,
+          "end_row": 100000,
+          "bootstrap_servers": "kafka:29092",
+          "topic": "taxi.trips.raw"
+        },
+        "result_file": "results/producer_20261025T164403_749971911.json"
+      },
+      "caught_up": {
+        "status": "passed",
+        "observations": [
+          {
+            "at_unix": 1792946650.7563782,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 99807,
+              "1": 99355,
+              "0": 100842
+            },
+            "lag_by_partition": {
+              "1": 33118,
+              "0": 33613,
+              "2": 33269
+            }
+          },
+          {
+            "at_unix": 1792946655.8663507,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 99807,
+              "1": 99355,
+              "0": 100842
+            },
+            "lag_by_partition": {
+              "1": 33118,
+              "0": 33613,
+              "2": 33269
+            }
+          },
+          {
+            "at_unix": 1792946660.9871447,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 99807,
+              "1": 99355,
+              "0": 100842
+            },
+            "lag_by_partition": {
+              "1": 33118,
+              "0": 33613,
+              "2": 33269
+            }
+          },
+          {
+            "at_unix": 1792946666.1139054,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 99807,
+              "1": 99355,
+              "0": 100842
+            },
+            "lag_by_partition": {
+              "1": 33118,
+              "0": 33613,
+              "2": 33269
+            }
+          },
+          {
+            "at_unix": 1792946671.2332795,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 101470,
+              "1": 101010,
+              "0": 102522
+            },
+            "lag_by_partition": {
+              "1": 31463,
+              "0": 31933,
+              "2": 31606
+            }
+          },
+          {
+            "at_unix": 1792946676.349161,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 104796,
+              "1": 104320,
+              "0": 105882
+            },
+            "lag_by_partition": {
+              "1": 28153,
+              "0": 28573,
+              "2": 28280
+            }
+          },
+          {
+            "at_unix": 1792946681.4687257,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 104796,
+              "1": 104320,
+              "0": 105882
+            },
+            "lag_by_partition": {
+              "1": 28153,
+              "0": 28573,
+              "2": 28280
+            }
+          },
+          {
+            "at_unix": 1792946686.590085,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 106459,
+              "1": 105975,
+              "0": 107562
+            },
+            "lag_by_partition": {
+              "1": 26498,
+              "0": 26893,
+              "2": 26617
+            }
+          },
+          {
+            "at_unix": 1792946691.7007964,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 108122,
+              "1": 107630,
+              "0": 109242
+            },
+            "lag_by_partition": {
+              "1": 24843,
+              "0": 25213,
+              "2": 24954
+            }
+          },
+          {
+            "at_unix": 1792946696.8136697,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 108122,
+              "1": 107630,
+              "0": 109242
+            },
+            "lag_by_partition": {
+              "1": 24843,
+              "0": 25213,
+              "2": 24954
+            }
+          },
+          {
+            "at_unix": 1792946701.9301486,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 109785,
+              "1": 109285,
+              "0": 110922
+            },
+            "lag_by_partition": {
+              "1": 23188,
+              "0": 23533,
+              "2": 23291
+            }
+          },
+          {
+            "at_unix": 1792946707.0472267,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 109785,
+              "1": 109285,
+              "0": 110922
+            },
+            "lag_by_partition": {
+              "1": 23188,
+              "0": 23533,
+              "2": 23291
+            }
+          },
+          {
+            "at_unix": 1792946712.158086,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 111448,
+              "1": 110941,
+              "0": 112602
+            },
+            "lag_by_partition": {
+              "1": 21532,
+              "0": 21853,
+              "2": 21628
+            }
+          },
+          {
+            "at_unix": 1792946717.2687962,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 111448,
+              "1": 110941,
+              "0": 112602
+            },
+            "lag_by_partition": {
+              "1": 21532,
+              "0": 21853,
+              "2": 21628
+            }
+          },
+          {
+            "at_unix": 1792946722.3817577,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 113111,
+              "1": 112596,
+              "0": 114282
+            },
+            "lag_by_partition": {
+              "1": 19877,
+              "0": 20173,
+              "2": 19965
+            }
+          },
+          {
+            "at_unix": 1792946727.4955614,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 113111,
+              "1": 112596,
+              "0": 114282
+            },
+            "lag_by_partition": {
+              "1": 19877,
+              "0": 20173,
+              "2": 19965
+            }
+          },
+          {
+            "at_unix": 1792946732.6046586,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 114774,
+              "1": 114252,
+              "0": 115962
+            },
+            "lag_by_partition": {
+              "1": 18221,
+              "0": 18493,
+              "2": 18302
+            }
+          },
+          {
+            "at_unix": 1792946737.7151487,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 114774,
+              "1": 114252,
+              "0": 115962
+            },
+            "lag_by_partition": {
+              "1": 18221,
+              "0": 18493,
+              "2": 18302
+            }
+          },
+          {
+            "at_unix": 1792946742.8321345,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 116437,
+              "1": 115907,
+              "0": 117642
+            },
+            "lag_by_partition": {
+              "1": 16566,
+              "0": 16813,
+              "2": 16639
+            }
+          },
+          {
+            "at_unix": 1792946747.9556396,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 116437,
+              "1": 115907,
+              "0": 117642
+            },
+            "lag_by_partition": {
+              "1": 16566,
+              "0": 16813,
+              "2": 16639
+            }
+          },
+          {
+            "at_unix": 1792946753.0685935,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 118100,
+              "1": 117563,
+              "0": 119322
+            },
+            "lag_by_partition": {
+              "1": 14910,
+              "0": 15133,
+              "2": 14976
+            }
+          },
+          {
+            "at_unix": 1792946758.181445,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 118100,
+              "1": 117563,
+              "0": 119322
+            },
+            "lag_by_partition": {
+              "1": 14910,
+              "0": 15133,
+              "2": 14976
+            }
+          },
+          {
+            "at_unix": 1792946763.29787,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 119763,
+              "1": 119218,
+              "0": 121002
+            },
+            "lag_by_partition": {
+              "1": 13255,
+              "0": 13453,
+              "2": 13313
+            }
+          },
+          {
+            "at_unix": 1792946768.4091089,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 119763,
+              "1": 119218,
+              "0": 121002
+            },
+            "lag_by_partition": {
+              "1": 13255,
+              "0": 13453,
+              "2": 13313
+            }
+          },
+          {
+            "at_unix": 1792946773.5223377,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 121426,
+              "1": 120874,
+              "0": 122682
+            },
+            "lag_by_partition": {
+              "1": 11599,
+              "0": 11773,
+              "2": 11650
+            }
+          },
+          {
+            "at_unix": 1792946778.6393566,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 121426,
+              "1": 120874,
+              "0": 122682
+            },
+            "lag_by_partition": {
+              "1": 11599,
+              "0": 11773,
+              "2": 11650
+            }
+          },
+          {
+            "at_unix": 1792946783.7527983,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 123089,
+              "1": 122529,
+              "0": 124362
+            },
+            "lag_by_partition": {
+              "1": 9944,
+              "0": 10093,
+              "2": 9987
+            }
+          },
+          {
+            "at_unix": 1792946788.863296,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 123089,
+              "1": 122529,
+              "0": 124362
+            },
+            "lag_by_partition": {
+              "1": 9944,
+              "0": 10093,
+              "2": 9987
+            }
+          },
+          {
+            "at_unix": 1792946793.9777877,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 124752,
+              "1": 124185,
+              "0": 126042
+            },
+            "lag_by_partition": {
+              "1": 8288,
+              "0": 8413,
+              "2": 8324
+            }
+          },
+          {
+            "at_unix": 1792946799.089421,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 124752,
+              "1": 124185,
+              "0": 126042
+            },
+            "lag_by_partition": {
+              "1": 8288,
+              "0": 8413,
+              "2": 8324
+            }
+          },
+          {
+            "at_unix": 1792946804.2052658,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 126415,
+              "1": 125840,
+              "0": 127722
+            },
+            "lag_by_partition": {
+              "1": 6633,
+              "0": 6733,
+              "2": 6661
+            }
+          },
+          {
+            "at_unix": 1792946809.3347354,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 126415,
+              "1": 125840,
+              "0": 127722
+            },
+            "lag_by_partition": {
+              "1": 6633,
+              "0": 6733,
+              "2": 6661
+            }
+          },
+          {
+            "at_unix": 1792946814.471936,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 126415,
+              "1": 125840,
+              "0": 127722
+            },
+            "lag_by_partition": {
+              "1": 6633,
+              "0": 6733,
+              "2": 6661
+            }
+          },
+          {
+            "at_unix": 1792946819.6094668,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 128078,
+              "1": 127496,
+              "0": 129402
+            },
+            "lag_by_partition": {
+              "1": 4977,
+              "0": 5053,
+              "2": 4998
+            }
+          },
+          {
+            "at_unix": 1792946824.7508984,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 129740,
+              "1": 129151,
+              "0": 131083
+            },
+            "lag_by_partition": {
+              "1": 3322,
+              "0": 3372,
+              "2": 3336
+            }
+          },
+          {
+            "at_unix": 1792946829.9182487,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 129740,
+              "1": 129151,
+              "0": 131083
+            },
+            "lag_by_partition": {
+              "1": 3322,
+              "0": 3372,
+              "2": 3336
+            }
+          },
+          {
+            "at_unix": 1792946835.0529833,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 129740,
+              "1": 129151,
+              "0": 131083
+            },
+            "lag_by_partition": {
+              "1": 3322,
+              "0": 3372,
+              "2": 3336
+            }
+          },
+          {
+            "at_unix": 1792946840.176521,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 131403,
+              "1": 130807,
+              "0": 132763
+            },
+            "lag_by_partition": {
+              "1": 1666,
+              "0": 1692,
+              "2": 1673
+            }
+          },
+          {
+            "at_unix": 1792946845.2919219,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 133065,
+              "1": 132462,
+              "0": 134444
+            },
+            "lag_by_partition": {
+              "1": 11,
+              "0": 11,
+              "2": 11
+            }
+          },
+          {
+            "at_unix": 1792946850.414302,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 133065,
+              "1": 132462,
+              "0": 134444
+            },
+            "lag_by_partition": {
+              "1": 11,
+              "0": 11,
+              "2": 11
+            }
+          },
+          {
+            "at_unix": 1792946855.5274,
+            "end_offsets": {
+              "1": 132473,
+              "0": 134455,
+              "2": 133076
+            },
+            "processed_offsets": {
+              "2": 133076,
+              "1": 132473,
+              "0": 134455
+            },
+            "lag_by_partition": {
+              "1": 0,
+              "0": 0,
+              "2": 0
+            }
+          }
+        ]
+      },
+      "verification_exit_code": 0,
+      "invariant_result": {
+        "stage": "restart_kill",
+        "status": "passed",
+        "checks": {
+          "bronze_row_count": {
+            "status": "passed",
+            "observed": 400000,
+            "expected": 400000
+          },
+          "distinct_kafka_coordinates": {
+            "status": "passed",
+            "observed": 400000,
+            "bronze_rows": 400000
+          },
+          "no_offset_gaps_per_partition": {
+            "status": "passed",
+            "coordinate_rows_across_bronze_and_rejects": 400004,
+            "distinct_coordinates_across_bronze_and_rejects": 400004,
+            "all_coordinates_unique": true,
+            "partitions": [
+              {
+                "kafka_partition": 1,
+                "offset_count": 132473,
+                "min_offset": 0,
+                "max_offset": 132472
+              },
+              {
+                "kafka_partition": 2,
+                "offset_count": 133076,
+                "min_offset": 0,
+                "max_offset": 133075
+              },
+              {
+                "kafka_partition": 0,
+                "offset_count": 134455,
+                "min_offset": 0,
+                "max_offset": 134454
+              }
+            ]
+          },
+          "distinct_event_ids": {
+            "status": "passed",
+            "observed": 100000,
+            "expected": 100000
+          },
+          "source_sample_row_for_row": {
+            "status": "passed",
+            "sample_size": 200,
+            "seed": 20261023,
+            "mismatch_count": 0,
+            "first_mismatches": []
+          },
+          "reject_count": {
+            "status": "passed",
+            "observed": 4,
+            "expected": 4
+          },
+          "injected_messages_in_rejects": {
+            "status": "passed",
+            "injected_count": 4,
+            "found_in_rejects": 4
+          },
+          "injected_messages_absent_from_bronze": {
+            "status": "passed",
+            "injected_coordinates_in_bronze": 0
+          },
+          "reject_reasons_sensible": {
+            "status": "passed",
+            "expected_reason_by_input": {
+              "invalid_json": "invalid_json_or_contract",
+              "missing_required_field": "missing_event_id",
+              "wrong_type": "invalid_json_or_contract",
+              "empty_value": "empty_value"
+            },
+            "mismatches": []
+          }
+        }
+      }
+    }
+  ],
+  "error": "RuntimeError: timed out waiting for Spark progress to reach Kafka end offsets"
+}

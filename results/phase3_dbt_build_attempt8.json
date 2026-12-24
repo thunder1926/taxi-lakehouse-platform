@@ -1,0 +1,669 @@
+﻿{
+    "status":  "failed",
+    "started_at_utc":  "2026-10-28T15:41:08.7113373Z",
+    "command":  "docker compose --profile transform run --rm dbt build --no-use-colors",
+    "thrift_start_output":  "\n Container de-platform-readiness-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-seaweedfs-1 Running \n Container de-platform-spark-thrift-1 Running \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n",
+    "thrift_start_exit_code":  0,
+    "dbt_build_exit_code":  1,
+    "dbt_output_tail":  [
+                            "15:41:23  14 of 43 START test not_null_dim_zone_zone_id .................................. [RUN]",
+                            "15:41:23  14 of 43 PASS not_null_dim_zone_zone_id ........................................ [PASS in 0.14s]",
+                            "15:41:23  15 of 43 START test unique_dim_zone_zone_id .................................... [RUN]",
+                            "15:41:24  15 of 43 PASS unique_dim_zone_zone_id .......................................... [PASS in 0.29s]",
+                            "15:41:24  17 of 43 SKIP test not_null_stg_trips_event_id ................................. [SKIP]",
+                            "15:41:24  18 of 43 SKIP test unique_stg_trips_event_id ................................... [SKIP]",
+                            "15:41:24  19 of 43 SKIP relation gold.dim_date ........................................... [SKIP]",
+                            "15:41:24  20 of 43 SKIP relation silver.silver_trips ..................................... [SKIP]",
+                            "15:41:24  21 of 43 SKIP relation silver.silver_trips_quarantine .......................... [SKIP]",
+                            "15:41:24  22 of 43 SKIP test not_null_dim_date_date_day .................................. [SKIP]",
+                            "15:41:24  23 of 43 SKIP test not_null_dim_date_date_key .................................. [SKIP]",
+                            "15:41:24  24 of 43 SKIP test unique_dim_date_date_day .................................... [SKIP]",
+                            "15:41:24  25 of 43 SKIP test unique_dim_date_date_key .................................... [SKIP]",
+                            "15:41:24  26 of 43 SKIP test not_null_silver_trips_event_id .............................. [SKIP]",
+                            "15:41:24  27 of 43 SKIP test unique_silver_trips_event_id ................................ [SKIP]",
+                            "15:41:24  28 of 43 SKIP test distinct_bronze_reconciliation .............................. [SKIP]",
+                            "15:41:24  29 of 43 SKIP test not_null_silver_trips_quarantine_event_id ................... [SKIP]",
+                            "15:41:24  30 of 43 SKIP test unique_silver_trips_quarantine_event_id ..................... [SKIP]",
+                            "15:41:24  31 of 43 SKIP relation gold.fact_trips ......................................... [SKIP]",
+                            "15:41:24  32 of 43 SKIP test accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6  [SKIP]",
+                            "15:41:24  33 of 43 SKIP test accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99  [SKIP]",
+                            "15:41:24  34 of 43 SKIP test not_null_fact_trips_event_id ................................ [SKIP]",
+                            "15:41:24  35 of 43 SKIP test relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_  [SKIP]",
+                            "15:41:24  36 of 43 SKIP test relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_  [SKIP]",
+                            "15:41:24  37 of 43 SKIP test relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_  [SKIP]",
+                            "15:41:24  38 of 43 SKIP test relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_  [SKIP]",
+                            "15:41:24  39 of 43 SKIP test relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_  [SKIP]",
+                            "15:41:24  40 of 43 SKIP test unique_fact_trips_event_id .................................. [SKIP]",
+                            "15:41:24  41 of 43 SKIP relation gold.mart_daily_revenue_by_borough ...................... [SKIP]",
+                            "15:41:24  42 of 43 SKIP relation gold.mart_hourly_demand_by_zone ......................... [SKIP]",
+                            "15:41:24  43 of 43 SKIP relation gold.mart_top_pickup_zones_daily ........................ [SKIP]",
+                            "15:41:24  ",
+                            "15:41:24  Finished running 3 incremental models, 3 seeds, 8 table models, 28 data tests, 1 unit test in 0 hours 0 minutes and 8.94 seconds (8.94s).",
+                            "15:41:24  ",
+                            "15:41:24  Completed with 1 error, 0 partial successes, and 0 warnings:",
+                            "15:41:24  ",
+                            "15:41:24  [ERROR]: in unit_test validity_rule_codes_from_labelled_fixtures (models/unit_tests.yml)",
+                            "15:41:24    ",
+                            "",
+                            "actual differs from expected:",
+                            "",
+                            "@@,event_id,vendor_id,pickup_datetime,dropoff_datetime,passenger_count,trip_distance,rate_code,store_and_fwd_flag,pickup_location_id,dropoff_location_id,payment_type,fare_amount,extra,mta_tax,tip_amount,tolls_amount,improvement_surcharge,total_amount,congestion_surcharge,airport_fee,event_time,schema_version,...,kafka_partition,kafka_offset,kafka_timestamp,ingested_at,original_values_json,matched_pickup_location_id,matched_dropoff_location_id,rule_violations",
+                            "â†’,absurd_distance,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0â†’9999.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’10,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"absurd_distance\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":9999.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"absurd_distance\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"absurd_trip_distance\"\"]\"",
+                            "â†’,dropoff_before,1,2024-01-15 12:00:00,2024-01-15 13:00:00â†’2024-01-15 11:59:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’4,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"dropoff_before\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 11:59:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"dropoff_before\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"dropoff_before_pickup\"\"]\"",
+                            "â†’,duration_over_24h,1,2024-01-15 12:00:00,2024-01-15 13:00:00â†’2024-01-16 12:01:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’5,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"duration_over_24h\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-16 12:01:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"duration_over_24h\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"trip_duration_over_24h\"\"]\"",
+                            "â†’,missing_dropoff_zone,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2â†’999,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’13,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"missing_dropoff_zone\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":999,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"missing_dropoff_zone\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2â†’NULL,\"[\"\"null_or_missing_dropoff_location\"\"]\"",
+                            "â†’,missing_pickup_zone,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1â†’999,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’12,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"missing_pickup_zone\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":999,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"missing_pickup_zone\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1â†’NULL,2,\"[\"\"null_or_missing_pickup_location\"\"]\"",
+                            "â†’,negative_fare,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0â†’-1.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’7,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"negative_fare\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":-1.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"negative_fare\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"negative_fare_amount\"\"]\"",
+                            "â†’,negative_tip,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0â†’-1.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’14,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"negative_tip\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":-1.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"negative_tip\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"negative_tip_amount\"\"]\"",
+                            "â†’,negative_tolls,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0â†’-1.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’15,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"negative_tolls\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":-1.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"negative_tolls\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"negative_tolls_amount\"\"]\"",
+                            "â†’,negative_total,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8â†’-1.0,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’8,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"negative_total\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":-1.0,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"negative_total\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"negative_total_amount\"\"]\"",
+                            "â†’,nonpositive_distance,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0â†’0.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’9,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"nonpositive_distance\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":0.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"nonpositive_distance\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"nonpositive_trip_distance\"\"]\"",
+                            "â†’,null_dropoff,1,2024-01-15 12:00:00,2024-01-15 13:00:00â†’NULL,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’3,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"null_dropoff\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"null_dropoff\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"null_dropoff_datetime\"\"]\"",
+                            "â†’,null_pickup,1,2024-01-15 12:00:00â†’NULL,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’2,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"null_pickup\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"null_pickup\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"null_pickup_datetime\"\"]\"",
+                            "â†’,outside_january,1,2024-01-15 12:00:00â†’2023-12-31 23:00:00,2024-01-15 13:00:00â†’2024-01-01 00:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00â†’2023-12-31 23:00:00,1,...,0,1â†’6,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"outside_january\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2023-12-31 23:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-01 00:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"outside_january\"\",\"\"event_time\"\":\"\"2023-12-31T23:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"pickup_outside_january_2024\"\"]\"",
+                            "â†’,valid,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"valid\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"valid\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,[]",
+                            "â†’,zero_passengers,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1â†’0,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1â†’11,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"zero_passengers\"\"}â†’{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":0,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"zero_passengers\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"null_or_zero_passenger_count\"\"]\"",
+                            "",
+                            "",
+                            "15:41:24  ",
+                            "15:41:24    compiled code at target/compiled/phase3_taxi/models/unit_tests.yml/models/validity_rule_codes_from_labelled_fixtures.sql",
+                            "15:41:24  ",
+                            "15:41:24  Done. PASS=14 WARN=0 ERROR=1 SKIP=28 NO-OP=0 REUSED=0 TOTAL=43",
+                            "",
+                            " Container de-platform-seaweedfs-1 Running ",
+                            " Container de-platform-readiness-1 Running ",
+                            " Container de-platform-spark-thrift-1 Running ",
+                            " Container de-platform-catalog-1 Running ",
+                            " Container de-platform-kafka-1 Running ",
+                            " Container de-platform-s3-config-1 Starting ",
+                            " Container de-platform-s3-config-1 Started ",
+                            " Container de-platform-s3-config-1 Waiting ",
+                            " Container de-platform-s3-config-1 Exited ",
+                            " Container de-platform-readiness-1 Waiting ",
+                            " Container de-platform-readiness-1 Healthy ",
+                            " Container de-platform-dbt-run-e4e1bd4f25ff Creating ",
+                            " Container de-platform-dbt-run-e4e1bd4f25ff Created ",
+                            "WARNING:thrift.transport.sslcompat:using legacy validation callback",
+                            "",
+                            ""
+                        ],
+    "memory_sampler_state":  "Completed",
+    "memory_samples":  [
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:14.5438583Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "1.053GiB / 3GiB",
+                               "memory_limit":  "35.09%",
+                               "cpu_percent":  "0.62%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:14.5559305Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "39.1MiB / 512MiB",
+                               "memory_limit":  "7.64%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:14.5564399Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "223.7MiB / 768MiB",
+                               "memory_limit":  "29.13%",
+                               "cpu_percent":  "2.30%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:14.5564399Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "350.3MiB / 1.5GiB",
+                               "memory_limit":  "22.81%",
+                               "cpu_percent":  "0.45%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:14.5564399Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.02GiB / 1.5GiB",
+                               "memory_limit":  "67.97%",
+                               "cpu_percent":  "1.19%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:14.5564399Z",
+                               "container":  "de-platform-dbt-run-e4e1bd4f25ff",
+                               "memory_usage":  "91.92MiB / 1GiB",
+                               "memory_limit":  "8.98%",
+                               "cpu_percent":  "98.35%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:17.5297684Z",
+                               "container":  "de-platform-dbt-run-e4e1bd4f25ff",
+                               "memory_usage":  "127.8MiB / 1GiB",
+                               "memory_limit":  "12.48%",
+                               "cpu_percent":  "29.31%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:17.5297684Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "1.076GiB / 3GiB",
+                               "memory_limit":  "35.87%",
+                               "cpu_percent":  "107.86%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:17.5297684Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "48.2MiB / 512MiB",
+                               "memory_limit":  "9.41%",
+                               "cpu_percent":  "9.34%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:17.5297684Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "226.8MiB / 768MiB",
+                               "memory_limit":  "29.54%",
+                               "cpu_percent":  "15.50%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:17.5303308Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "353.4MiB / 1.5GiB",
+                               "memory_limit":  "23.01%",
+                               "cpu_percent":  "10.39%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:17.5303308Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.019GiB / 1.5GiB",
+                               "memory_limit":  "67.94%",
+                               "cpu_percent":  "1.44%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:20.7460653Z",
+                               "container":  "de-platform-dbt-run-e4e1bd4f25ff",
+                               "memory_usage":  "129.2MiB / 1GiB",
+                               "memory_limit":  "12.62%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:20.7460653Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "1.105GiB / 3GiB",
+                               "memory_limit":  "36.84%",
+                               "cpu_percent":  "378.96%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:20.7492644Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "39.37MiB / 512MiB",
+                               "memory_limit":  "7.69%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:20.7498095Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "227.4MiB / 768MiB",
+                               "memory_limit":  "29.61%",
+                               "cpu_percent":  "2.47%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:20.7498095Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "358.2MiB / 1.5GiB",
+                               "memory_limit":  "23.32%",
+                               "cpu_percent":  "0.50%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:20.7503312Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.019GiB / 1.5GiB",
+                               "memory_limit":  "67.96%",
+                               "cpu_percent":  "1.07%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:23.7810694Z",
+                               "container":  "de-platform-dbt-run-e4e1bd4f25ff",
+                               "memory_usage":  "130.9MiB / 1GiB",
+                               "memory_limit":  "12.78%",
+                               "cpu_percent":  "12.30%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:23.7810694Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "1.201GiB / 3GiB",
+                               "memory_limit":  "40.03%",
+                               "cpu_percent":  "281.94%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:23.7810694Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "57.34MiB / 512MiB",
+                               "memory_limit":  "11.20%",
+                               "cpu_percent":  "32.95%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:23.7815925Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "227.6MiB / 768MiB",
+                               "memory_limit":  "29.63%",
+                               "cpu_percent":  "22.40%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:23.7815925Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "360.1MiB / 1.5GiB",
+                               "memory_limit":  "23.44%",
+                               "cpu_percent":  "4.45%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:23.7815925Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.019GiB / 1.5GiB",
+                               "memory_limit":  "67.94%",
+                               "cpu_percent":  "0.88%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:27.1046539Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "1.191GiB / 3GiB",
+                               "memory_limit":  "39.69%",
+                               "cpu_percent":  "2.94%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:27.1051834Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "39.03MiB / 512MiB",
+                               "memory_limit":  "7.62%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:27.1051834Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "227.3MiB / 768MiB",
+                               "memory_limit":  "29.60%",
+                               "cpu_percent":  "2.23%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:27.1051834Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "361.1MiB / 1.5GiB",
+                               "memory_limit":  "23.51%",
+                               "cpu_percent":  "0.51%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:27.1051834Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.02GiB / 1.5GiB",
+                               "memory_limit":  "67.97%",
+                               "cpu_percent":  "1.40%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:30.3116543Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "1.189GiB / 3GiB",
+                               "memory_limit":  "39.63%",
+                               "cpu_percent":  "0.25%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:30.3121795Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.58MiB / 512MiB",
+                               "memory_limit":  "7.53%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:30.3121795Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "227.5MiB / 768MiB",
+                               "memory_limit":  "29.62%",
+                               "cpu_percent":  "2.73%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:30.3127029Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "359.9MiB / 1.5GiB",
+                               "memory_limit":  "23.43%",
+                               "cpu_percent":  "0.69%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:41:30.3127029Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.02GiB / 1.5GiB",
+                               "memory_limit":  "68.00%",
+                               "cpu_percent":  "1.18%"
+                           }
+                       ],
+    "memory_sampler_errors":  [
+
+                              ],
+    "memory_summary":  {
+                           "sample_count":  34,
+                           "per_container_peaks":  [
+                                                       {
+                                                           "container":  "de-platform-spark-thrift-1",
+                                                           "sample_count":  6,
+                                                           "peak_bytes":  1289563931,
+                                                           "peak_usage":  "1.201GiB / 3GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:41:23.7810694Z",
+                                                           "memory_limit_percent_at_peak":  "40.03%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-readiness-1",
+                                                           "sample_count":  6,
+                                                           "peak_bytes":  60125348,
+                                                           "peak_usage":  "57.34MiB / 512MiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:41:23.7810694Z",
+                                                           "memory_limit_percent_at_peak":  "11.20%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-catalog-1",
+                                                           "sample_count":  6,
+                                                           "peak_bytes":  238655898,
+                                                           "peak_usage":  "227.6MiB / 768MiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:41:23.7815925Z",
+                                                           "memory_limit_percent_at_peak":  "29.63%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-seaweedfs-1",
+                                                           "sample_count":  6,
+                                                           "peak_bytes":  378640794,
+                                                           "peak_usage":  "361.1MiB / 1.5GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:41:27.1051834Z",
+                                                           "memory_limit_percent_at_peak":  "23.51%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-kafka-1",
+                                                           "sample_count":  6,
+                                                           "peak_bytes":  1095216660,
+                                                           "peak_usage":  "1.02GiB / 1.5GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:41:30.3127029Z",
+                                                           "memory_limit_percent_at_peak":  "68.00%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-dbt-run-e4e1bd4f25ff",
+                                                           "sample_count":  4,
+                                                           "peak_bytes":  137258598,
+                                                           "peak_usage":  "130.9MiB / 1GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:41:23.7810694Z",
+                                                           "memory_limit_percent_at_peak":  "12.78%"
+                                                       }
+                                                   ],
+                           "peak_container":  "de-platform-spark-thrift-1",
+                           "peak_memory_bytes":  1289563931,
+                           "peak_memory_usage":  "1.201GiB / 3GiB",
+                           "sampling_errors":  [
+
+                                               ]
+                       },
+    "dbt_run_results_path":  "dbt/target/run_results.json",
+    "dbt_summary":  {
+                        "models":  11,
+                        "tests":  29,
+                        "generic_and_singular_tests":  28,
+                        "unit_tests":  1,
+                        "seeds":  3,
+                        "pass_count":  14,
+                        "fail_count":  1,
+                        "test_pass_count":  8,
+                        "test_fail_count":  1,
+                        "model_pass_count":  3,
+                        "model_fail_count":  0,
+                        "per_node_timing":  [
+                                                {
+                                                    "unique_id":  "seed.phase3_taxi.payment_type",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.34905529022216797,
+                                                    "message":  "INSERT 7"
+                                                },
+                                                {
+                                                    "unique_id":  "seed.phase3_taxi.rate_code",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.24695515632629395,
+                                                    "message":  "INSERT 7"
+                                                },
+                                                {
+                                                    "unique_id":  "seed.phase3_taxi.taxi_zone_lookup",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.5031347274780273,
+                                                    "message":  "INSERT 265"
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_payment_type",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.37542009353637695,
+                                                    "message":  "OK"
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_rate_code",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.2707643508911133,
+                                                    "message":  "OK"
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_zone",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  0.27068662643432617,
+                                                    "message":  "OK"
+                                                },
+                                                {
+                                                    "unique_id":  "unit_test.phase3_taxi.stg_trips.validity_rule_codes_from_labelled_fixtures",
+                                                    "status":  "fail",
+                                                    "execution_time_seconds":  3.8862972259521484,
+                                                    "message":  "\n\nactual differs from expected:\n\n@@,event_id,vendor_id,pickup_datetime,dropoff_datetime,passenger_count,trip_distance,rate_code,store_and_fwd_flag,pickup_location_id,dropoff_location_id,payment_type,fare_amount,extra,mta_tax,tip_amount,tolls_amount,improvement_surcharge,total_amount,congestion_surcharge,airport_fee,event_time,schema_version,...,kafka_partition,kafka_offset,kafka_timestamp,ingested_at,original_values_json,matched_pickup_location_id,matched_dropoff_location_id,rule_violations\r\n→,absurd_distance,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0→9999.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→10,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"absurd_distance\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":9999.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"absurd_distance\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"absurd_trip_distance\"\"]\"\r\n→,dropoff_before,1,2024-01-15 12:00:00,2024-01-15 13:00:00→2024-01-15 11:59:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→4,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"dropoff_before\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 11:59:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"dropoff_before\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"dropoff_before_pickup\"\"]\"\r\n→,duration_over_24h,1,2024-01-15 12:00:00,2024-01-15 13:00:00→2024-01-16 12:01:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→5,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"duration_over_24h\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-16 12:01:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"duration_over_24h\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"trip_duration_over_24h\"\"]\"\r\n→,missing_dropoff_zone,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2→999,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→13,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"missing_dropoff_zone\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":999,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"missing_dropoff_zone\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2→NULL,\"[\"\"null_or_missing_dropoff_location\"\"]\"\r\n→,missing_pickup_zone,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1→999,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→12,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"missing_pickup_zone\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":999,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"missing_pickup_zone\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1→NULL,2,\"[\"\"null_or_missing_pickup_location\"\"]\"\r\n→,negative_fare,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0→-1.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→7,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"negative_fare\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":-1.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"negative_fare\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"negative_fare_amount\"\"]\"\r\n→,negative_tip,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0→-1.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→14,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"negative_tip\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":-1.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"negative_tip\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"negative_tip_amount\"\"]\"\r\n→,negative_tolls,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0→-1.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→15,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"negative_tolls\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":-1.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"negative_tolls\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"negative_tolls_amount\"\"]\"\r\n→,negative_total,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8→-1.0,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→8,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"negative_total\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":-1.0,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"negative_total\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"negative_total_amount\"\"]\"\r\n→,nonpositive_distance,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0→0.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→9,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"nonpositive_distance\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":0.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"nonpositive_distance\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"nonpositive_trip_distance\"\"]\"\r\n→,null_dropoff,1,2024-01-15 12:00:00,2024-01-15 13:00:00→NULL,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→3,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"null_dropoff\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"null_dropoff\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"null_dropoff_datetime\"\"]\"\r\n→,null_pickup,1,2024-01-15 12:00:00→NULL,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→2,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"null_pickup\"\"}→{\"\"VendorID\"\":1,\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"null_pickup\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"null_pickup_datetime\"\"]\"\r\n→,outside_january,1,2024-01-15 12:00:00→2023-12-31 23:00:00,2024-01-15 13:00:00→2024-01-01 00:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00→2023-12-31 23:00:00,1,...,0,1→6,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"outside_january\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2023-12-31 23:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-01 00:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"outside_january\"\",\"\"event_time\"\":\"\"2023-12-31T23:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"pickup_outside_january_2024\"\"]\"\r\n→,valid,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"valid\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":1,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"valid\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,[]\r\n→,zero_passengers,1,2024-01-15 12:00:00,2024-01-15 13:00:00,1→0,2.0,1,N,1,2,1,10.0,0.0,0.5,2.0,0.0,0.3,12.8,0.0,0.0,2024-01-15 12:00:00,1,...,0,1→11,2024-01-15 13:01:00,2024-01-15 13:01:00,\"{\"\"VendorID\"\":1,\"\"event_id\"\":\"\"zero_passengers\"\"}→{\"\"VendorID\"\":1,\"\"tpep_pickup_datetime\"\":\"\"2024-01-15 12:00:00\"\",\"\"tpep_dropoff_datetime\"\":\"\"2024-01-15 13:00:00\"\",\"\"passenger_count\"\":0,\"\"trip_distance\"\":2.0,\"\"RatecodeID\"\":1,\"\"store_and_fwd_flag\"\":\"\"N\"\",\"\"PULocationID\"\":1,\"\"DOLocationID\"\":2,\"\"payment_type\"\":1,\"\"fare_amount\"\":10.0,\"\"extra\"\":0.0,\"\"mta_tax\"\":0.5,\"\"tip_amount\"\":2.0,\"\"tolls_amount\"\":0.0,\"\"improvement_surcharge\"\":0.3,\"\"total_amount\"\":12.8,\"\"congestion_surcharge\"\":0.0,\"\"Airport_fee\"\":0.0,\"\"event_id\"\":\"\"zero_passengers\"\",\"\"event_time\"\":\"\"2024-01-15T12:00:00.000Z\"\",\"\"schema_version\"\":1}\",1,2,\"[\"\"null_or_zero_passenger_count\"\"]\"\r\n\n"
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.stg_trips",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_dim_payment_type_payment_type_key__0__1__2__3__4__5__6.6f2aab13c5",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.429088830947876,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_payment_type_payment_type_key.4606a9d7ca",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.17413806915283203,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_payment_type_payment_type_key.363fd354bd",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.2929980754852295,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_dim_rate_code_rate_code_key__1__2__3__4__5__6__99.8ae2e157c0",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.19383931159973145,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_rate_code_rate_code_key.91804e0970",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.19652271270751953,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_rate_code_rate_code_key.4215312dfa",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.29360485076904297,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_zone_zone_id.3a05163d64",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.13987255096435547,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_zone_zone_id.1c0e8418c5",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.29286932945251465,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_stg_trips_event_id.91ef93c564",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_stg_trips_event_id.e180dba690",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_date",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.silver_trips",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.silver_trips_quarantine",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_date_date_day.e3f312efb2",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_date_date_key.881d0a31b6",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_date_date_day.d56fd19199",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_date_date_key.0869fd48f9",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_silver_trips_event_id.d57df63dbc",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_silver_trips_event_id.d56b577fcb",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.distinct_bronze_reconciliation",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_silver_trips_quarantine_event_id.a47e9ba876",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_silver_trips_quarantine_event_id.2166a2e9f2",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.fact_trips",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6.9cd1b98f25",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99.60e751b101",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_fact_trips_event_id.7fe864baa3",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_.90eb5833fa",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_.e2b22a095c",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_.497ae32f88",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_.f7e84bda8c",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_.51c7b2adc0",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_fact_trips_event_id.6e35ba9eff",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.mart_daily_revenue_by_borough",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.mart_hourly_demand_by_zone",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.mart_top_pickup_zones_daily",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                }
+                                            ]
+                    },
+    "log_path":  "logs/phase3_dbt_build_attempt8.log",
+    "finished_at_utc":  "2026-10-28T15:41:31.5082854Z"
+}

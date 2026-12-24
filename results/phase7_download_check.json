@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "check_command": "python scripts/download_data.py --check",
+  "row_count_command": "python -c import pyarrow.parquet",
+  "yellow_tripdata_2024_01_rows": 2964624,
+  "yellow_tripdata_2024_01_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+  "taxi_zone_lookup_sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+  "downloaded": false,
+  "check_exit_code": 0
+}

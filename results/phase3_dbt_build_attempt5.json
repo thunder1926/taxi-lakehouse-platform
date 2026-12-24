@@ -1,0 +1,1096 @@
+﻿{
+    "status":  "failed",
+    "started_at_utc":  "2026-10-28T15:34:40.9788032Z",
+    "command":  "docker compose --profile transform run --rm dbt build --no-use-colors",
+    "thrift_start_output":  "\n Container de-platform-spark-thrift-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-seaweedfs-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-readiness-1 Running \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n",
+    "thrift_start_exit_code":  0,
+    "dbt_build_exit_code":  1,
+    "dbt_output_tail":  [
+                            "15:35:26  8 of 43 PASS not_null_dim_payment_type_payment_type_key ........................ [PASS in 0.54s]",
+                            "15:35:26  9 of 43 START test unique_dim_payment_type_payment_type_key .................... [RUN]",
+                            "15:35:27  9 of 43 PASS unique_dim_payment_type_payment_type_key .......................... [PASS in 1.37s]",
+                            "15:35:27  10 of 43 START test accepted_values_dim_rate_code_rate_code_key__1__2__3__4__5__6__99  [RUN]",
+                            "15:35:28  10 of 43 PASS accepted_values_dim_rate_code_rate_code_key__1__2__3__4__5__6__99  [PASS in 0.69s]",
+                            "15:35:28  11 of 43 START test not_null_dim_rate_code_rate_code_key ....................... [RUN]",
+                            "15:35:29  11 of 43 PASS not_null_dim_rate_code_rate_code_key ............................. [PASS in 0.58s]",
+                            "15:35:29  12 of 43 START test unique_dim_rate_code_rate_code_key ......................... [RUN]",
+                            "15:35:29  12 of 43 PASS unique_dim_rate_code_rate_code_key ............................... [PASS in 0.78s]",
+                            "15:35:29  14 of 43 START test not_null_dim_zone_zone_id .................................. [RUN]",
+                            "15:35:30  14 of 43 PASS not_null_dim_zone_zone_id ........................................ [PASS in 0.50s]",
+                            "15:35:30  15 of 43 START test unique_dim_zone_zone_id .................................... [RUN]",
+                            "15:35:31  15 of 43 PASS unique_dim_zone_zone_id .......................................... [PASS in 0.87s]",
+                            "15:35:31  17 of 43 SKIP test not_null_stg_trips_event_id ................................. [SKIP]",
+                            "15:35:31  18 of 43 SKIP test unique_stg_trips_event_id ................................... [SKIP]",
+                            "15:35:31  19 of 43 SKIP relation gold.dim_date ........................................... [SKIP]",
+                            "15:35:31  20 of 43 SKIP relation silver.silver_trips ..................................... [SKIP]",
+                            "15:35:31  21 of 43 SKIP relation silver.silver_trips_quarantine .......................... [SKIP]",
+                            "15:35:31  22 of 43 SKIP test not_null_dim_date_date_day .................................. [SKIP]",
+                            "15:35:31  23 of 43 SKIP test not_null_dim_date_date_key .................................. [SKIP]",
+                            "15:35:31  24 of 43 SKIP test unique_dim_date_date_day .................................... [SKIP]",
+                            "15:35:31  25 of 43 SKIP test unique_dim_date_date_key .................................... [SKIP]",
+                            "15:35:31  26 of 43 SKIP test not_null_silver_trips_event_id .............................. [SKIP]",
+                            "15:35:31  27 of 43 SKIP test unique_silver_trips_event_id ................................ [SKIP]",
+                            "15:35:31  28 of 43 SKIP test distinct_bronze_reconciliation .............................. [SKIP]",
+                            "15:35:31  29 of 43 SKIP test not_null_silver_trips_quarantine_event_id ................... [SKIP]",
+                            "15:35:31  30 of 43 SKIP test unique_silver_trips_quarantine_event_id ..................... [SKIP]",
+                            "15:35:31  31 of 43 SKIP relation gold.fact_trips ......................................... [SKIP]",
+                            "15:35:31  32 of 43 SKIP test accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6  [SKIP]",
+                            "15:35:31  33 of 43 SKIP test accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99  [SKIP]",
+                            "15:35:31  34 of 43 SKIP test not_null_fact_trips_event_id ................................ [SKIP]",
+                            "15:35:31  35 of 43 SKIP test relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_  [SKIP]",
+                            "15:35:31  36 of 43 SKIP test relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_  [SKIP]",
+                            "15:35:31  37 of 43 SKIP test relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_  [SKIP]",
+                            "15:35:31  38 of 43 SKIP test relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_  [SKIP]",
+                            "15:35:31  39 of 43 SKIP test relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_  [SKIP]",
+                            "15:35:31  40 of 43 SKIP test unique_fact_trips_event_id .................................. [SKIP]",
+                            "15:35:31  41 of 43 SKIP relation gold.mart_daily_revenue_by_borough ...................... [SKIP]",
+                            "15:35:31  42 of 43 SKIP relation gold.mart_hourly_demand_by_zone ......................... [SKIP]",
+                            "15:35:31  43 of 43 SKIP relation gold.mart_top_pickup_zones_daily ........................ [SKIP]",
+                            "15:35:31  ",
+                            "15:35:31  Finished running 3 incremental models, 3 seeds, 8 table models, 28 data tests, 1 unit test in 0 hours 0 minutes and 41.31 seconds (41.31s).",
+                            "15:35:31  ",
+                            "15:35:31  Completed with 1 error, 0 partial successes, and 0 warnings:",
+                            "15:35:31  ",
+                            "15:35:31  [ERROR]: in unit_test validity_rule_codes_from_labelled_fixtures (models/unit_tests.yml)",
+                            "15:35:31    Runtime Error in unit_test validity_rule_codes_from_labelled_fixtures (models/unit_tests.yml)",
+                            "  An error occurred during execution of unit test \u0027validity_rule_codes_from_labelled_fixtures\u0027. There may be an error in the unit test definition: check the data types.",
+                            "   Compilation Error",
+                            "    \u0027NoneType\u0027 object is not iterable",
+                            "    ",
+                            "    \u003e in macro run_query (macros/etc/statement.sql)",
+                            "    \u003e called by macro materialization_unit_default (macros/materializations/tests/unit.sql)",
+                            "    \u003e called by \u003cUnknown\u003e",
+                            "15:35:31  ",
+                            "15:35:31  Done. PASS=14 WARN=0 ERROR=1 SKIP=28 NO-OP=0 REUSED=0 TOTAL=43",
+                            "15:35:31  [WARNING][DeprecationsSummary]: Deprecated functionality",
+                            "Summary of encountered deprecations:",
+                            "- MissingArgumentsPropertyInGenericTestDeprecation: 9 occurrences",
+                            "To see all deprecation instances instead of just the first occurrence of each,",
+                            "run command again with the `--show-all-deprecations` flag. You may also need to",
+                            "run with `--no-partial-parse` as some deprecations are only encountered during",
+                            "parsing.",
+                            "",
+                            " Container de-platform-kafka-1 Running ",
+                            " Container de-platform-spark-thrift-1 Running ",
+                            " Container de-platform-seaweedfs-1 Running ",
+                            " Container de-platform-readiness-1 Running ",
+                            " Container de-platform-catalog-1 Running ",
+                            " Container de-platform-s3-config-1 Starting ",
+                            " Container de-platform-s3-config-1 Started ",
+                            " Container de-platform-s3-config-1 Waiting ",
+                            " Container de-platform-s3-config-1 Exited ",
+                            " Container de-platform-readiness-1 Waiting ",
+                            " Container de-platform-readiness-1 Healthy ",
+                            " Container de-platform-dbt-run-e7628766e1b2 Creating ",
+                            " Container de-platform-dbt-run-e7628766e1b2 Created ",
+                            "WARNING:thrift.transport.sslcompat:using legacy validation callback",
+                            "",
+                            ""
+                        ],
+    "memory_sampler_state":  "Completed",
+    "memory_samples":  [
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:46.8168555Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "371.8MiB / 3GiB",
+                               "memory_limit":  "12.10%",
+                               "cpu_percent":  "0.16%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:46.8322956Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.32MiB / 512MiB",
+                               "memory_limit":  "7.48%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:46.8339656Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "219.9MiB / 768MiB",
+                               "memory_limit":  "28.63%",
+                               "cpu_percent":  "2.40%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:46.8339656Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "355.1MiB / 1.5GiB",
+                               "memory_limit":  "23.12%",
+                               "cpu_percent":  "0.46%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:46.8345330Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.76%",
+                               "cpu_percent":  "1.69%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:46.8345330Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "89.82MiB / 1GiB",
+                               "memory_limit":  "8.77%",
+                               "cpu_percent":  "98.37%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:50.1501985Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "128.2MiB / 1GiB",
+                               "memory_limit":  "12.52%",
+                               "cpu_percent":  "96.81%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:50.1508248Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "372MiB / 3GiB",
+                               "memory_limit":  "12.11%",
+                               "cpu_percent":  "0.16%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:50.1513463Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "60.75MiB / 512MiB",
+                               "memory_limit":  "11.86%",
+                               "cpu_percent":  "59.57%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:50.1522706Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "220MiB / 768MiB",
+                               "memory_limit":  "28.65%",
+                               "cpu_percent":  "3.60%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:50.1527786Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "355.9MiB / 1.5GiB",
+                               "memory_limit":  "23.17%",
+                               "cpu_percent":  "0.67%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:50.1527786Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.02GiB / 1.5GiB",
+                               "memory_limit":  "67.99%",
+                               "cpu_percent":  "1.95%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:53.2364385Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "128.9MiB / 1GiB",
+                               "memory_limit":  "12.59%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:53.2369479Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "430.2MiB / 3GiB",
+                               "memory_limit":  "14.00%",
+                               "cpu_percent":  "233.28%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:53.2432552Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.77MiB / 512MiB",
+                               "memory_limit":  "7.57%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:53.2442731Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "219.9MiB / 768MiB",
+                               "memory_limit":  "28.64%",
+                               "cpu_percent":  "10.60%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:53.2452762Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "355.6MiB / 1.5GiB",
+                               "memory_limit":  "23.15%",
+                               "cpu_percent":  "0.68%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:53.2452762Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.018GiB / 1.5GiB",
+                               "memory_limit":  "67.90%",
+                               "cpu_percent":  "12.62%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:56.6185716Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "128.7MiB / 1GiB",
+                               "memory_limit":  "12.56%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:56.6191348Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "460.7MiB / 3GiB",
+                               "memory_limit":  "15.00%",
+                               "cpu_percent":  "188.08%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:56.6197219Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "66.09MiB / 512MiB",
+                               "memory_limit":  "12.91%",
+                               "cpu_percent":  "90.54%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:56.6197219Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "220MiB / 768MiB",
+                               "memory_limit":  "28.65%",
+                               "cpu_percent":  "8.54%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:56.6203580Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "355.6MiB / 1.5GiB",
+                               "memory_limit":  "23.15%",
+                               "cpu_percent":  "0.86%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:56.6209204Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.72%",
+                               "cpu_percent":  "3.44%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:59.9658441Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "129.8MiB / 1GiB",
+                               "memory_limit":  "12.68%",
+                               "cpu_percent":  "3.56%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:59.9664176Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "488.4MiB / 3GiB",
+                               "memory_limit":  "15.90%",
+                               "cpu_percent":  "169.18%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:59.9664176Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.88MiB / 512MiB",
+                               "memory_limit":  "7.59%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:59.9677694Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "219.8MiB / 768MiB",
+                               "memory_limit":  "28.62%",
+                               "cpu_percent":  "7.13%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:59.9682968Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "355.6MiB / 1.5GiB",
+                               "memory_limit":  "23.15%",
+                               "cpu_percent":  "0.48%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:34:59.9682968Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.74%",
+                               "cpu_percent":  "1.31%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:03.0996715Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "129.8MiB / 1GiB",
+                               "memory_limit":  "12.67%",
+                               "cpu_percent":  "11.04%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:03.1002104Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "566MiB / 3GiB",
+                               "memory_limit":  "18.42%",
+                               "cpu_percent":  "278.47%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:03.1007792Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "49.37MiB / 512MiB",
+                               "memory_limit":  "9.64%",
+                               "cpu_percent":  "55.64%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:03.1013176Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "220.4MiB / 768MiB",
+                               "memory_limit":  "28.70%",
+                               "cpu_percent":  "2.22%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:03.1013176Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "355.9MiB / 1.5GiB",
+                               "memory_limit":  "23.17%",
+                               "cpu_percent":  "0.92%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:03.1021992Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.72%",
+                               "cpu_percent":  "6.51%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:06.6757549Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "130.2MiB / 1GiB",
+                               "memory_limit":  "12.71%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:06.6763341Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "615.9MiB / 3GiB",
+                               "memory_limit":  "20.05%",
+                               "cpu_percent":  "259.15%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:06.6769352Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "39.19MiB / 512MiB",
+                               "memory_limit":  "7.65%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:06.6775787Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "220.9MiB / 768MiB",
+                               "memory_limit":  "28.76%",
+                               "cpu_percent":  "0.10%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:06.6781826Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "355.7MiB / 1.5GiB",
+                               "memory_limit":  "23.16%",
+                               "cpu_percent":  "0.56%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:06.6781826Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.74%",
+                               "cpu_percent":  "2.39%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:10.0389129Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "129.9MiB / 1GiB",
+                               "memory_limit":  "12.69%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:10.0394601Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "721.1MiB / 3GiB",
+                               "memory_limit":  "23.47%",
+                               "cpu_percent":  "306.85%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:10.0400068Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.82MiB / 512MiB",
+                               "memory_limit":  "7.58%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:10.0400068Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "220.9MiB / 768MiB",
+                               "memory_limit":  "28.76%",
+                               "cpu_percent":  "5.74%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:10.0400068Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "356.4MiB / 1.5GiB",
+                               "memory_limit":  "23.20%",
+                               "cpu_percent":  "3.21%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:10.0420392Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.75%",
+                               "cpu_percent":  "1.78%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:13.1942105Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "130.9MiB / 1GiB",
+                               "memory_limit":  "12.79%",
+                               "cpu_percent":  "48.30%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:13.1952212Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "737MiB / 3GiB",
+                               "memory_limit":  "23.99%",
+                               "cpu_percent":  "66.32%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:13.1952212Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "74.08MiB / 512MiB",
+                               "memory_limit":  "14.47%",
+                               "cpu_percent":  "97.29%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:13.1952212Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "221.5MiB / 768MiB",
+                               "memory_limit":  "28.85%",
+                               "cpu_percent":  "55.45%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:13.1967332Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "357.1MiB / 1.5GiB",
+                               "memory_limit":  "23.25%",
+                               "cpu_percent":  "8.30%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:13.1984117Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.72%",
+                               "cpu_percent":  "4.66%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:16.7691923Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "131.1MiB / 1GiB",
+                               "memory_limit":  "12.80%",
+                               "cpu_percent":  "0.58%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:16.7691923Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "803.2MiB / 3GiB",
+                               "memory_limit":  "26.15%",
+                               "cpu_percent":  "216.33%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:16.7691923Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.58MiB / 512MiB",
+                               "memory_limit":  "7.54%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:16.7702057Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "222MiB / 768MiB",
+                               "memory_limit":  "28.91%",
+                               "cpu_percent":  "51.96%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:16.7707158Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "364.7MiB / 1.5GiB",
+                               "memory_limit":  "23.74%",
+                               "cpu_percent":  "2.65%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:16.7715156Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.71%",
+                               "cpu_percent":  "3.76%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:20.3191427Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "130.6MiB / 1GiB",
+                               "memory_limit":  "12.75%",
+                               "cpu_percent":  "7.13%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:20.3191427Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "842.9MiB / 3GiB",
+                               "memory_limit":  "27.44%",
+                               "cpu_percent":  "348.64%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:20.3201422Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "57.49MiB / 512MiB",
+                               "memory_limit":  "11.23%",
+                               "cpu_percent":  "93.67%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:20.3206527Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "222.1MiB / 768MiB",
+                               "memory_limit":  "28.92%",
+                               "cpu_percent":  "11.85%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:20.3206527Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "366.1MiB / 1.5GiB",
+                               "memory_limit":  "23.83%",
+                               "cpu_percent":  "10.46%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:20.3216723Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.015GiB / 1.5GiB",
+                               "memory_limit":  "67.68%",
+                               "cpu_percent":  "2.38%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:23.3801045Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "131.7MiB / 1GiB",
+                               "memory_limit":  "12.86%",
+                               "cpu_percent":  "0.65%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:23.3806559Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "866.1MiB / 3GiB",
+                               "memory_limit":  "28.19%",
+                               "cpu_percent":  "342.99%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:23.3811997Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.56MiB / 512MiB",
+                               "memory_limit":  "7.53%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:23.3817366Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "222.2MiB / 768MiB",
+                               "memory_limit":  "28.93%",
+                               "cpu_percent":  "4.71%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:23.3828204Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "366.2MiB / 1.5GiB",
+                               "memory_limit":  "23.84%",
+                               "cpu_percent":  "0.65%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:23.3834056Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.74%",
+                               "cpu_percent":  "3.90%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:26.7491383Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "132.2MiB / 1GiB",
+                               "memory_limit":  "12.91%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:26.7496818Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "911.1MiB / 3GiB",
+                               "memory_limit":  "29.66%",
+                               "cpu_percent":  "381.52%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:26.7502093Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "49.31MiB / 512MiB",
+                               "memory_limit":  "9.63%",
+                               "cpu_percent":  "13.61%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:26.7507606Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "221.5MiB / 768MiB",
+                               "memory_limit":  "28.84%",
+                               "cpu_percent":  "11.85%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:26.7507606Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "366.7MiB / 1.5GiB",
+                               "memory_limit":  "23.87%",
+                               "cpu_percent":  "1.72%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:26.7513172Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.015GiB / 1.5GiB",
+                               "memory_limit":  "67.68%",
+                               "cpu_percent":  "1.91%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:30.1690387Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "132.1MiB / 1GiB",
+                               "memory_limit":  "12.90%",
+                               "cpu_percent":  "10.04%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:30.1695838Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "943.4MiB / 3GiB",
+                               "memory_limit":  "30.71%",
+                               "cpu_percent":  "353.91%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:30.1701401Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.77MiB / 512MiB",
+                               "memory_limit":  "7.57%",
+                               "cpu_percent":  "19.77%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:30.1705956Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "222.1MiB / 768MiB",
+                               "memory_limit":  "28.92%",
+                               "cpu_percent":  "11.09%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:30.1711095Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "368MiB / 1.5GiB",
+                               "memory_limit":  "23.96%",
+                               "cpu_percent":  "4.37%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:30.1711095Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.72%",
+                               "cpu_percent":  "4.83%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:33.2153459Z",
+                               "container":  "de-platform-dbt-run-e7628766e1b2",
+                               "memory_usage":  "132.5MiB / 1GiB",
+                               "memory_limit":  "12.94%",
+                               "cpu_percent":  "2.83%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:33.2153459Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "960.5MiB / 3GiB",
+                               "memory_limit":  "31.27%",
+                               "cpu_percent":  "0.84%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:33.2158669Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "38.32MiB / 512MiB",
+                               "memory_limit":  "7.48%",
+                               "cpu_percent":  "0.00%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:33.2158669Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "222.1MiB / 768MiB",
+                               "memory_limit":  "28.92%",
+                               "cpu_percent":  "2.85%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:33.2158669Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "368.7MiB / 1.5GiB",
+                               "memory_limit":  "24.01%",
+                               "cpu_percent":  "0.48%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:33.2158669Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.74%",
+                               "cpu_percent":  "1.74%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:36.4726909Z",
+                               "container":  "de-platform-spark-thrift-1",
+                               "memory_usage":  "949.4MiB / 3GiB",
+                               "memory_limit":  "30.91%",
+                               "cpu_percent":  "0.34%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:36.4726909Z",
+                               "container":  "de-platform-readiness-1",
+                               "memory_usage":  "63.81MiB / 512MiB",
+                               "memory_limit":  "12.46%",
+                               "cpu_percent":  "94.06%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:36.4732284Z",
+                               "container":  "de-platform-catalog-1",
+                               "memory_usage":  "222MiB / 768MiB",
+                               "memory_limit":  "28.91%",
+                               "cpu_percent":  "4.02%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:36.4732284Z",
+                               "container":  "de-platform-seaweedfs-1",
+                               "memory_usage":  "367.6MiB / 1.5GiB",
+                               "memory_limit":  "23.93%",
+                               "cpu_percent":  "0.54%"
+                           },
+                           {
+                               "sampled_at_utc":  "2026-10-28T15:35:36.4732284Z",
+                               "container":  "de-platform-kafka-1",
+                               "memory_usage":  "1.016GiB / 1.5GiB",
+                               "memory_limit":  "67.71%",
+                               "cpu_percent":  "1.95%"
+                           }
+                       ],
+    "memory_sampler_errors":  [
+
+                              ],
+    "memory_summary":  {
+                           "sample_count":  95,
+                           "per_container_peaks":  [
+                                                       {
+                                                           "container":  "de-platform-spark-thrift-1",
+                                                           "sample_count":  16,
+                                                           "peak_bytes":  1007157248,
+                                                           "peak_usage":  "960.5MiB / 3GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:35:33.2153459Z",
+                                                           "memory_limit_percent_at_peak":  "31.27%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-readiness-1",
+                                                           "sample_count":  16,
+                                                           "peak_bytes":  77678510,
+                                                           "peak_usage":  "74.08MiB / 512MiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:35:13.1952212Z",
+                                                           "memory_limit_percent_at_peak":  "14.47%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-catalog-1",
+                                                           "sample_count":  16,
+                                                           "peak_bytes":  232993587,
+                                                           "peak_usage":  "222.2MiB / 768MiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:35:23.3817366Z",
+                                                           "memory_limit_percent_at_peak":  "28.93%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-seaweedfs-1",
+                                                           "sample_count":  16,
+                                                           "peak_bytes":  386609971,
+                                                           "peak_usage":  "368.7MiB / 1.5GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:35:33.2158669Z",
+                                                           "memory_limit_percent_at_peak":  "24.01%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-kafka-1",
+                                                           "sample_count":  16,
+                                                           "peak_bytes":  1095216660,
+                                                           "peak_usage":  "1.02GiB / 1.5GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:34:50.1527786Z",
+                                                           "memory_limit_percent_at_peak":  "67.99%"
+                                                       },
+                                                       {
+                                                           "container":  "de-platform-dbt-run-e7628766e1b2",
+                                                           "sample_count":  15,
+                                                           "peak_bytes":  138936320,
+                                                           "peak_usage":  "132.5MiB / 1GiB",
+                                                           "peak_sampled_at_utc":  "2026-10-28T15:35:33.2153459Z",
+                                                           "memory_limit_percent_at_peak":  "12.94%"
+                                                       }
+                                                   ],
+                           "peak_container":  "de-platform-kafka-1",
+                           "peak_memory_bytes":  1095216660,
+                           "peak_memory_usage":  "1.02GiB / 1.5GiB",
+                           "sampling_errors":  [
+
+                                               ]
+                       },
+    "dbt_run_results_path":  "dbt/target/run_results.json",
+    "dbt_summary":  {
+                        "models":  11,
+                        "tests":  29,
+                        "generic_and_singular_tests":  28,
+                        "unit_tests":  1,
+                        "seeds":  3,
+                        "pass_count":  14,
+                        "fail_count":  1,
+                        "test_pass_count":  8,
+                        "test_fail_count":  1,
+                        "model_pass_count":  3,
+                        "model_fail_count":  0,
+                        "per_node_timing":  [
+                                                {
+                                                    "unique_id":  "seed.phase3_taxi.payment_type",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  7.765138149261475,
+                                                    "message":  "INSERT 7"
+                                                },
+                                                {
+                                                    "unique_id":  "seed.phase3_taxi.rate_code",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  1.2146308422088623,
+                                                    "message":  "INSERT 7"
+                                                },
+                                                {
+                                                    "unique_id":  "seed.phase3_taxi.taxi_zone_lookup",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  2.966794729232788,
+                                                    "message":  "INSERT 265"
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_payment_type",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  3.340116262435913,
+                                                    "message":  "OK"
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_rate_code",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  1.0231952667236328,
+                                                    "message":  "OK"
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_zone",
+                                                    "status":  "success",
+                                                    "execution_time_seconds":  1.092897653579712,
+                                                    "message":  "OK"
+                                                },
+                                                {
+                                                    "unique_id":  "unit_test.phase3_taxi.stg_trips.validity_rule_codes_from_labelled_fixtures",
+                                                    "status":  "error",
+                                                    "execution_time_seconds":  3.158562421798706,
+                                                    "message":  "Runtime Error in unit_test validity_rule_codes_from_labelled_fixtures (models/unit_tests.yml)\n  An error occurred during execution of unit test \u0027validity_rule_codes_from_labelled_fixtures\u0027. There may be an error in the unit test definition: check the data types.\n   Compilation Error\n    \u0027NoneType\u0027 object is not iterable\n    \n    \u003e in macro run_query (macros/etc/statement.sql)\n    \u003e called by macro materialization_unit_default (macros/materializations/tests/unit.sql)\n    \u003e called by \u003cUnknown\u003e"
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.stg_trips",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_dim_payment_type_payment_type_key__0__1__2__3__4__5__6.6f2aab13c5",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  1.8980207443237305,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_payment_type_payment_type_key.4606a9d7ca",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.5421817302703857,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_payment_type_payment_type_key.363fd354bd",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  1.3668930530548096,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_dim_rate_code_rate_code_key__1__2__3__4__5__6__99.8ae2e157c0",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.693986177444458,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_rate_code_rate_code_key.91804e0970",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.576582670211792,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_rate_code_rate_code_key.4215312dfa",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.7803854942321777,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_zone_zone_id.3a05163d64",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.5026648044586182,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_zone_zone_id.1c0e8418c5",
+                                                    "status":  "pass",
+                                                    "execution_time_seconds":  0.8669033050537109,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_stg_trips_event_id.91ef93c564",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_stg_trips_event_id.e180dba690",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.dim_date",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.silver_trips",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.silver_trips_quarantine",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_date_date_day.e3f312efb2",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_dim_date_date_key.881d0a31b6",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_date_date_day.d56fd19199",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_dim_date_date_key.0869fd48f9",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_silver_trips_event_id.d57df63dbc",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_silver_trips_event_id.d56b577fcb",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.distinct_bronze_reconciliation",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_silver_trips_quarantine_event_id.a47e9ba876",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_silver_trips_quarantine_event_id.2166a2e9f2",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.fact_trips",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_fact_trips_payment_type_key__0__1__2__3__4__5__6.9cd1b98f25",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.accepted_values_fact_trips_rate_code_key__1__2__3__4__5__6__99.60e751b101",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.not_null_fact_trips_event_id.7fe864baa3",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_.90eb5833fa",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_.e2b22a095c",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_.497ae32f88",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_.f7e84bda8c",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_.51c7b2adc0",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "test.phase3_taxi.unique_fact_trips_event_id.6e35ba9eff",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.mart_daily_revenue_by_borough",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.mart_hourly_demand_by_zone",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                },
+                                                {
+                                                    "unique_id":  "model.phase3_taxi.mart_top_pickup_zones_daily",
+                                                    "status":  "skipped",
+                                                    "execution_time_seconds":  0,
+                                                    "message":  null
+                                                }
+                                            ]
+                    },
+    "log_path":  "logs/phase3_dbt_build_attempt5.log",
+    "finished_at_utc":  "2026-10-28T15:35:38.1150346Z"
+}

@@ -1,0 +1,198 @@
+{
+  "table": "phase1.bronze.taxi_trips_raw",
+  "status": "passed",
+  "started_at_utc": "2026-10-23T16:21:49.327Z",
+  "settings": {
+    "rewrite_data_files": {
+      "target-file-size-bytes": "134217728"
+    },
+    "expire_snapshots_older_than_seconds": 1,
+    "aggregate_query_repetitions": 3
+  },
+  "before": {
+    "data_file_count": 181,
+    "average_data_file_size_bytes": 737399.2817679557,
+    "snapshot_count": 106,
+    "aggregate_query_seconds": [
+      5.6743732710001495,
+      2.563345444999868,
+      2.061704046000159
+    ],
+    "aggregate_query_median_seconds": 2.563345444999868,
+    "aggregate_rows": [
+      {
+        "event_date": "2002-12-31",
+        "rows": 28,
+        "total_amount": 0.0
+      },
+      {
+        "event_date": "2009-01-01",
+        "rows": 14,
+        "total_amount": 131.60000000000002
+      },
+      {
+        "event_date": "2023-12-31",
+        "rows": 140,
+        "total_amount": 3144.68
+      },
+      {
+        "event_date": "2024-01-01",
+        "rows": 986930,
+        "total_amount": 29998103.1000008
+      },
+      {
+        "event_date": "2024-01-02",
+        "rows": 482737,
+        "total_amount": 14212808.869999118
+      },
+      {
+        "event_date": "2024-01-03",
+        "rows": 80479,
+        "total_amount": 2300600.939999922
+      },
+      {
+        "event_date": "2024-01-04",
+        "rows": 100299,
+        "total_amount": 2726684.5399999535
+      },
+      {
+        "event_date": "2024-01-05",
+        "rows": 100095,
+        "total_amount": 2644856.4099999284
+      },
+      {
+        "event_date": "2024-01-06",
+        "rows": 91926,
+        "total_amount": 2313466.639999941
+      },
+      {
+        "event_date": "2024-01-07",
+        "rows": 64958,
+        "total_amount": 1833939.5599999637
+      },
+      {
+        "event_date": "2024-01-08",
+        "rows": 77932,
+        "total_amount": 2158361.8899999377
+      },
+      {
+        "event_date": "2024-01-09",
+        "rows": 86587,
+        "total_amount": 2194694.1499999855
+      },
+      {
+        "event_date": "2024-01-10",
+        "rows": 92018,
+        "total_amount": 2468442.199999987
+      },
+      {
+        "event_date": "2024-01-11",
+        "rows": 101688,
+        "total_amount": 2809528.9699999066
+      },
+      {
+        "event_date": "2024-01-12",
+        "rows": 60162,
+        "total_amount": 1673389.7999999835
+      }
+    ]
+  },
+  "rewrite": {
+    "status": "passed"
+  },
+  "expire_snapshots": {
+    "status": "passed",
+    "older_than_utc": "2026-10-23 16:22:26",
+    "retain_last": 1
+  },
+  "after": {
+    "data_file_count": 27,
+    "average_data_file_size_bytes": 4792065.740740741,
+    "snapshot_count": 1,
+    "aggregate_query_seconds": [
+      0.8193981740005256,
+      0.6978203500002564,
+      0.6280955330003053
+    ],
+    "aggregate_query_median_seconds": 0.6978203500002564,
+    "aggregate_rows": [
+      {
+        "event_date": "2002-12-31",
+        "rows": 28,
+        "total_amount": 0.0
+      },
+      {
+        "event_date": "2009-01-01",
+        "rows": 14,
+        "total_amount": 131.60000000000002
+      },
+      {
+        "event_date": "2023-12-31",
+        "rows": 140,
+        "total_amount": 3144.679999999996
+      },
+      {
+        "event_date": "2024-01-01",
+        "rows": 986930,
+        "total_amount": 29998103.10003079
+      },
+      {
+        "event_date": "2024-01-02",
+        "rows": 482737,
+        "total_amount": 14212808.87000033
+      },
+      {
+        "event_date": "2024-01-03",
+        "rows": 80479,
+        "total_amount": 2300600.939999861
+      },
+      {
+        "event_date": "2024-01-04",
+        "rows": 100299,
+        "total_amount": 2726684.5399997937
+      },
+      {
+        "event_date": "2024-01-05",
+        "rows": 100095,
+        "total_amount": 2644856.4099998274
+      },
+      {
+        "event_date": "2024-01-06",
+        "rows": 91926,
+        "total_amount": 2313466.6399999517
+      },
+      {
+        "event_date": "2024-01-07",
+        "rows": 64958,
+        "total_amount": 1833939.559999986
+      },
+      {
+        "event_date": "2024-01-08",
+        "rows": 77932,
+        "total_amount": 2158361.8899999666
+      },
+      {
+        "event_date": "2024-01-09",
+        "rows": 86587,
+        "total_amount": 2194694.149999955
+      },
+      {
+        "event_date": "2024-01-10",
+        "rows": 92018,
+        "total_amount": 2468442.199999979
+      },
+      {
+        "event_date": "2024-01-11",
+        "rows": 101688,
+        "total_amount": 2809528.969999781
+      },
+      {
+        "event_date": "2024-01-12",
+        "rows": 60162,
+        "total_amount": 1673389.7999999835
+      }
+    ]
+  },
+  "elapsed_seconds": 53.77482068500012,
+  "finished_at_utc": "2026-10-23T16:22:43.097Z"
+}

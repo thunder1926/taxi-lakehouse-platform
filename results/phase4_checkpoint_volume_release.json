@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "captured_at_utc": "2026-11-14T08:38:49.5107190Z",
+  "volume": "de-platform_bronze-checkpoints",
+  "attached_containers": [],
+  "release_commands": [
+    "docker compose --profile orchestrate stop dagster-code dagster-daemon",
+    "docker compose --profile orchestrate rm -f dagster-code dagster-daemon"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "status": "passed",
+  "requested_rate_rows_per_second": 40000,
+  "rows_requested": 100000,
+  "machine_source": "results/phase2_machine_spec.json",
+  "note": "This is an additional plateau probe after the serialized 2.7 benchmark.",
+  "start_utc": "2026-10-23T16:26:01.068Z",
+  "producer_end_utc": "2026-10-23T16:26:47.891Z",
+  "end_utc": "2026-10-23T16:26:54.359Z",
+  "start_kafka_end_offsets": {
+    "1": 804965,
+    "0": 813070,
+    "2": 807966
+  },
+  "final_kafka_end_offsets": {
+    "1": 838083,
+    "0": 846683,
+    "2": 841235
+  },
+  "producer": {
+    "status": "sent",
+    "rows_sent": 100000,
+    "elapsed_seconds": 43.79676328499954,
+    "achieved_rate_rows_per_second": 2283.273751287693,
+    "arguments": {
+      "file": "/data/yellow_tripdata_2024-01.parquet",
+      "rate": 40000.0,
+      "max_rows": 100000,
+      "start_row": 0,
+      "end_row": 100000,
+      "bootstrap_servers": "kafka:29092",
+      "topic": "taxi.trips.raw"
+    },
+    "result_file": "results/producer_20261023T162647_402351246.json"
+  },
+  "kafka_offset_delta_rows": 100000,
+  "catch_up": {
+    "status": "passed",
+    "observations": [
+      {
+        "at_utc": "2026-10-23T16:26:48.013Z",
+        "lag_by_partition": {
+          "1": 4596,
+          "0": 4676,
+          "2": 4712
+        }
+      },
+      {
+        "at_utc": "2026-10-23T16:26:50.128Z",
+        "lag_by_partition": {
+          "1": 4596,
+          "0": 4676,
+          "2": 4712
+        }
+      },
+      {
+        "at_utc": "2026-10-23T16:26:52.245Z",
+        "lag_by_partition": {
+          "1": 4596,
+          "0": 4676,
+          "2": 4712
+        }
+      },
+      {
+        "at_utc": "2026-10-23T16:26:54.359Z",
+        "lag_by_partition": {
+          "1": 0,
+          "0": 0,
+          "2": 0
+        }
+      }
+    ]
+  },
+  "query_progress": [
+    {
+      "timestamp": "2026-10-23T16:26:10.002Z",
+      "batch_id": 194,
+      "num_input_rows": 55566,
+      "input_rows_per_second": 5555.488902219556,
+      "processed_rows_per_second": 12428.092149407292,
+      "trigger_execution_ms": 4471,
+      "source_offsets": {
+        "2": 817181,
+        "1": 814247,
+        "0": 822356
+      }
+    },
+    {
+      "timestamp": "2026-10-23T16:26:20.000Z",
+      "batch_id": 195,
+      "num_input_rows": 40436,
+      "input_rows_per_second": 4044.4088817763554,
+      "processed_rows_per_second": 14487.997133643856,
+      "trigger_execution_ms": 2791,
+      "source_offsets": {
+        "2": 823907,
+        "1": 820817,
+        "0": 829278
+      }
+    },
+    {
+      "timestamp": "2026-10-23T16:26:30.001Z",
+      "batch_id": 196,
+      "num_input_rows": 41214,
+      "input_rows_per_second": 4120.987901209879,
+      "processed_rows_per_second": 8469.790382244144,
+      "trigger_execution_ms": 4866,
+      "source_offsets": {
+        "2": 830776,
+        "1": 827669,
+        "0": 836164
+      }
+    },
+    {
+      "timestamp": "2026-10-23T16:26:40.000Z",
+      "batch_id": 197,
+      "num_input_rows": 34816,
+      "input_rows_per_second": 3481.9481948194816,
+      "processed_rows_per_second": 13664.050235478806,
+      "trigger_execution_ms": 2548,
+      "source_offsets": {
+        "2": 836523,
+        "1": 833487,
+        "0": 842007
+      }
+    },
+    {
+      "timestamp": "2026-10-23T16:26:50.000Z",
+      "batch_id": 198,
+      "num_input_rows": 27968,
+      "input_rows_per_second": 2796.8,
+      "processed_rows_per_second": 8594.960049170251,
+      "trigger_execution_ms": 3254,
+      "source_offsets": {
+        "2": 841235,
+        "1": 838083,
+        "0": 846683
+      }
+    }
+  ],
+  "sustained_rows_per_second": 1876.4894635116625,
+  "sampler_sample_count": 16,
+  "peak_container_memory": {
+    "de-platform-bronze-stream-1": {
+      "peak_bytes": 1890859352,
+      "peak_sample": "1.761GiB / 3GiB",
+      "peak_cpu_percent": 194.79,
+      "mean_cpu_percent": 49.0775
+    },
+    "de-platform-readiness-1": {
+      "peak_bytes": 62327357,
+      "peak_sample": "59.44MiB / 512MiB",
+      "peak_cpu_percent": 95.26,
+      "mean_cpu_percent": 31.60875
+    },
+    "de-platform-catalog-1": {
+      "peak_bytes": 200173158,
+      "peak_sample": "190.9MiB / 768MiB",
+      "peak_cpu_percent": 16.18,
+      "mean_cpu_percent": 5.250625
+    },
+    "de-platform-seaweedfs-1": {
+      "peak_bytes": 759798169,
+      "peak_sample": "724.6MiB / 1.5GiB",
+      "peak_cpu_percent": 17.79,
+      "mean_cpu_percent": 2.5637499999999998
+    },
+    "de-platform-kafka-1": {
+      "peak_bytes": 1181116006,
+      "peak_sample": "1.1GiB / 1.5GiB",
+      "peak_cpu_percent": 17.25,
+      "mean_cpu_percent": 6.686875
+    },
+    "de-platform-producer-run-68bdcb4361cd": {
+      "peak_bytes": 121634816,
+      "peak_sample": "116MiB / 1GiB",
+      "peak_cpu_percent": 103.68,
+      "mean_cpu_percent": 98.55285714285715
+    }
+  }
+}

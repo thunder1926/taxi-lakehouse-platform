@@ -1,0 +1,16 @@
+unit_tests:
+  - name: validity_rule_codes_from_labelled_fixtures
+    description: Each row isolates one configured rule violation; the valid control row has no violations.
+    model: trip_quality_rules
+    given:
+      - input: source('bronze', 'taxi_trips_raw')
+        format: csv
+        fixture: phase3_quality_rules
+      - input: ref('taxi_zone_lookup')
+        rows:
+          - {LocationID: 1, Borough: Manhattan, Zone: TestPickup, service_zone: Yellow}
+          - {LocationID: 2, Borough: Queens, Zone: TestDropoff, service_zone: Boro Zone}
+    expect:
+      format: sql
+      fixture: phase3_quality_rules_expected
+

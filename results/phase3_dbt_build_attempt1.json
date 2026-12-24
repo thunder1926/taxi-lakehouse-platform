@@ -1,0 +1,16 @@
+﻿{
+    "status":  "failed",
+    "started_at_utc":  "2026-10-28T15:31:15.0573914Z",
+    "command":  "docker compose --profile transform run --rm dbt build --no-use-colors",
+    "error":  " Container de-platform-catalog-1 Running ",
+    "memory_samples":  [
+
+                       ],
+    "memory_sampler_errors":  [
+                                  "Container memory sampler did not start"
+                              ],
+    "memory_sample_error":  "Container memory sampler collected zero samples",
+    "run_results_missing":  true,
+    "log_path":  "logs/phase3_dbt_build_attempt1.log",
+    "finished_at_utc":  "2026-10-28T15:31:17.4641269Z"
+}

@@ -1,0 +1,13 @@
+﻿{
+    "status":  "failed",
+    "run_number":  1,
+    "started_at_utc":  "2026-11-02T16:09:41.9481003Z",
+    "shared_progress_file_used":  false,
+    "checkpoint_samples":  [
+
+                           ],
+    "warmup_start_requested_at_utc":  "2026-11-02T16:09:41.9596201Z",
+    "error":  " Container de-platform-catalog-1 Running ",
+    "stream_logs_error":  "Ivy Default Cache set to: /tmp/spark-ivy/cache",
+    "finished_at_utc":  "2026-11-02T16:09:44.4883375Z"
+}

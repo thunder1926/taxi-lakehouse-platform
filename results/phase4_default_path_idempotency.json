@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "all_tables_match_baseline": true,
+  "comparison": {
+    "silver_trips": {
+      "row_count_baseline": 2964489,
+      "row_count_idempotent": 2964489,
+      "row_count_match": true,
+      "hash_baseline": "22105507484327862508732",
+      "hash_idempotent": "22105507484327862508732",
+      "hash_match": true,
+      "columns_match": true
+    },
+    "silver_trips_quarantine": {
+      "row_count_baseline": 135,
+      "row_count_idempotent": 135,
+      "row_count_match": true,
+      "hash_baseline": "-1595560552976979781",
+      "hash_idempotent": "-1595560552976979781",
+      "hash_match": true,
+      "columns_match": true
+    },
+    "fact_trips": {
+      "row_count_baseline": 2964489,
+      "row_count_idempotent": 2964489,
+      "row_count_match": true,
+      "hash_baseline": "-637214095305796457899",
+      "hash_idempotent": "-637214095305796457899",
+      "hash_match": true,
+      "columns_match": true
+    },
+    "mart_daily_revenue_by_borough": {
+      "row_count_baseline": 245,
+      "row_count_idempotent": 245,
+      "row_count_match": true,
+      "hash_baseline": "-87064410002850733395",
+      "hash_idempotent": "-87064410002850733395",
+      "hash_match": true,
+      "columns_match": true
+    },
+    "mart_hourly_demand_by_zone": {
+      "row_count_baseline": 77517,
+      "row_count_idempotent": 77517,
+      "row_count_match": true,
+      "hash_baseline": "-1078461868708521105827",
+      "hash_idempotent": "-1078461868708521105827",
+      "hash_match": true,
+      "columns_match": true
+    },
+    "mart_top_pickup_zones_daily": {
+      "row_count_baseline": 310,
+      "row_count_idempotent": 310,
+      "row_count_match": true,
+      "hash_baseline": "-9866529195604805354",
+      "hash_idempotent": "-9866529195604805354",
+      "hash_match": true,
+      "columns_match": true
+    }
+  }
+}

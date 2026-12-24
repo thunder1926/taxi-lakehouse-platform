@@ -1,0 +1,17 @@
+﻿{
+    "status":  "failed",
+    "started_at_utc":  "2026-10-27T16:02:11.7913414Z",
+    "progress_samples":  0,
+    "observations":  [
+
+                     ],
+    "old_container_id":  "04d4fa6cfec6d2f14c3260d879e30e35032d1cc260d05832cd7b8ea44ad6ba47",
+    "old_kafka_end_offsets":  {
+                                  "2":  333415,
+                                  "1":  332725,
+                                  "0":  333861
+                              },
+    "error":  " Container de-platform-bronze-stream-1 Stopping ",
+    "stream_logs_tail":  "Error response from daemon: No such container: de-platform-bronze-stream-1",
+    "finished_at_utc":  "2026-10-27T16:02:37.4464206Z"
+}

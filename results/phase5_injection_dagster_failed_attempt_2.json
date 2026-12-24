@@ -1,0 +1,14 @@
+{
+  "status": "failed_attempt",
+  "error": "DagsterInvariantViolationError: Error with output for op \"demo_gold_fact\": received Output object for output 'result' which does not have an Output annotation. Annotation has type dict[str, typing.Any].",
+  "log": "logs/phase5_injection_dagster_retry.stderr.log",
+  "demo_gold_fact_rows_after_attempt": 20000,
+  "rows_by_partition": [
+    {
+      "rows": 20000,
+      "partition_key": "clean_control_seed_20270101"
+    }
+  ],
+  "fact_model_was_reached": true,
+  "code_correction": "Removed dict return annotation from demo_gold_fact; successful rerun uses clean_control_seed_20270102 because the failed attempt already materialized seed 20270101."
+}

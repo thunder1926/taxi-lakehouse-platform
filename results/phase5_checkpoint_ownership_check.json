@@ -1,0 +1,126 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-27T08:28:36.6286834Z",
+  "volume_name": "de-platform_bronze-checkpoints",
+  "volume_read_only_inspection": true,
+  "checkpoint_owner_group": {
+    "top_level": "185:0",
+    "bronze": "185:0",
+    "offsets": "185:0",
+    "commits": "185:0",
+    "sources": "185:0",
+    "sources_partition_dir": "185:0",
+    "newest_sample_files": [
+      {
+        "path": "bronze/commits/279",
+        "owner_group": "185:0"
+      },
+      {
+        "path": "bronze/commits/.279.crc",
+        "owner_group": "185:0"
+      },
+      {
+        "path": "bronze/offsets/279",
+        "owner_group": "185:0"
+      },
+      {
+        "path": "bronze/offsets/.279.crc",
+        "owner_group": "185:0"
+      },
+      {
+        "path": "bronze/sources/0/0",
+        "owner_group": "185:0"
+      },
+      {
+        "path": "bronze/sources/0/.0.crc",
+        "owner_group": "185:0"
+      }
+    ],
+    "prior_record": "docs/DECISIONS.md records Spark UID 185; no earlier file records numeric UID:GID 185:0."
+  },
+  "checkpoint_layout": {
+    "directories": [
+      "bronze/offsets",
+      "bronze/commits",
+      "bronze/sources",
+      "bronze/sources/0"
+    ],
+    "offsets_highest_batch": 279,
+    "commits_highest_batch": 279,
+    "sources_entries": [
+      "sources/0/0",
+      "sources/0/.0.crc"
+    ]
+  },
+  "offset_consistency": {
+    "checkpoint_latest": [
+      {
+        "partition": 0,
+        "end_offset": 1014571
+      },
+      {
+        "partition": 1,
+        "end_offset": 1013823
+      },
+      {
+        "partition": 2,
+        "end_offset": 1013263
+      }
+    ],
+    "kafka_end_offsets": [
+      {
+        "partition": 0,
+        "end_offset": 1014571
+      },
+      {
+        "partition": 1,
+        "end_offset": 1013823
+      },
+      {
+        "partition": 2,
+        "end_offset": 1013263
+      }
+    ],
+    "lag_by_partition": [
+      {
+        "partition": 0,
+        "lag": 0
+      },
+      {
+        "partition": 1,
+        "lag": 0
+      },
+      {
+        "partition": 2,
+        "lag": 0
+      }
+    ]
+  },
+  "bronze_stream": {
+    "status": "running",
+    "restart_count": 0,
+    "started_at": "2026-11-27T06:59:54.061894864Z",
+    "exceptions_since_checkpoint_init_time": false,
+    "log_observation": "Logs since 2026-11-27T08:18:47Z showed Kafka connection retry WARN lines during broker recreation and no ERROR, Exception, FATAL, Traceback, or UnknownHost lines."
+  },
+  "read_only_counts": {
+    "bronze_rows": 3041657,
+    "bronze_distinct_event_ids": 2964624,
+    "bronze_rows_expected": 3041657,
+    "bronze_distinct_event_ids_expected": 2964624,
+    "rejects_rows": 0,
+    "rejects_table": "phase1.bronze.taxi_trips_rejects",
+    "silver": 2964489,
+    "quarantine": 135,
+    "fact": 2964489,
+    "mart_borough": 245,
+    "mart_hourly": 77517,
+    "mart_top_pickup": 310
+  },
+  "comparison": {
+    "prior_bronze_rows": "results/phase4_partition_replay_dupes.json bronze_after.rows=3041657",
+    "phase4_invariants": "results/phase4_bronze_invariants.json",
+    "all_requested_counts_match": true
+  },
+  "checkpoint_init_interpretation": "Expected Compose initialization; read-only inspection confirms existing owner/group 185:0."
+}

@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-10-23T15:31:43.6190254Z",
+  "host_logical_cpu_cores": 8.0,
+  "host_installed_ram_bytes": 16952647680,
+  "docker_engine_cpu_cores": 8,
+  "docker_engine_memory_bytes": 8214212608,
+  "docker_engine_os": "Docker Desktop (containerized)",
+  "docker_compose_service_memory_limits": {
+    "bronze-stream": "3221225472",
+    "catalog": "805306368",
+    "checkpoint-init": "134217728",
+    "init": "536870912",
+    "kafka": "1610612736",
+    "producer": "1073741824",
+    "readiness": "536870912",
+    "s3-config": "536870912",
+    "seaweedfs": "1610612736",
+    "spark": "3221225472",
+    "spark-thrift": "3221225472"
+  }
+}

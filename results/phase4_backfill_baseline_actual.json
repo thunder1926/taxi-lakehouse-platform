@@ -1,0 +1,182 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-15T15:27:39.885735+00:00",
+  "purpose": "Phase 4.0a baseline: business-column checksums excluding kafka coordinates, kafka_timestamp, and ingested_at",
+  "tables": {
+    "silver_trips": {
+      "table": "silver.silver_trips",
+      "row_count": 2964489,
+      "business_columns": [
+        "event_id",
+        "vendor_id",
+        "pickup_datetime",
+        "dropoff_datetime",
+        "passenger_count",
+        "trip_distance",
+        "rate_code",
+        "store_and_fwd_flag",
+        "pickup_location_id",
+        "dropoff_location_id",
+        "payment_type",
+        "fare_amount",
+        "extra",
+        "mta_tax",
+        "tip_amount",
+        "tolls_amount",
+        "improvement_surcharge",
+        "total_amount",
+        "congestion_surcharge",
+        "airport_fee",
+        "event_time",
+        "schema_version",
+        "original_values_json",
+        "matched_pickup_location_id",
+        "matched_dropoff_location_id",
+        "rule_violations",
+        "quality_flags"
+      ],
+      "excluded_ingestion_columns": [
+        "kafka_topic",
+        "kafka_partition",
+        "kafka_offset",
+        "kafka_timestamp",
+        "ingested_at"
+      ],
+      "business_hash_sum": "22105507484327862508732"
+    },
+    "silver_trips_quarantine": {
+      "table": "silver.silver_trips_quarantine",
+      "row_count": 135,
+      "business_columns": [
+        "event_id",
+        "vendor_id",
+        "pickup_datetime",
+        "dropoff_datetime",
+        "passenger_count",
+        "trip_distance",
+        "rate_code",
+        "store_and_fwd_flag",
+        "pickup_location_id",
+        "dropoff_location_id",
+        "payment_type",
+        "fare_amount",
+        "extra",
+        "mta_tax",
+        "tip_amount",
+        "tolls_amount",
+        "improvement_surcharge",
+        "total_amount",
+        "congestion_surcharge",
+        "airport_fee",
+        "event_time",
+        "schema_version",
+        "original_values_json",
+        "matched_pickup_location_id",
+        "matched_dropoff_location_id",
+        "rule_violations",
+        "quality_flags"
+      ],
+      "excluded_ingestion_columns": [
+        "kafka_topic",
+        "kafka_partition",
+        "kafka_offset",
+        "kafka_timestamp",
+        "ingested_at"
+      ],
+      "business_hash_sum": "-1595560552976979781"
+    },
+    "fact_trips": {
+      "table": "gold.fact_trips",
+      "row_count": 2964489,
+      "business_columns": [
+        "event_id",
+        "pickup_date_key",
+        "pickup_zone_key",
+        "dropoff_zone_key",
+        "payment_type_key",
+        "rate_code_key",
+        "pickup_date",
+        "pickup_datetime",
+        "dropoff_datetime",
+        "pickup_hour",
+        "passenger_count",
+        "fare_amount",
+        "tip_amount",
+        "tolls_amount",
+        "total_amount",
+        "trip_distance",
+        "duration_minutes",
+        "tip_pct"
+      ],
+      "excluded_ingestion_columns": [
+        "ingested_at"
+      ],
+      "business_hash_sum": "-637214095305796457899"
+    },
+    "mart_daily_revenue_by_borough": {
+      "table": "gold.mart_daily_revenue_by_borough",
+      "row_count": 245,
+      "business_columns": [
+        "pickup_date",
+        "borough",
+        "trip_count",
+        "fare_revenue",
+        "tip_revenue",
+        "toll_revenue",
+        "total_revenue"
+      ],
+      "excluded_ingestion_columns": [],
+      "business_hash_sum": "-87064410002850733395"
+    },
+    "mart_hourly_demand_by_zone": {
+      "table": "gold.mart_hourly_demand_by_zone",
+      "row_count": 77517,
+      "business_columns": [
+        "pickup_date",
+        "pickup_hour",
+        "zone_id",
+        "borough",
+        "zone_name",
+        "trip_count"
+      ],
+      "excluded_ingestion_columns": [],
+      "business_hash_sum": "-1078461868708521105827"
+    },
+    "mart_top_pickup_zones_daily": {
+      "table": "gold.mart_top_pickup_zones_daily",
+      "row_count": 310,
+      "business_columns": [
+        "pickup_date",
+        "zone_id",
+        "borough",
+        "zone_name",
+        "trip_count",
+        "zone_rank"
+      ],
+      "excluded_ingestion_columns": [],
+      "business_hash_sum": "-9866529195604805354"
+    }
+  },
+  "dim_date_baseline": {
+    "table": "gold.dim_date",
+    "row_count": 31,
+    "min_date": "2024-01-01",
+    "max_date": "2024-01-31",
+    "min_date_key": 20240101,
+    "max_date_key": 20240131
+  },
+  "stg_trips_pickup_date_bounds": {
+    "min_pickup_date": "2024-01-01",
+    "max_pickup_date": "2024-01-01"
+  },
+  "expected_row_counts": {
+    "silver_trips": 2964489,
+    "silver_trips_quarantine": 135,
+    "fact_trips": 2964489
+  },
+  "row_count_check": {
+    "silver_trips": "passed",
+    "silver_trips_quarantine": "passed",
+    "fact_trips": "passed"
+  }
+}

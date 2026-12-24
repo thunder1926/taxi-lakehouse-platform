@@ -1,0 +1,23 @@
+﻿{
+    "status":  "passed",
+    "started_at_utc":  "2026-10-28T14:55:27.1345046Z",
+    "delete_poll_samples":  1,
+    "delete_output":  "",
+    "create_output":  "WARNING: Due to limitations in metric names, topics with a period (\u0027.\u0027) or underscore (\u0027_\u0027) could collide. To avoid issues it is best to use either, but not both.\nCreated topic taxi.trips.raw.",
+    "describe_output":  "Topic: taxi.trips.raw\tTopicId: k1wtw7mWTG2uCNuMLMBgkg\tPartitionCount: 3\tReplicationFactor: 1\tConfigs: min.insync.replicas=1\n\tTopic: taxi.trips.raw\tPartition: 0\tLeader: 1\tReplicas: 1\tIsr: 1\tElr: \tLastKnownElr: \n\tTopic: taxi.trips.raw\tPartition: 1\tLeader: 1\tReplicas: 1\tIsr: 1\tElr: \tLastKnownElr: \n\tTopic: taxi.trips.raw\tPartition: 2\tLeader: 1\tReplicas: 1\tIsr: 1\tElr: \tLastKnownElr: ",
+    "start_offsets":  [
+                          {
+                              "partition":  0,
+                              "end_offset":  0
+                          },
+                          {
+                              "partition":  1,
+                              "end_offset":  0
+                          },
+                          {
+                              "partition":  2,
+                              "end_offset":  0
+                          }
+                      ],
+    "finished_at_utc":  "2026-10-28T14:55:39.3763546Z"
+}

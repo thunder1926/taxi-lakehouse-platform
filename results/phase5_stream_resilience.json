@@ -1,0 +1,142 @@
+{
+  "started_at_utc": "2026-11-24T08:28:17.6661594Z",
+  "prior_container_restart_count": 35,
+  "pre_fix_unknown_host_lines": [],
+  "previous_harness_attempts": [
+    {
+      "result": "results/phase5_stream_resilience_attempt1.json",
+      "error": "2026-11-14T08:39:35.707768348Z Ivy Default Cache set to: /tmp/spark-ivy/cache"
+    },
+    {
+      "result": "results/phase5_stream_resilience_attempt2.json",
+      "error": "outage observation ended early at 88.1 seconds"
+    }
+  ],
+  "events": [
+    {
+      "time_utc": "2026-11-24T08:28:18.5510627Z",
+      "event": "updated_container_ready_before_outage",
+      "details": {
+        "restart_count": 0,
+        "entrypoint": [
+          "python3",
+          "/workspace/infra/wait_for_dependencies.py"
+        ],
+        "ready_line": "2026-11-24T08:27:31.354094829Z 2026-11-24T08:27:31Z dependencies ready after 577.4 seconds"
+      }
+    },
+    {
+      "time_utc": "2026-11-24T08:28:19.81341Z",
+      "event": "catalog_stopped",
+      "details": {}
+    },
+    {
+      "time_utc": "2026-11-24T08:28:21.1786191Z",
+      "event": "bronze_restarted_during_catalog_outage",
+      "details": {}
+    },
+    {
+      "time_utc": "2026-11-24T08:29:52.7340402Z",
+      "event": "outage_observed_90s",
+      "details": {
+        "seconds": 91.3,
+        "restart_count": 0,
+        "attempt_count": 14
+      }
+    },
+    {
+      "time_utc": "2026-11-24T08:29:54.1893723Z",
+      "event": "catalog_started",
+      "details": {}
+    },
+    {
+      "time_utc": "2026-11-24T08:30:11.9201881Z",
+      "event": "recovered_and_running",
+      "details": {
+        "restart_count": 0,
+        "oom_killed": false,
+        "spark_start_evidence_count": 12,
+        "checkpoint_files": [
+          "/checkpoints/bronze/metadata",
+          "/checkpoints/bronze/offsets/231",
+          "/checkpoints/bronze/offsets/.278.crc",
+          "/checkpoints/bronze/offsets/217",
+          "/checkpoints/bronze/offsets/202",
+          "/checkpoints/bronze/offsets/.262.crc",
+          "/checkpoints/bronze/offsets/195",
+          "/checkpoints/bronze/offsets/.266.crc"
+        ]
+      }
+    }
+  ],
+  "outage_restart_count_before": 0,
+  "outage_restart_count_after": 0,
+  "outage_seconds_observed": 91.3,
+  "outage_attempt_lines": [
+    "2026-11-24T08:28:25.382394802Z 2026-11-24T08:28:25Z dependency attempt 1 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:28:25.382394802Z 2026-11-24T08:28:25Z dependency attempt 1 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:28:30.369508196Z 2026-11-24T08:28:30Z dependency attempt 2 failed: catalog DNS catalog: gaierror: [Errno -2] Name or service not known",
+    "2026-11-24T08:28:30.369508196Z 2026-11-24T08:28:30Z dependency attempt 2 failed: catalog DNS catalog: gaierror: [Errno -2] Name or service not known",
+    "2026-11-24T08:28:36.377057387Z 2026-11-24T08:28:36Z dependency attempt 3 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:28:36.377057387Z 2026-11-24T08:28:36Z dependency attempt 3 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:28:44.385812909Z 2026-11-24T08:28:44Z dependency attempt 4 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:28:56.392395350Z 2026-11-24T08:28:56Z dependency attempt 5 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:28:56.392395350Z 2026-11-24T08:28:56Z dependency attempt 5 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:29:10.401889824Z 2026-11-24T08:29:10Z dependency attempt 6 failed: catalog DNS catalog: gaierror: [Errno -2] Name or service not known",
+    "2026-11-24T08:29:24.412389925Z 2026-11-24T08:29:24Z dependency attempt 7 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:29:24.412389925Z 2026-11-24T08:29:24Z dependency attempt 7 failed: catalog DNS catalog: gaierror: [Errno -5] No address associated with hostname",
+    "2026-11-24T08:29:38.410034988Z 2026-11-24T08:29:38Z dependency attempt 8 failed: catalog DNS catalog: gaierror: [Errno -2] Name or service not known",
+    "2026-11-24T08:29:52.410447635Z 2026-11-24T08:29:52Z dependency attempt 9 failed: catalog DNS catalog: gaierror: [Errno -2] Name or service not known"
+  ],
+  "dependencies_ready_line": "2026-11-24T08:30:02.427028157Z 2026-11-24T08:30:02Z dependencies ready after 101.1 seconds",
+  "spark_start_evidence": [
+    "2026-11-24T08:30:07.863166913Z 26/11/24 08:30:07 INFO SparkContext: Added JAR ",
+    "2026-11-24T08:30:07.868321595Z 26/11/24 08:30:07 INFO SparkContext: Added file ",
+    "2026-11-24T08:30:07.881638302Z 26/11/24 08:30:07 INFO SparkContext: Added file ",
+    "2026-11-24T08:30:07.889271385Z 26/11/24 08:30:07 INFO SparkContext: Added file ",
+    "2026-11-24T08:30:07.898198240Z 26/11/24 08:30:07 INFO SparkContext: Added file ",
+    "2026-11-24T08:30:07.904353624Z 26/11/24 08:30:07 INFO SparkContext: Added file ",
+    "2026-11-24T08:30:07.909854854Z 26/11/24 08:30:07 INFO SparkContext: Added file ",
+    "2026-11-24T08:30:07.945401311Z 26/11/24 08:30:07 INFO SparkContext: Added file ",
+    "2026-11-24T08:30:07.950752571Z 26/11/24 08:30:07 INFO SparkContext: Added file ",
+    "2026-11-24T08:30:07.959634098Z 26/11/24 08:30:07 INFO SparkContext: Added file ",
+    "2026-11-24T08:30:07.965854389Z 26/11/24 08:30:07 INFO SparkContext: Added file ",
+    "2026-11-24T08:30:08.002268530Z 26/11/24 08:30:08 INFO SparkContext: Added file "
+  ],
+  "checkpoint_files": [
+    "/checkpoints/bronze/metadata",
+    "/checkpoints/bronze/offsets/231",
+    "/checkpoints/bronze/offsets/.278.crc",
+    "/checkpoints/bronze/offsets/217",
+    "/checkpoints/bronze/offsets/202",
+    "/checkpoints/bronze/offsets/.262.crc",
+    "/checkpoints/bronze/offsets/195",
+    "/checkpoints/bronze/offsets/.266.crc"
+  ],
+  "healthy": true,
+  "error": null,
+  "completed_at_utc": "2026-11-24T08:30:12.0284226Z",
+  "status": "passed",
+  "final_inspect": {
+    "restart_count": 0,
+    "status": "running",
+    "exit_code": 0,
+    "oom_killed": false
+  },
+  "spark_query_start_evidence": {
+    "log_lines": [
+      "2026-11-24T08:30:02.427028157Z 2026-11-24T08:30:02Z dependencies ready after 101.1 seconds",
+      "2026-11-24T08:30:15.811090794Z 26/11/24 08:30:15 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.",
+      "2026-11-24T08:30:16.486792477Z 26/11/24 08:30:16 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet."
+    ],
+    "process_lines": [
+      "185                 10186               10161               3                   08:28               ?                   00:00:30            /opt/java/openjdk/bin/java -cp /opt/spark/conf:/opt/spark/jars/* -Xmx1g -XX:+IgnoreUnrecognizedVMOptions --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.bas",
+      "185                 14559               10186               0                   08:30               ?                   00:00:01            python3 /workspace/src/spark/bronze_stream.py"
+    ],
+    "container_status": "running",
+    "restart_count": 0,
+    "oom_killed": false,
+    "interpretation": "The wrapper reported dependencies ready; Spark logged ResolveWriteToStream and Kafka AdminClientConfig initialization. docker top showed SparkSubmit Java and bronze_stream.py processes, the container stayed running, and existing checkpoint files were present."
+  },
+  "result_evidence_update_attempt_error": "The initial PowerShell PSCustomObject property assignment failed because spark_query_start_evidence did not exist; Add-Member was used to add the field."
+}

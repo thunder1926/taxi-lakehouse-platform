@@ -1,0 +1,54 @@
+{
+  "status": "completed",
+  "profiled_at_utc": "2026-10-28T15:30:33Z",
+  "source": "phase1.bronze.taxi_trips_raw",
+  "zone_lookup_source": "data/raw/taxi_zone_lookup.csv",
+  "zone_lookup_distinct_ids": 265,
+  "counts": {
+    "bronze_rows": 2964624,
+    "distinct_event_ids": 2964624,
+    "null_pickup_datetime": 0,
+    "null_dropoff_datetime": 0,
+    "dropoff_before_pickup": 56,
+    "duration_over_24_hours": 16,
+    "pickup_outside_january_2024": 18,
+    "negative_fare_amount": 37448,
+    "negative_total_amount": 35504,
+    "negative_trip_distance": 0,
+    "zero_trip_distance": 60371,
+    "nonpositive_trip_distance": 60371,
+    "null_or_zero_passenger_count": 171627,
+    "negative_passenger_count": 0,
+    "null_pickup_location_id": 0,
+    "pickup_location_missing_from_zone_lookup": 0,
+    "null_dropoff_location_id": 0,
+    "dropoff_location_missing_from_zone_lookup": 0,
+    "null_rate_code": 140162,
+    "unsupported_rate_code": 0,
+    "null_payment_type": 0,
+    "unsupported_payment_type": 0,
+    "negative_tip_amount": 102,
+    "negative_tolls_amount": 2035
+  },
+  "trip_distance_distribution_miles": {
+    "quantiles": {
+      "min": 0.0,
+      "p50": 1.68,
+      "p90": 8.41,
+      "p95": 13.66,
+      "p99": 20.0,
+      "p99_9": 29.17,
+      "max": 312722.3
+    },
+    "relative_error": 0.0001
+  },
+  "absurd_trip_distance_rule": {
+    "formula": "ceil(4 * observed p99.9 trip_distance)",
+    "threshold_miles_exclusive": 117.0,
+    "affected_rows": 45
+  },
+  "pickup_datetime_range": {
+    "min": "2002-12-31T22:59:39",
+    "max": "2024-02-01T00:01:15"
+  }
+}

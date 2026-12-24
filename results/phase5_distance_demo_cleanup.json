@@ -1,0 +1,84 @@
+{
+  "action": "drop-demo",
+  "demo_namespace_row_counts_before_drop": [
+    {
+      "namespace": "demo_bronze",
+      "rows_before_drop": 900000,
+      "table": "injection_base"
+    },
+    {
+      "namespace": "demo_bronze",
+      "rows_before_drop": 887800,
+      "table": "taxi_trips_raw"
+    },
+    {
+      "namespace": "demo_default",
+      "rows_before_drop": 7,
+      "table": "payment_type"
+    },
+    {
+      "namespace": "demo_default",
+      "rows_before_drop": 7,
+      "table": "rate_code"
+    },
+    {
+      "namespace": "demo_default",
+      "rows_before_drop": 265,
+      "table": "taxi_zone_lookup"
+    },
+    {
+      "namespace": "demo_gold",
+      "rows_before_drop": 31,
+      "table": "dim_date"
+    },
+    {
+      "namespace": "demo_gold",
+      "rows_before_drop": 7,
+      "table": "dim_payment_type"
+    },
+    {
+      "namespace": "demo_gold",
+      "rows_before_drop": 7,
+      "table": "dim_rate_code"
+    },
+    {
+      "namespace": "demo_gold",
+      "rows_before_drop": 265,
+      "table": "dim_zone"
+    },
+    {
+      "namespace": "demo_silver",
+      "rows_before_drop": 806104,
+      "table": "silver_trips"
+    },
+    {
+      "namespace": "demo_silver",
+      "rows_before_drop": 61696,
+      "table": "silver_trips_quarantine"
+    },
+    {
+      "namespace": "demo_staging",
+      "rows_before_drop": 44,
+      "table": "dq_partition_metrics"
+    },
+    {
+      "namespace": "demo_staging",
+      "rows_before_drop": 867800,
+      "table": "stg_trips"
+    },
+    {
+      "namespace": "demo_staging",
+      "rows_before_drop": 867800,
+      "table": "trip_quality_rules"
+    }
+  ],
+  "dropped_namespaces": [
+    "demo_bronze",
+    "demo_default",
+    "demo_gold",
+    "demo_silver",
+    "demo_staging"
+  ],
+  "remaining_demo_namespaces": [],
+  "status": "passed"
+}

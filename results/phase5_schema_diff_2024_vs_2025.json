@@ -1,0 +1,97 @@
+{
+  "diff": {
+    "added": [
+      {
+        "2025_type": "double",
+        "column": "cbd_congestion_fee"
+      }
+    ],
+    "removed": [],
+    "renamed_candidates_case_insensitive": [],
+    "type_changed": []
+  },
+  "download": {
+    "bytes": 59158238,
+    "destination": "data/raw/yellow_tripdata_2025-01.parquet",
+    "http_status": 200,
+    "observed_download_wall_seconds": 22.129,
+    "status": "downloaded",
+    "time_box_passed": true,
+    "time_limit_seconds": 600,
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet"
+  },
+  "files": {
+    "2024-01": {
+      "bytes": 49961641,
+      "columns": {
+        "Airport_fee": "double",
+        "DOLocationID": "int32",
+        "PULocationID": "int32",
+        "RatecodeID": "int64",
+        "VendorID": "int32",
+        "congestion_surcharge": "double",
+        "extra": "double",
+        "fare_amount": "double",
+        "improvement_surcharge": "double",
+        "mta_tax": "double",
+        "passenger_count": "int64",
+        "payment_type": "int64",
+        "store_and_fwd_flag": "large_string",
+        "tip_amount": "double",
+        "tolls_amount": "double",
+        "total_amount": "double",
+        "tpep_dropoff_datetime": "timestamp[us]",
+        "tpep_pickup_datetime": "timestamp[us]",
+        "trip_distance": "double"
+      },
+      "path": "data\\raw\\yellow_tripdata_2024-01.parquet",
+      "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510"
+    },
+    "2025-01": {
+      "bytes": 59158238,
+      "columns": {
+        "Airport_fee": "double",
+        "DOLocationID": "int32",
+        "PULocationID": "int32",
+        "RatecodeID": "int64",
+        "VendorID": "int32",
+        "cbd_congestion_fee": "double",
+        "congestion_surcharge": "double",
+        "extra": "double",
+        "fare_amount": "double",
+        "improvement_surcharge": "double",
+        "mta_tax": "double",
+        "passenger_count": "int64",
+        "payment_type": "int64",
+        "store_and_fwd_flag": "large_string",
+        "tip_amount": "double",
+        "tolls_amount": "double",
+        "total_amount": "double",
+        "tpep_dropoff_datetime": "timestamp[us]",
+        "tpep_pickup_datetime": "timestamp[us]",
+        "trip_distance": "double"
+      },
+      "path": "data\\raw\\yellow_tripdata_2025-01.parquet",
+      "sha256": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a"
+    }
+  },
+  "generated_at_utc": "2026-12-13T15:05:08.598583+00:00",
+  "reachability": {
+    "content_length": [
+      "59158238"
+    ],
+    "content_type": [
+      "binary/octet-stream"
+    ],
+    "reachable": true,
+    "status": 200,
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet"
+  },
+  "status": "passed",
+  "tlc_documentation": {
+    "case_note": "The dictionary spells airport_fee lowercase, while both compared Parquet files spell the field Airport_fee; this is not a 2024-to-2025 file change.",
+    "documented_change": "TLC says 2025 data onwards add cbd_congestion_fee to Yellow, Green, and High Volume FHV datasets; the dictionary describes it as a per-trip charge for the Congestion Relief Zone starting Jan. 5, 2025.",
+    "trip_record_data_url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+    "yellow_taxi_data_dictionary_url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_yellow.pdf"
+  }
+}

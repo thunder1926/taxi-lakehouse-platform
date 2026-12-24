@@ -1,0 +1,20 @@
+{
+  "command": [
+    "<local path redacted>",
+    "-m",
+    "pip",
+    "install",
+    "--disable-pip-version-check",
+    "--timeout",
+    "30",
+    "--retries",
+    "2",
+    "-r",
+    "requirements.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "Defaulting to user installation because normal site-packages is not writeable\nObtaining file:///D:/de-platform (from -r requirements.txt (line 17))\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Checking if build backend supports build_editable: started\n  Checking if build backend supports build_editable: finished with status 'done'\n  Getting requirements to build editable: started\n  Getting requirements to build editable: finished with status 'done'\n  Preparing editable metadata (pyproject.toml): started\n  Preparing editable metadata (pyproject.toml): finished with status 'done'\nRequirement already satisfied: pyarrow==25.0.0 in <local path redacted> (from -r requirements.txt (line 1)) (25.0.0)\nRequirement already satisfied: kafka-python==2.2.15 in <local path redacted> (from -r requirements.txt (line 2)) (2.2.15)\nRequirement already satisfied: pytest==8.4.2 in <local path redacted> (from -r requirements.txt (line 3)) (8.4.2)\nRequirement already satisfied: boto3==1.40.53 in <local path redacted> (from -r requirements.txt (line 4)) (1.40.53)\nRequirement already satisfied: botocore==1.40.76 in <local path redacted> (from -r requirements.txt (line 5)) (1.40.76)\nRequirement already satisfied: s3transfer==0.14.0 in <local path redacted> (from -r requirements.txt (line 6)) (0.14.0)\nRequirement already satisfied: jmespath==1.1.0 in <local path redacted> (from -r requirements.txt (line 7)) (1.1.0)\nRequirement already satisfied: python-dateutil==2.9.0.post0 in <local path redacted> (from -r requirements.txt (line 8)) (2.9.0.post0)\nRequirement already satisfied: urllib3==2.7.0 in <local path redacted> (from -r requirements.txt (line 9)) (2.7.0)\nRequirement already satisfied: six==1.17.0 in <local path redacted> (from -r requirements.txt (line 10)) (1.17.0)\nRequirement already satisfied: colorama==0.4.6 in <local path redacted> (from -r requirements.txt (line 11)) (0.4.6)\nRequirement already satisfied: iniconfig==2.3.1 in <local path redacted> (from -r requirements.txt (line 12)) (2.3.1)\nRequirement already satisfied: packaging==26.2 in <local path redacted> (from -r requirements.txt (line 13)) (26.2)\nRequirement already satisfied: pluggy==1.7.0 in <local path redacted> (from -r requirements.txt (line 14)) (1.7.0)\nRequirement already satisfied: Pygments==2.20.0 in <local path redacted> (from -r requirements.txt (line 15)) (2.20.0)\nCollecting setuptools==80.9.0 (from -r requirements.txt (line 16))\n  Using cached setuptools-80.9.0-py3-none-any.whl.metadata (6.6 kB)\nUsing cached setuptools-80.9.0-py3-none-any.whl (1.2 MB)\nBuilding wheels for collected packages: nyc-taxi-platform\n  Building editable for nyc-taxi-platform (pyproject.toml): started\n  Building editable for nyc-taxi-platform (pyproject.toml): finished with status 'done'\n  Created wheel for nyc-taxi-platform: filename=nyc_taxi_platform-0.1.0-0.editable-py3-none-any.whl size=1374 sha256=8865ffe6c11648fec0749aa88c7519c0165ca3d184b0ad0b927ba8fe92ceb80d\n  Stored in directory: <local path redacted> built nyc-taxi-platform\nInstalling collected packages: setuptools, nyc-taxi-platform\n  Attempting uninstall: setuptools\n    Found existing installation: setuptools 83.0.0\n    Uninstalling setuptools-83.0.0:\n      Successfully uninstalled setuptools-83.0.0\n  Attempting uninstall: nyc-taxi-platform\n    Found existing installation: nyc-taxi-platform 0.1.0\n    Uninstalling nyc-taxi-platform-0.1.0:\n      Successfully uninstalled nyc-taxi-platform-0.1.0\n\nSuccessfully installed nyc-taxi-platform-0.1.0 setuptools-80.9.0\n",
+  "stderr": "",
+  "timeout_seconds": 600,
+  "status": "passed"
+}

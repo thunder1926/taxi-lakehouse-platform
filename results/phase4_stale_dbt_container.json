@@ -1,0 +1,50 @@
+{
+  "status": "recorded_and_cleaned",
+  "standalone_dbt": {
+    "name": "de-platform-dbt-1",
+    "status": "exited",
+    "exit_code": 2,
+    "finished_at": "2026-11-14T07:06:29.178218068Z",
+    "created_at": "2026-11-09T07:21:54.830837682Z",
+    "removed": true,
+    "failure": "2026-11-14T07:06:26.982046655Z: Runtime Error -> Database Error -> failed to connect; immediately before: Could not connect to any of [(172.19.0.10, 10000)]",
+    "correlation": "Standalone dbt build exited before the Phase 4 backfill; results/phase4_backfill_state_audit.json records 32 SUCCESS runs with all checks; current counts are in phase4_final_health_check.json.",
+    "log_file": "logs/phase4_standalone_dbt_timestamps.log",
+    "output_capture": "docker logs --timestamps de-platform-dbt-1, captured before container removal"
+  },
+  "stopped_one_shot_containers": [
+    {
+      "name": "de-platform-dbt-1",
+      "status": "exited",
+      "exit_code": 2,
+      "finished_at": "2026-11-14T07:06:29.178218068Z",
+      "created_at": "2026-11-09T07:21:54.830837682Z",
+      "removed": true
+    },
+    {
+      "name": "de-platform-init-1",
+      "status": "exited",
+      "exit_code": 0,
+      "finished_at": "2026-11-16T15:03:16.153937963Z",
+      "created_at": "2026-11-05T16:23:24.577040367Z",
+      "removed": true
+    },
+    {
+      "name": "de-platform-checkpoint-init-1",
+      "status": "exited",
+      "exit_code": 0,
+      "finished_at": "2026-11-23T15:09:50.134311701Z",
+      "created_at": "2026-11-14T08:39:32.457046021Z",
+      "removed": true
+    },
+    {
+      "name": "de-platform-s3-config-1",
+      "status": "exited",
+      "exit_code": 0,
+      "finished_at": "2026-11-23T15:09:51.896420626Z",
+      "created_at": "2026-11-05T16:23:23.652662078Z",
+      "removed": true
+    }
+  ],
+  "volumes_deleted": false
+}

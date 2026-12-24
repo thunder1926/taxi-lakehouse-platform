@@ -1,0 +1,6 @@
+{
+  "source": "data\\raw\\yellow_tripdata_2024-01.parquet",
+  "fixture": "tests\\fixtures\\yellow_tripdata_2024-01-first-100.parquet",
+  "rows": 100,
+  "labelled_as": "real_data_test_fixture"
+}

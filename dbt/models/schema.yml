@@ -1,0 +1,242 @@
+version: 2
+
+models:
+  - name: stg_trips
+    description: One deterministic row per Bronze event with normalized columns, original payload values, quarantine rule codes, and flag-only observations.
+    columns:
+      - name: event_id
+        description: Stable SHA-256 identifier derived from the TLC source file and physical row index.
+        tests: [not_null, unique]
+      - name: pickup_datetime
+        description: Typed meter-engagement timestamp.
+      - name: dropoff_datetime
+        description: Typed meter-disengagement timestamp.
+      - name: pickup_location_id
+        description: TLC taxi zone ID where the trip began.
+      - name: dropoff_location_id
+        description: TLC taxi zone ID where the trip ended.
+      - name: rule_violations
+        description: Array of hard contract violations that route the row to quarantine.
+      - name: quality_flags
+        description: Array of plausible but unusual observations retained in Silver.
+      - name: original_values_json
+        description: JSON object containing every original TLC event field before model renaming and typing.
+      - name: kafka_partition
+        description: Kafka partition used as the first tie-breaker for deterministic duplicate selection.
+      - name: kafka_offset
+        description: Kafka offset used as the second tie-breaker for deterministic duplicate selection.
+
+  - name: silver_trips
+    description: Valid deduplicated trip events; merge key is event_id.
+    columns:
+      - name: event_id
+        description: Unique event key shared with Bronze and the quarantine table.
+        tests: [not_null, unique]
+      - name: pickup_datetime
+        description: Typed pickup timestamp for the valid trip.
+      - name: dropoff_datetime
+        description: Typed dropoff timestamp for the valid trip.
+      - name: rule_violations
+        description: Empty array for accepted rows.
+      - name: quality_flags
+        description: Flag-only observations preserved on valid rows.
+
+  - name: silver_trips_quarantine
+    description: Invalid deduplicated trip events, retaining original values and all violated rule codes.
+    columns:
+      - name: event_id
+        description: Unique event key shared with Bronze and the valid silver table.
+        tests: [not_null, unique]
+      - name: rule_violations
+        description: Non-empty array of validity rule codes that rejected the row.
+      - name: quality_flags
+        description: Flag-only observations retained with the quarantined event where applicable.
+      - name: original_values_json
+        description: Original TLC event fields retained as JSON for investigation and replay.
+
+  - name: trip_quality_rules
+    description: Minimal per-event quality classification tested independently from the wide staged record.
+    columns:
+      - name: event_id
+        description: Stable source event identifier, deduplicated by Kafka partition and offset.
+        tests: [not_null, unique]
+      - name: rule_violations
+        description: Hard contract violations that route the event to quarantine.
+      - name: quality_flags
+        description: Plausible unusual values that remain in Silver.
+
+  - name: dq_partition_metrics
+    description: One partition-level row of bronze, silver, quarantine, rule, flag, null-rate, and drift metrics.
+    columns:
+      - name: partition_key
+        description: Event date as YYYY-MM-DD or outliers in production; demo mode uses its synthetic demo_partition_key.
+        tests: [not_null, unique]
+      - name: bronze_distinct_event_ids
+        tests: [not_null]
+      - name: classified_rows
+        tests: [not_null]
+      - name: silver_rows
+        tests: [not_null]
+      - name: quarantine_rows
+        tests: [not_null]
+      - name: quarantine_rate
+        tests: [not_null]
+
+  - name: dim_zone
+    description: TLC taxi zone lookup dimension.
+    columns:
+      - name: zone_id
+        description: TLC location identifier.
+        tests: [not_null, unique]
+      - name: borough
+        description: TLC borough label for the zone.
+      - name: zone_name
+        description: TLC taxi zone name.
+      - name: service_zone
+        description: TLC service-zone classification.
+
+  - name: dim_date
+    description: >
+      Daily calendar spine for the documented data period: 2024-01-01 through
+      2024-01-31 (derived from pickup_month_start / pickup_month_end vars in
+      dbt_project.yml, 31 rows). The original Phase 3 implementation derived bounds
+      from stg_trips.pickup_datetime and produced 7,703 rows spanning ~21 years
+      because outlier rows with junk pickup dates (quarantined for
+      pickup_outside_january_2024) were included before quarantine routing. Fixed in
+      Phase 4.0d.
+    columns:
+      - name: date_key
+        description: Integer date key in YYYYMMDD form.
+        tests: [not_null, unique]
+      - name: date_day
+        description: Calendar date.
+        tests: [not_null, unique]
+      - name: year
+        description: Calendar year.
+      - name: quarter
+        description: Calendar quarter number.
+      - name: month
+        description: Calendar month number.
+      - name: day_of_month
+        description: Day number within the month.
+      - name: day_of_week
+        description: Spark day-of-week number.
+      - name: is_weekend
+        description: True for Saturday and Sunday.
+
+  - name: dim_payment_type
+    description: Payment type codes and official TLC descriptions.
+    columns:
+      - name: payment_type_key
+        description: TLC payment type code.
+        tests:
+          - not_null
+          - unique
+          - accepted_values:
+              values: [0, 1, 2, 3, 4, 5, 6]
+      - name: description
+        description: Payment type meaning from the TLC yellow-trip data dictionary.
+
+  - name: dim_rate_code
+    description: Rate code values and official TLC descriptions.
+    columns:
+      - name: rate_code_key
+        description: TLC rate code, including 99 for null or unknown.
+        tests:
+          - not_null
+          - unique
+          - accepted_values:
+              values: [1, 2, 3, 4, 5, 6, 99]
+      - name: description
+        description: Rate code meaning from the TLC yellow-trip data dictionary.
+
+  - name: fact_trips
+    description: Valid trip fact table partitioned by pickup date and keyed by event_id.
+    columns:
+      - name: event_id
+        description: Unique trip event key.
+        tests: [not_null, unique]
+      - name: pickup_date_key
+        description: Foreign key to the pickup calendar date.
+        tests:
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
+      - name: pickup_zone_key
+        description: Foreign key to the pickup taxi zone.
+        tests:
+          - relationships:
+              to: ref('dim_zone')
+              field: zone_id
+      - name: dropoff_zone_key
+        description: Foreign key to the dropoff taxi zone.
+        tests:
+          - relationships:
+              to: ref('dim_zone')
+              field: zone_id
+      - name: payment_type_key
+        description: Foreign key to the payment type dimension.
+        tests:
+          - relationships:
+              to: ref('dim_payment_type')
+              field: payment_type_key
+          - accepted_values:
+              values: [0, 1, 2, 3, 4, 5, 6]
+      - name: rate_code_key
+        description: Foreign key to the rate code dimension.
+        tests:
+          - relationships:
+              to: ref('dim_rate_code')
+              field: rate_code_key
+          - accepted_values:
+              values: [1, 2, 3, 4, 5, 6, 99]
+      - name: fare_amount
+        description: Metered fare amount.
+      - name: tip_amount
+        description: Recorded card tip; cash tips are not included in TLC source values.
+      - name: tolls_amount
+        description: Total tolls paid during the trip.
+      - name: total_amount
+        description: TLC total amount excluding cash tips.
+      - name: trip_distance
+        description: Meter-reported trip distance in miles.
+      - name: duration_minutes
+        description: Difference between dropoff and pickup timestamps in minutes.
+      - name: tip_pct
+        description: Tip divided by fare when fare is positive; null otherwise.
+
+  - name: mart_daily_revenue_by_borough
+    description: Daily trip counts and revenue measures grouped by pickup borough.
+    columns:
+      - name: pickup_date
+        description: Pickup calendar date.
+      - name: borough
+        description: Pickup-zone borough.
+      - name: trip_count
+        description: Number of valid trips in the daily borough group.
+      - name: total_revenue
+        description: Sum of TLC total amounts for the group.
+
+  - name: mart_hourly_demand_by_zone
+    description: Valid trip counts by date, pickup hour, and pickup taxi zone.
+    columns:
+      - name: pickup_date
+        description: Pickup calendar date.
+      - name: pickup_hour
+        description: Hour of pickup from 0 through 23.
+      - name: zone_id
+        description: Pickup taxi zone key.
+      - name: trip_count
+        description: Number of valid trips in the hourly zone group.
+
+  - name: mart_top_pickup_zones_daily
+    description: Ten highest-volume pickup zones per date, ordered by trip count then zone ID.
+    columns:
+      - name: pickup_date
+        description: Pickup calendar date.
+      - name: zone_id
+        description: Pickup taxi zone key.
+      - name: trip_count
+        description: Number of valid trips for the zone and date.
+      - name: zone_rank
+        description: Daily rank by trip count.

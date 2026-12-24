@@ -1,0 +1,15 @@
+{
+  "status": "sent",
+  "rows_sent": 2964624,
+  "elapsed_seconds": 1024.684227629,
+  "achieved_rate_rows_per_second": 2893.2074097205486,
+  "arguments": {
+    "file": "/data/yellow_tripdata_2024-01.parquet",
+    "rate": 20000.0,
+    "max_rows": 2964624,
+    "start_row": 0,
+    "end_row": 2964624,
+    "bootstrap_servers": "kafka:29092",
+    "topic": "taxi.trips.raw"
+  }
+}

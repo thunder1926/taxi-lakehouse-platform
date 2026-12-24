@@ -1,0 +1,7 @@
+{
+  "status": "failed_attempt",
+  "error": "DagsterInvariantViolationError: Error with output for op \"demo_quality_gate\": received Output object for output 'result' which does not have an Output annotation. Annotation has type dict[str, typing.Any].",
+  "log": "logs/phase5_injection_dagster.stderr.log",
+  "result_file_created": false,
+  "code_correction": "Removed the dict return annotation because the op yields a Dagster Output with metadata."
+}

@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "python_2024_exit_code": 0,
+  "python_2025_exit_code": 1,
+  "expected_behavior": "0 for identical schema, 1 for drift",
+  "combined_report": "results/phase5_schema_drift_check.json"
+}

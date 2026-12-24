@@ -1,0 +1,9 @@
+{
+  "status": "failed_before_rows",
+  "path_attempt": "/workspace/data/raw/yellow_tripdata_2025-01_first10000.jsonl",
+  "rows_sent": 0,
+  "error": "OSError: [Errno 30] Read-only file system: /workspace/data/raw/yellow_tripdata_2025-01_first10000.jsonl",
+  "retry_path": "/tmp/yellow_tripdata_2025-01_first10000.jsonl",
+  "retry_status": "sent",
+  "retry_rows": 10000
+}

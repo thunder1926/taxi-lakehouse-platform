@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "models": [
+    {
+      "schema": "demo_gold",
+      "model": "dim_date",
+      "status": "OK",
+      "log_line": "15:53:18  1 of 4 OK created sql table model demo_gold.dim_date ........................... [OK in 0.83s]"
+    },
+    {
+      "schema": "demo_gold",
+      "model": "dim_payment_type",
+      "status": "OK",
+      "log_line": "15:53:19  2 of 4 OK created sql table model demo_gold.dim_payment_type ................... [OK in 0.48s]"
+    },
+    {
+      "schema": "demo_gold",
+      "model": "dim_rate_code",
+      "status": "OK",
+      "log_line": "15:53:20  3 of 4 OK created sql table model demo_gold.dim_rate_code ...................... [OK in 0.95s]"
+    },
+    {
+      "schema": "demo_gold",
+      "model": "dim_zone",
+      "status": "OK",
+      "log_line": "15:53:21  4 of 4 OK created sql table model demo_gold.dim_zone ........................... [OK in 1.28s]"
+    }
+  ],
+  "elapsed": "0 hours 0 minutes and 5.52 seconds",
+  "dbt_summary": "15:53:22  Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=4",
+  "logs": [
+    "logs/phase5_demo_dimensions.stdout.log",
+    "logs/phase5_demo_dimensions.stderr.log"
+  ]
+}

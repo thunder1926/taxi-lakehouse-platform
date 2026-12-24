@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "run_number": 2,
+  "error": "The Compose-based checkpoint restart harness was interrupted before it saved a result; no marker was published by that attempt.",
+  "artifact": "No result file was written by the interrupted process.",
+  "notes": "Replaced the run with direct stop/start of the existing stream container, which preserves the checkpoint volume. The completed result is results/phase3_checkpoint_marker_restart_2.json."
+}

@@ -1,0 +1,7 @@
+{
+  "action": "count-demo",
+  "demo_namespace_row_counts_before_drop": [],
+  "dropped_namespaces": [],
+  "remaining_demo_namespaces": [],
+  "status": "passed"
+}

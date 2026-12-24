@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "topic": "taxi.trips.raw",
+  "source_file": "data\\raw\\yellow_tripdata_2024-01.parquet",
+  "rows_per_pass": 10000,
+  "checks": [
+    {
+      "pass": 1,
+      "messages": 10000,
+      "unique_event_ids": 10000,
+      "sample_matches_source": true
+    },
+    {
+      "pass": 2,
+      "messages": 10000,
+      "unique_event_ids": 10000,
+      "sample_matches_source": true
+    }
+  ],
+  "identical_event_ids_across_passes": true,
+  "random_sample_seed": 20261022,
+  "random_sample_size": 100,
+  "producer_run_files": [
+    "results\\producer_20261022T155246_439836600.json",
+    "results\\producer_20261022T155437_589947100.json"
+  ],
+  "producer_runs": [
+    {
+      "status": "sent",
+      "rows_sent": 10000,
+      "elapsed_seconds": 104.70222320000175,
+      "achieved_rate_rows_per_second": 95.50895572578284,
+      "arguments": {
+        "file": "data\\raw\\yellow_tripdata_2024-01.parquet",
+        "rate": 100.0,
+        "max_rows": 10000,
+        "start_row": 0,
+        "end_row": 10000,
+        "bootstrap_servers": "localhost:9092",
+        "topic": "taxi.trips.raw"
+      },
+      "result_file": "results\\producer_20261022T155246_439836600.json"
+    },
+    {
+      "status": "sent",
+      "rows_sent": 10000,
+      "elapsed_seconds": 104.84527409999282,
+      "achieved_rate_rows_per_second": 95.37864329929474,
+      "arguments": {
+        "file": "data\\raw\\yellow_tripdata_2024-01.parquet",
+        "rate": 100.0,
+        "max_rows": 10000,
+        "start_row": 0,
+        "end_row": 10000,
+        "bootstrap_servers": "localhost:9092",
+        "topic": "taxi.trips.raw"
+      },
+      "result_file": "results\\producer_20261022T155437_589947100.json"
+    }
+  ],
+  "elapsed_seconds": 222.35189769999124,
+  "memory_sample_count": 69,
+  "smoke_status": "passed",
+  "memory_sampling_status": "passed"
+}

@@ -1,0 +1,391 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-16T16:00:39.483134+00:00",
+  "source": "results/phase4_backfill_memory.jsonl",
+  "sample_count": 2863,
+  "containers": {
+    "de-platform-bronze-stream-1": {
+      "peak_bytes": 2739115393,
+      "peak_mib": 2612.22,
+      "samples": 2863
+    },
+    "de-platform-catalog-1": {
+      "peak_bytes": 307757056,
+      "peak_mib": 293.5,
+      "samples": 2863
+    },
+    "de-platform-dagster-code-1": {
+      "peak_bytes": 1043437977,
+      "peak_mib": 995.1,
+      "samples": 2863
+    },
+    "de-platform-dagster-daemon-1": {
+      "peak_bytes": 150260940,
+      "peak_mib": 143.3,
+      "samples": 2863
+    },
+    "de-platform-dagster-webserver-1": {
+      "peak_bytes": 171442176,
+      "peak_mib": 163.5,
+      "samples": 2863
+    },
+    "de-platform-kafka-1": {
+      "peak_bytes": 872205516,
+      "peak_mib": 831.8,
+      "samples": 2863
+    },
+    "de-platform-readiness-1": {
+      "peak_bytes": 81715527,
+      "peak_mib": 77.93,
+      "samples": 2863
+    },
+    "de-platform-seaweedfs-1": {
+      "peak_bytes": 1845762195,
+      "peak_mib": 1760.26,
+      "samples": 2863
+    },
+    "de-platform-spark-thrift-1": {
+      "peak_bytes": 2444910133,
+      "peak_mib": 2331.65,
+      "samples": 2863
+    }
+  },
+  "seaweedfs_memory_stat": {
+    "anon": {
+      "first_bytes": 134533120,
+      "last_bytes": 767631360,
+      "maximum_bytes": 870621184,
+      "first_mib": 128.3,
+      "last_mib": 732.07,
+      "maximum_mib": 830.29
+    },
+    "file": {
+      "first_bytes": 162615296,
+      "last_bytes": 1037029376,
+      "maximum_bytes": 1091899392,
+      "first_mib": 155.08,
+      "last_mib": 988.99,
+      "maximum_mib": 1041.32
+    },
+    "active_file": {
+      "first_bytes": 1810432,
+      "last_bytes": 945389568,
+      "maximum_bytes": 1042153472,
+      "first_mib": 1.73,
+      "last_mib": 901.59,
+      "maximum_mib": 993.88
+    },
+    "anon_per_partition": [
+      {
+        "partition": "2024-01-31",
+        "anon_median_bytes": 179879936,
+        "sample_count": 44
+      },
+      {
+        "partition": "2024-01-30",
+        "anon_median_bytes": 302149632,
+        "sample_count": 112
+      },
+      {
+        "partition": "2024-01-29",
+        "anon_median_bytes": 611823616,
+        "sample_count": 104
+      },
+      {
+        "partition": "2024-01-28",
+        "anon_median_bytes": 673947648,
+        "sample_count": 121
+      },
+      {
+        "partition": "2024-01-27",
+        "anon_median_bytes": 698658816,
+        "sample_count": 121
+      },
+      {
+        "partition": "2024-01-26",
+        "anon_median_bytes": 702218240,
+        "sample_count": 87
+      },
+      {
+        "partition": "2024-01-25",
+        "anon_median_bytes": 650825728,
+        "sample_count": 90
+      },
+      {
+        "partition": "2024-01-24",
+        "anon_median_bytes": 628801536,
+        "sample_count": 91
+      },
+      {
+        "partition": "2024-01-23",
+        "anon_median_bytes": 534933504,
+        "sample_count": 84
+      },
+      {
+        "partition": "2024-01-22",
+        "anon_median_bytes": 672825344,
+        "sample_count": 77
+      },
+      {
+        "partition": "2024-01-21",
+        "anon_median_bytes": 664121344,
+        "sample_count": 80
+      },
+      {
+        "partition": "2024-01-20",
+        "anon_median_bytes": 650059776,
+        "sample_count": 88
+      },
+      {
+        "partition": "2024-01-19",
+        "anon_median_bytes": 688709632,
+        "sample_count": 84
+      },
+      {
+        "partition": "2024-01-18",
+        "anon_median_bytes": 627838976,
+        "sample_count": 90
+      },
+      {
+        "partition": "2024-01-17",
+        "anon_median_bytes": 646512640,
+        "sample_count": 95
+      },
+      {
+        "partition": "2024-01-16",
+        "anon_median_bytes": 646750208,
+        "sample_count": 88
+      },
+      {
+        "partition": "outliers",
+        "anon_median_bytes": 631693312,
+        "sample_count": 52
+      },
+      {
+        "partition": "2024-01-15",
+        "anon_median_bytes": 619790336,
+        "sample_count": 84
+      },
+      {
+        "partition": "2024-01-14",
+        "anon_median_bytes": 608673792,
+        "sample_count": 90
+      },
+      {
+        "partition": "2024-01-13",
+        "anon_median_bytes": 662536192,
+        "sample_count": 92
+      },
+      {
+        "partition": "2024-01-12",
+        "anon_median_bytes": 628019200,
+        "sample_count": 91
+      },
+      {
+        "partition": "2024-01-11",
+        "anon_median_bytes": 594325504,
+        "sample_count": 89
+      },
+      {
+        "partition": "2024-01-10",
+        "anon_median_bytes": 626950144,
+        "sample_count": 88
+      },
+      {
+        "partition": "2024-01-09",
+        "anon_median_bytes": 637431808,
+        "sample_count": 90
+      },
+      {
+        "partition": "2024-01-08",
+        "anon_median_bytes": 591327232,
+        "sample_count": 87
+      },
+      {
+        "partition": "2024-01-07",
+        "anon_median_bytes": 611799040,
+        "sample_count": 79
+      },
+      {
+        "partition": "2024-01-06",
+        "anon_median_bytes": 626585600,
+        "sample_count": 92
+      },
+      {
+        "partition": "2024-01-05",
+        "anon_median_bytes": 638177280,
+        "sample_count": 100
+      },
+      {
+        "partition": "2024-01-04",
+        "anon_median_bytes": 643063808,
+        "sample_count": 92
+      },
+      {
+        "partition": "2024-01-03",
+        "anon_median_bytes": 704692224,
+        "sample_count": 89
+      },
+      {
+        "partition": "2024-01-02",
+        "anon_median_bytes": 621051904,
+        "sample_count": 85
+      },
+      {
+        "partition": "2024-01-01",
+        "anon_median_bytes": 566562816,
+        "sample_count": 105
+      }
+    ],
+    "anon_trend": "initial_growth_then_fluctuation",
+    "anon_trend_details": {
+      "early_growth_fraction_first_six_partitions": 2.884,
+      "late_partition_median_spread_fraction": 0.2687,
+      "interpretation": "anon rose across the first few partitions and then varied around a higher level; it did not grow steadily across all partitions"
+    },
+    "anon_non_decreasing_partition_steps": 17,
+    "partition_steps": 31
+  },
+  "sampling_interval_seconds": {
+    "all_samples_including_inter_batch_gaps": {
+      "minimum": 1.631528615951538,
+      "mean": 21.224877828655337,
+      "maximum": 52636.422454595566,
+      "interval_count": 2862
+    },
+    "within_batch": {
+      "1": {
+        "sample_count": 726,
+        "minimum": 1.631528615951538,
+        "mean": 2.0943949235718824,
+        "maximum": 9.053666353225708,
+        "interval_count_in_1_5_to_3_seconds": 716,
+        "interval_count": 725,
+        "two_second_cadence_held": false,
+        "sampler_errors": []
+      },
+      "2": {
+        "sample_count": 686,
+        "minimum": 1.8364028930664062,
+        "mean": 2.040091609258721,
+        "maximum": 2.2334423065185547,
+        "interval_count_in_1_5_to_3_seconds": 685,
+        "interval_count": 685,
+        "two_second_cadence_held": true,
+        "sampler_errors": []
+      },
+      "3": {
+        "sample_count": 676,
+        "minimum": 1.8077945709228516,
+        "mean": 2.044120690734298,
+        "maximum": 3.4582645893096924,
+        "interval_count_in_1_5_to_3_seconds": 674,
+        "interval_count": 675,
+        "two_second_cadence_held": false,
+        "sampler_errors": []
+      },
+      "4": {
+        "sample_count": 729,
+        "minimum": 1.6818044185638428,
+        "mean": 2.0423745116689704,
+        "maximum": 2.471010446548462,
+        "interval_count_in_1_5_to_3_seconds": 728,
+        "interval_count": 728,
+        "two_second_cadence_held": true,
+        "sampler_errors": []
+      }
+    },
+    "within_batch_minimum": 1.631528615951538,
+    "within_batch_mean": 2.0552,
+    "within_batch_maximum": 9.053666353225708,
+    "target_seconds": 2,
+    "two_second_cadence_held_in_each_batch": false
+  },
+  "docker_vm_mem_total_bytes": 10430873600,
+  "docker_vm_mem_total_mib": 9947.66,
+  "max_sampled_container_usage_sum_bytes": 8852751773,
+  "max_sampled_container_usage_sum_mib": 8442.64,
+  "whole_stack_inside_docker_vm": true,
+  "container_states_after_backfill": [
+    {
+      "container": "de-platform-dagster-daemon-1",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0
+    },
+    {
+      "container": "de-platform-dagster-webserver-1",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0
+    },
+    {
+      "container": "de-platform-dagster-code-1",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0
+    },
+    {
+      "container": "de-platform-bronze-stream-1",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 9
+    },
+    {
+      "container": "de-platform-checkpoint-init-1",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0
+    },
+    {
+      "container": "de-platform-seaweedfs-1",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0
+    },
+    {
+      "container": "de-platform-dbt-1",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0
+    },
+    {
+      "container": "de-platform-spark-thrift-1",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0
+    },
+    {
+      "container": "de-platform-init-1",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0
+    },
+    {
+      "container": "de-platform-readiness-1",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0
+    },
+    {
+      "container": "de-platform-catalog-1",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0
+    },
+    {
+      "container": "de-platform-kafka-1",
+      "status": "running",
+      "oom_killed": false,
+      "restart_count": 0
+    },
+    {
+      "container": "de-platform-s3-config-1",
+      "status": "exited",
+      "oom_killed": false,
+      "restart_count": 0
+    }
+  ],
+  "oom_killed_any": false,
+  "restart_count_total": 9
+}

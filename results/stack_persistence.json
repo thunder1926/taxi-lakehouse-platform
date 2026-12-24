@@ -1,0 +1,110 @@
+{
+  "status": "passed",
+  "steps": [
+    {
+      "command": [
+        "docker",
+        "version"
+      ],
+      "returncode": 0,
+      "stdout": "Client:\n Version:           29.6.2\n API version:       1.55\n Go version:        go1.26.5\n Git commit:        dfc4efb\n Built:             Thu Jul 16 16:14:59 2026\n OS/Arch:           windows/amd64\n Context:           desktop-linux\n\nServer: Docker Desktop 4.85.0 (235549)\n Engine:\n  Version:          29.6.2\n  API version:      1.55 (minimum version 1.40)\n  Go version:       go1.26.5\n  Git commit:       3d80467\n  Built:            Thu Jul 16 16:12:20 2026\n  OS/Arch:          linux/amd64\n  Experimental:     false\n containerd:\n  Version:          v2.2.5\n  GitCommit:        e53c7c1516c3b2bff98eb76f1f4117477e6f4e66\n runc:\n  Version:          1.3.6\n  GitCommit:        v1.3.6-0-g491b69ba\n docker-init:\n  Version:          0.19.0\n  GitCommit:        de40ad0\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "down"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": " Container de-platform-init-1 Stopping \n Container de-platform-init-1 Stopped \n Container de-platform-init-1 Removing \n Container de-platform-init-1 Removed \n Container de-platform-readiness-1 Stopping \n Container de-platform-readiness-1 Stopped \n Container de-platform-readiness-1 Removing \n Container de-platform-readiness-1 Removed \n Container de-platform-kafka-1 Stopping \n Container de-platform-catalog-1 Stopping \n Container de-platform-catalog-1 Stopped \n Container de-platform-catalog-1 Removing \n Container de-platform-catalog-1 Removed \n Container de-platform-seaweedfs-1 Stopping \n Container de-platform-kafka-1 Stopped \n Container de-platform-kafka-1 Removing \n Container de-platform-kafka-1 Removed \n Container de-platform-seaweedfs-1 Stopped \n Container de-platform-seaweedfs-1 Removing \n Container de-platform-seaweedfs-1 Removed \n Container de-platform-s3-config-1 Stopping \n Container de-platform-s3-config-1 Stopped \n Container de-platform-s3-config-1 Removing \n Container de-platform-s3-config-1 Removed \n Network de-platform_default Removing \n Network de-platform_default Removed \n"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "up",
+        "-d"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": " Network de-platform_default Creating \n Network de-platform_default Created \n Container de-platform-kafka-1 Creating \n Container de-platform-s3-config-1 Creating \n Container de-platform-s3-config-1 Created \n Container de-platform-seaweedfs-1 Creating \n Container de-platform-kafka-1 Created \n Container de-platform-seaweedfs-1 Created \n Container de-platform-catalog-1 Creating \n Container de-platform-catalog-1 Created \n Container de-platform-readiness-1 Creating \n Container de-platform-readiness-1 Created \n Container de-platform-init-1 Creating \n Container de-platform-init-1 Created \n Container de-platform-s3-config-1 Starting \n Container de-platform-kafka-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-kafka-1 Started \n Container de-platform-s3-config-1 Exited \n Container de-platform-seaweedfs-1 Starting \n Container de-platform-seaweedfs-1 Started \n Container de-platform-catalog-1 Starting \n Container de-platform-catalog-1 Started \n Container de-platform-readiness-1 Starting \n Container de-platform-readiness-1 Started \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n Container de-platform-init-1 Starting \n Container de-platform-init-1 Started \n"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "run",
+        "--rm",
+        "init"
+      ],
+      "returncode": 0,
+      "stdout": "{\"bucket\": \"warehouse\", \"bucket_created\": false, \"topic\": \"taxi.trips.raw\", \"topic_created\": false, \"partitions\": 3, \"replication_factor\": 1}\n",
+      "stderr": " Container de-platform-catalog-1 Running \n Container de-platform-seaweedfs-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-readiness-1 Running \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n Container de-platform-init-run-b6516f18fc57 Creating \n Container de-platform-init-run-b6516f18fc57 Created \n"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "run",
+        "--rm",
+        "init"
+      ],
+      "returncode": 0,
+      "stdout": "{\"bucket\": \"warehouse\", \"bucket_created\": false, \"topic\": \"taxi.trips.raw\", \"topic_created\": false, \"partitions\": 3, \"replication_factor\": 1}\n",
+      "stderr": " Container de-platform-seaweedfs-1 Running \n Container de-platform-readiness-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n Container de-platform-init-run-9af7b744ac16 Creating \n Container de-platform-init-run-9af7b744ac16 Created \n"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "down",
+        "-v"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": " Container de-platform-init-1 Stopping \n Container de-platform-init-1 Stopped \n Container de-platform-init-1 Removing \n Container de-platform-init-1 Removed \n Container de-platform-readiness-1 Stopping \n Container de-platform-readiness-1 Stopped \n Container de-platform-readiness-1 Removing \n Container de-platform-readiness-1 Removed \n Container de-platform-catalog-1 Stopping \n Container de-platform-kafka-1 Stopping \n Container de-platform-catalog-1 Stopped \n Container de-platform-catalog-1 Removing \n Container de-platform-catalog-1 Removed \n Container de-platform-seaweedfs-1 Stopping \n Container de-platform-kafka-1 Stopped \n Container de-platform-kafka-1 Removing \n Container de-platform-kafka-1 Removed \n Container de-platform-seaweedfs-1 Stopped \n Container de-platform-seaweedfs-1 Removing \n Container de-platform-seaweedfs-1 Removed \n Container de-platform-s3-config-1 Stopping \n Container de-platform-s3-config-1 Stopped \n Container de-platform-s3-config-1 Removing \n Container de-platform-s3-config-1 Removed \n Volume de-platform_catalog-data Removing \n Volume de-platform_kafka-data Removing \n Volume de-platform_seaweed-data Removing \n Volume de-platform_seaweed-config Removing \n Network de-platform_default Removing \n Volume de-platform_catalog-data Removed \n Volume de-platform_seaweed-data Removed \n Volume de-platform_kafka-data Removed \n Volume de-platform_seaweed-config Removed \n Network de-platform_default Removed \n"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "up",
+        "-d",
+        "kafka"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": " Network de-platform_default Creating \n Network de-platform_default Created \n Volume de-platform_kafka-data Creating \n Volume de-platform_kafka-data Created \n Container de-platform-kafka-1 Creating \n Container de-platform-kafka-1 Created \n Container de-platform-kafka-1 Starting \n Container de-platform-kafka-1 Started \n"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "down"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": " Container de-platform-kafka-1 Stopping \n Container de-platform-kafka-1 Stopped \n Container de-platform-kafka-1 Removing \n Container de-platform-kafka-1 Removed \n Network de-platform_default Removing \n Network de-platform_default Removed \n"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "up",
+        "-d"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": " Network de-platform_default Creating \n Network de-platform_default Created \n Volume de-platform_catalog-data Creating \n Volume de-platform_catalog-data Created \n Volume de-platform_seaweed-data Creating \n Volume de-platform_seaweed-data Created \n Volume de-platform_seaweed-config Creating \n Volume de-platform_seaweed-config Created \n Container de-platform-kafka-1 Creating \n Container de-platform-s3-config-1 Creating \n Container de-platform-s3-config-1 Created \n Container de-platform-seaweedfs-1 Creating \n Container de-platform-kafka-1 Created \n Container de-platform-seaweedfs-1 Created \n Container de-platform-catalog-1 Creating \n Container de-platform-catalog-1 Created \n Container de-platform-readiness-1 Creating \n Container de-platform-readiness-1 Created \n Container de-platform-init-1 Creating \n Container de-platform-init-1 Created \n Container de-platform-kafka-1 Starting \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-kafka-1 Started \n Container de-platform-s3-config-1 Exited \n Container de-platform-seaweedfs-1 Starting \n Container de-platform-seaweedfs-1 Started \n Container de-platform-catalog-1 Starting \n Container de-platform-catalog-1 Started \n Container de-platform-readiness-1 Starting \n Container de-platform-readiness-1 Started \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n Container de-platform-init-1 Starting \n Container de-platform-init-1 Started \n"
+    }
+  ],
+  "bucket_recreated_by_init": true,
+  "marker_object_preserved_on_down_up": true,
+  "topic_preserved_on_down_up": true,
+  "marker_object_wiped_on_down_v": true,
+  "topic_wiped_on_down_v_before_init": true,
+  "topic_recreated_by_init_after_down_v": true,
+  "topic_partitions_wiped_then_recreated_by_init": true
+}

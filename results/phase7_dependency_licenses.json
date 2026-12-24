@@ -1,0 +1,226 @@
+{
+  "status": "completed",
+  "packages": [
+    {
+      "name": "boto3",
+      "version": "1.40.53",
+      "license": "Apache-2.0",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "botocore",
+      "version": "1.40.76",
+      "license": "Apache-2.0",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "license": "BSD-3-Clause",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok",
+      "metadata_note": "License field completed from the package project/PyPI release license classifiers; see source URLs in docs/SECURITY.md."
+    },
+    {
+      "name": "dbt-core",
+      "version": "1.12.6",
+      "license": "Apache-2.0",
+      "source_files": [
+        "requirements-dbt-spark.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "dbt-spark",
+      "version": "1.9.2",
+      "license": "Apache-2.0",
+      "source_files": [
+        "requirements-dbt-spark.txt"
+      ],
+      "query_status": "ok",
+      "metadata_note": "License field completed from the package project/PyPI release license classifiers; see source URLs in docs/SECURITY.md."
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "license": "MIT",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "jmespath",
+      "version": "1.1.0",
+      "license": "MIT",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "kafka-python",
+      "version": "2.2.15",
+      "license": "Apache-2.0",
+      "source_files": [
+        "requirements-producer.txt"
+      ],
+      "query_status": "ok",
+      "metadata_note": "License field completed from the package project/PyPI release license classifiers; see source URLs in docs/SECURITY.md."
+    },
+    {
+      "name": "packaging",
+      "version": "26.2",
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "license": "MIT",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "pure-sasl",
+      "version": "0.6.2",
+      "license": "MIT",
+      "source_files": [
+        "requirements-dbt-spark.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "pyarrow",
+      "version": "25.0.0",
+      "license": "Apache-2.0",
+      "source_files": [
+        "requirements-producer.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.20.0",
+      "license": "BSD-2-Clause",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "PyHive",
+      "version": "0.7.0",
+      "license": "Apache License, Version 2.0",
+      "source_files": [
+        "requirements-dbt-spark.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "pytest",
+      "version": "8.4.2",
+      "license": "MIT",
+      "source_files": [
+        "requirements-dev.txt",
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "license": "Apache-2.0 OR BSD-3-Clause",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok",
+      "metadata_note": "License field completed from the package project/PyPI release license classifiers; see source URLs in docs/SECURITY.md."
+    },
+    {
+      "name": "ruff",
+      "version": "0.17.7",
+      "license": "MIT",
+      "source_files": [
+        "requirements-dev.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "s3transfer",
+      "version": "0.14.0",
+      "license": "Apache License 2.0",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "setuptools",
+      "version": "80.9.0",
+      "license": "MIT",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "license": "MIT",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "thrift",
+      "version": "0.16.0",
+      "license": "Apache License 2.0",
+      "source_files": [
+        "requirements-dbt-spark.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "thrift-sasl",
+      "version": "0.4.3",
+      "license": "Apache License, Version 2.0",
+      "source_files": [
+        "requirements-dbt-spark.txt"
+      ],
+      "query_status": "ok"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.7.0",
+      "license": "MIT",
+      "source_files": [
+        "requirements.txt"
+      ],
+      "query_status": "ok"
+    }
+  ],
+  "restricted_or_unusual": [
+    {
+      "version": "2.9.0.post0",
+      "note": "Dual permissive license; either license is permitted.",
+      "name": "python-dateutil",
+      "license": "Apache-2.0 OR BSD-3-Clause"
+    }
+  ],
+  "source": "PyPI release JSON metadata queried 2026-12-14"
+}

@@ -1,0 +1,56 @@
+{
+  "status": "failed",
+  "run_id": "6d8d9880-d62b-4ff2-bc73-624f248779bb",
+  "run_status": "FAILURE",
+  "start_time": 1794645623.44944,
+  "end_time": 1794645668.806496,
+  "failed_events": [
+    {
+      "__typename": "ExecutionStepFailureEvent",
+      "message": "Execution of step \"dbt_taxi_assets\" failed.",
+      "stepKey": "dbt_taxi_assets",
+      "error": {
+        "message": "Exceeded max_retries of 2\n",
+        "stack": [
+          "  File \"/usr/local/lib/python3.12/site-packages/dagster/_core/execution/plan/execute_plan.py\", line 243, in dagster_event_sequence_for_step\n    yield from check.generator(step_events)\n",
+          "  File \"/usr/local/lib/python3.12/site-packages/dagster/_core/execution/plan/execute_step.py\", line 505, in core_dagster_event_sequence_for_step\n    for user_event in _step_output_error_checked_user_event_sequence(\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+          "  File \"/usr/local/lib/python3.12/site-packages/dagster/_core/execution/plan/execute_step.py\", line 184, in _step_output_error_checked_user_event_sequence\n    for user_event in user_event_sequence:\n                      ^^^^^^^^^^^^^^^^^^^\n",
+          "  File \"/usr/local/lib/python3.12/site-packages/dagster/_core/execution/plan/execute_step.py\", line 88, in _process_asset_results_to_events\n    for user_event in user_event_sequence:\n                      ^^^^^^^^^^^^^^^^^^^\n",
+          "  File \"/usr/local/lib/python3.12/site-packages/dagster/_core/execution/plan/compute.py\", line 188, in execute_core_compute\n    for step_output in _yield_compute_results(step_context, inputs, compute_fn, compute_context):\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+          "  File \"/usr/local/lib/python3.12/site-packages/dagster/_core/execution/plan/compute.py\", line 157, in _yield_compute_results\n    for event in iterate_with_context(\n                 ^^^^^^^^^^^^^^^^^^^^^\n",
+          "  File \"/usr/local/lib/python3.12/site-packages/dagster/_utils/__init__.py\", line 392, in iterate_with_context\n    with context_fn():\n         ^^^^^^^^^^^^\n",
+          "  File \"/usr/local/lib/python3.12/contextlib.py\", line 158, in __exit__\n    self.gen.throw(value)\n",
+          "  File \"/usr/local/lib/python3.12/site-packages/dagster/_core/execution/plan/utils.py\", line 75, in op_execution_error_boundary\n    raise RetryRequestedFromPolicy(\n"
+        ]
+      }
+    }
+  ],
+  "retry_events": [
+    {
+      "__typename": "ExecutionStepUpForRetryEvent",
+      "message": "Execution of step \"dbt_taxi_assets\" failed and has requested a retry in 5 seconds.",
+      "stepKey": "dbt_taxi_assets",
+      "secondsToWait": 5.0
+    },
+    {
+      "__typename": "ExecutionStepUpForRetryEvent",
+      "message": "Execution of step \"dbt_taxi_assets\" failed and has requested a retry in 5 seconds.",
+      "stepKey": "dbt_taxi_assets",
+      "secondsToWait": 5.0
+    }
+  ],
+  "log_messages": [
+    "A dbt subsetted execution is being performed. Overriding default dbt selection arguments `['--select', 'fqn:*']` with arguments: `['phase3_taxi.gold.dim_zone', 'phase3_taxi.gold.dim_payment_type', 'phase3_taxi.gold.dim_rate_code', 'phase3_taxi.gold.dim_date']`.",
+    "Copying `/dbt/target/partial_parse.msgpack` to `/dbt/target/dbt_taxi_assets-6d8d988-418dfac/partial_parse.msgpack` to take advantage of partial parsing.",
+    "Running dbt command: `dbt build dim_payment_type dim_rate_code dim_zone --select dim_date --select phase3_taxi.gold.dim_zone phase3_taxi.gold.dim_payment_type phase3_taxi.gold.dim_rate_code phase3_taxi.gold.dim_date`.",
+    "Finished dbt command: `dbt build dim_payment_type dim_rate_code dim_zone --select dim_date --select phase3_taxi.gold.dim_zone phase3_taxi.gold.dim_payment_type phase3_taxi.gold.dim_rate_code phase3_taxi.gold.dim_date`.",
+    "A dbt subsetted execution is being performed. Overriding default dbt selection arguments `['--select', 'fqn:*']` with arguments: `['phase3_taxi.gold.dim_rate_code', 'phase3_taxi.gold.dim_payment_type', 'phase3_taxi.gold.dim_date', 'phase3_taxi.gold.dim_zone']`.",
+    "Copying `/dbt/target/partial_parse.msgpack` to `/dbt/target/dbt_taxi_assets-6d8d988-e9361de/partial_parse.msgpack` to take advantage of partial parsing.",
+    "Running dbt command: `dbt build dim_payment_type dim_rate_code dim_zone --select dim_date --select phase3_taxi.gold.dim_rate_code phase3_taxi.gold.dim_payment_type phase3_taxi.gold.dim_date phase3_taxi.gold.dim_zone`.",
+    "Finished dbt command: `dbt build dim_payment_type dim_rate_code dim_zone --select dim_date --select phase3_taxi.gold.dim_rate_code phase3_taxi.gold.dim_payment_type phase3_taxi.gold.dim_date phase3_taxi.gold.dim_zone`.",
+    "A dbt subsetted execution is being performed. Overriding default dbt selection arguments `['--select', 'fqn:*']` with arguments: `['phase3_taxi.gold.dim_payment_type', 'phase3_taxi.gold.dim_date', 'phase3_taxi.gold.dim_rate_code', 'phase3_taxi.gold.dim_zone']`.",
+    "Copying `/dbt/target/partial_parse.msgpack` to `/dbt/target/dbt_taxi_assets-6d8d988-01f1e4e/partial_parse.msgpack` to take advantage of partial parsing.",
+    "Running dbt command: `dbt build dim_payment_type dim_rate_code dim_zone --select dim_date --select phase3_taxi.gold.dim_payment_type phase3_taxi.gold.dim_date phase3_taxi.gold.dim_rate_code phase3_taxi.gold.dim_zone`.",
+    "Finished dbt command: `dbt build dim_payment_type dim_rate_code dim_zone --select dim_date --select phase3_taxi.gold.dim_payment_type phase3_taxi.gold.dim_date phase3_taxi.gold.dim_rate_code phase3_taxi.gold.dim_zone`."
+  ]
+}

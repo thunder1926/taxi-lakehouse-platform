@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "input_coordinate_count": 1,
+  "inserted_count": 0,
+  "present_coordinate_count": 1,
+  "inserted_coordinates": [],
+  "note": "Idempotent coordinate-specific repair after the initial rejects invariant failure."
+}

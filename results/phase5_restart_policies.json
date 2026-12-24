@@ -1,0 +1,149 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-27T08:31:07.4917315Z",
+  "restart_policies": [
+    {
+      "name": "de-platform-kafka-1",
+      "restart_policy": "unless-stopped",
+      "status": "running",
+      "restart_count": 0
+    },
+    {
+      "name": "de-platform-seaweedfs-1",
+      "restart_policy": "unless-stopped",
+      "status": "running",
+      "restart_count": 0
+    },
+    {
+      "name": "de-platform-catalog-1",
+      "restart_policy": "unless-stopped",
+      "status": "running",
+      "restart_count": 0
+    },
+    {
+      "name": "de-platform-spark-thrift-1",
+      "restart_policy": "unless-stopped",
+      "status": "running",
+      "restart_count": 0
+    },
+    {
+      "name": "de-platform-dagster-code-1",
+      "restart_policy": "unless-stopped",
+      "status": "running",
+      "restart_count": 0
+    },
+    {
+      "name": "de-platform-dagster-webserver-1",
+      "restart_policy": "unless-stopped",
+      "status": "running",
+      "restart_count": 0
+    },
+    {
+      "name": "de-platform-dagster-daemon-1",
+      "restart_policy": "unless-stopped",
+      "status": "running",
+      "restart_count": 0
+    },
+    {
+      "name": "de-platform-bronze-stream-1",
+      "restart_policy": "unless-stopped",
+      "status": "running",
+      "restart_count": 0
+    }
+  ],
+  "restarts": [
+    {
+      "service": "kafka",
+      "container": "de-platform-kafka-1",
+      "command": "docker restart de-platform-kafka-1",
+      "started_at_utc": "2026-11-27T08:29:01.2542644Z",
+      "ready_at_utc": "2026-11-27T08:29:11.7797996Z",
+      "dependents": {
+        "spark_thrift_query": "SELECT 1 returned 1",
+        "dagster_ui_http": 200
+      },
+      "bronze_restart_count_before": 0,
+      "bronze_restart_count_after": 0
+    },
+    {
+      "service": "catalog",
+      "container": "de-platform-catalog-1",
+      "command": "docker restart de-platform-catalog-1",
+      "started_at_utc": "2026-11-27T08:29:22.6811974Z",
+      "ready_at_utc": "2026-11-27T08:29:28.6570264Z",
+      "dependents": {
+        "spark_thrift_silver_count": 2964489,
+        "dagster_ui_http": 200
+      },
+      "bronze_restart_count_before": 0,
+      "bronze_restart_count_after": 0
+    }
+  ],
+  "dagster_health": {
+    "status": "passed",
+    "location": "LOADED",
+    "asset_keys": 19,
+    "active_runs": 0,
+    "services_not_running": []
+  },
+  "post_restart_counts": [
+    {
+      "table": "bronze_rows",
+      "observed": 3041657,
+      "expected": 3041657,
+      "matches": true
+    },
+    {
+      "table": "bronze_distinct_event_ids",
+      "observed": 2964624,
+      "expected": 2964624,
+      "matches": true
+    },
+    {
+      "table": "rejects_rows",
+      "observed": 0,
+      "expected": 0,
+      "matches": true
+    },
+    {
+      "table": "silver_trips",
+      "observed": 2964489,
+      "expected": 2964489,
+      "matches": true
+    },
+    {
+      "table": "silver_trips_quarantine",
+      "observed": 135,
+      "expected": 135,
+      "matches": true
+    },
+    {
+      "table": "fact_trips",
+      "observed": 2964489,
+      "expected": 2964489,
+      "matches": true
+    },
+    {
+      "table": "mart_daily_revenue_by_borough",
+      "observed": 245,
+      "expected": 245,
+      "matches": true
+    },
+    {
+      "table": "mart_hourly_demand_by_zone",
+      "observed": 77517,
+      "expected": 77517,
+      "matches": true
+    },
+    {
+      "table": "mart_top_pickup_zones_daily",
+      "observed": 310,
+      "expected": 310,
+      "matches": true
+    }
+  ],
+  "bronze_table": "phase1.bronze.taxi_trips_raw",
+  "rejects_table": "phase1.bronze.taxi_trips_rejects",
+  "no_raw_topic_publishes": true,
+  "no_checkpoint_content_changes": true
+}

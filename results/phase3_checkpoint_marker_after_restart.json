@@ -1,0 +1,15 @@
+﻿{
+    "status":  "failed",
+    "started_at_utc":  "2026-10-27T16:05:35.7168204Z",
+    "samples":  [
+
+                ],
+    "kafka_offsets_before":  {
+                                 "2":  333415,
+                                 "1":  332725,
+                                 "0":  333861
+                             },
+    "marker_publish_started_at_utc":  "2026-10-27T16:05:38.1992075Z",
+    "error":  " Container de-platform-catalog-1 Running ",
+    "finished_at_utc":  "2026-10-27T16:05:43.6268516Z"
+}

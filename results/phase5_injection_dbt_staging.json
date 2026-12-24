@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "models": [
+    {
+      "status": "OK",
+      "schema": "demo_staging",
+      "model": "trip_quality_rules",
+      "line": "15:38:08  1 of 5 OK created sql table model demo_staging.trip_quality_rules .............. [OK in 32.51s]"
+    },
+    {
+      "status": "OK",
+      "schema": "demo_staging",
+      "model": "stg_trips",
+      "line": "15:38:53  2 of 5 OK created sql table model demo_staging.stg_trips ....................... [OK in 45.16s]"
+    },
+    {
+      "status": "OK",
+      "schema": "demo_silver",
+      "model": "silver_trips",
+      "line": "15:39:13  3 of 5 OK created sql incremental model demo_silver.silver_trips ............... [OK in 20.36s]"
+    },
+    {
+      "status": "OK",
+      "schema": "demo_silver",
+      "model": "silver_trips_quarantine",
+      "line": "15:39:25  4 of 5 OK created sql incremental model demo_silver.silver_trips_quarantine .... [OK in 11.43s]"
+    },
+    {
+      "status": "OK",
+      "schema": "demo_staging",
+      "model": "dq_partition_metrics",
+      "line": "15:39:41  5 of 5 OK created sql incremental model demo_staging.dq_partition_metrics ...... [OK in 16.06s]"
+    }
+  ],
+  "elapsed": "0 hours 2 minutes and 18.40 seconds",
+  "dbt_summary": "15:39:41  Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5",
+  "initial_failed_attempt": {
+    "command": "dbt stage",
+    "error": "Usage: dbt [OPTIONS] [COMMAND] [ARGS]...\nTry 'dbt --help' for help.\n\nError: No such command 'stage'.",
+    "log": "logs/phase5_demo_dbt_attempt3.stderr.log"
+  },
+  "successful_attempt_logs": [
+    "logs/phase5_demo_dbt_attempt4.stdout.log",
+    "logs/phase5_demo_dbt_attempt4.stderr.log"
+  ]
+}

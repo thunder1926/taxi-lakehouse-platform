@@ -1,0 +1,33 @@
+{
+  "databases": [
+    "bronze",
+    "default",
+    "gold",
+    "phase0",
+    "silver",
+    "staging"
+  ],
+  "tables": {
+    "bronze": [
+      "taxi_trips_raw",
+      "taxi_trips_rejects"
+    ],
+    "default": [
+      "catalog_persistence_smoke",
+      "iceberg_probe",
+      "payment_type",
+      "rate_code",
+      "taxi_zone_lookup"
+    ],
+    "gold": [
+      "dim_payment_type",
+      "dim_rate_code",
+      "dim_zone"
+    ],
+    "phase0": [
+      "rest_smoke"
+    ],
+    "silver": [],
+    "staging": []
+  }
+}

@@ -1,0 +1,2491 @@
+{
+  "status": "audit_complete",
+  "tracked_file_count": 798,
+  "tracked_noise_files": [
+    {
+      "path": "metastore_db/README_DO_NOT_TOUCH_FILES.txt",
+      "bytes": 608,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/db.lck",
+      "bytes": 38,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/dbex.lck",
+      "bytes": 4,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/log/README_DO_NOT_TOUCH_FILES.txt",
+      "bytes": 532,
+      "classification": "tracked_log",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/log/log.ctrl",
+      "bytes": 48,
+      "classification": "tracked_log",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/log/log1.dat",
+      "bytes": 1048576,
+      "classification": "tracked_log",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/log/logmirror.ctrl",
+      "bytes": 48,
+      "classification": "tracked_log",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/README_DO_NOT_TOUCH_FILES.txt",
+      "bytes": 533,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c10.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c101.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c111.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c121.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c130.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c141.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c150.dat",
+      "bytes": 20480,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c161.dat",
+      "bytes": 20480,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c171.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c180.dat",
+      "bytes": 77824,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c191.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1a1.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1b1.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1c0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1e0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1f1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c20.dat",
+      "bytes": 106496,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c200.dat",
+      "bytes": 12288,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c211.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c221.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c230.dat",
+      "bytes": 323584,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c241.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c251.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c260.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c271.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c281.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c290.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2b1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2c1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2d0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2f0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c300.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c31.dat",
+      "bytes": 24576,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c311.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c321.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c331.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c340.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c351.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c361.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c371.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c380.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c391.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3b1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3c0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3f1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c400.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c41.dat",
+      "bytes": 36864,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c411.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c421.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c430.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c441.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c451.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c461.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c470.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c481.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c490.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4b0.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4c1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4f0.dat",
+      "bytes": 12288,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c501.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c51.dat",
+      "bytes": 24576,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c510.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c521.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c530.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c541.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c550.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c561.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c570.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c581.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c590.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5b0.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5c1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5d0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5f0.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c60.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c601.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c610.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c621.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c630.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c641.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c650.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c661.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c670.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c681.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c690.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6b0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6c1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6d0.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6f0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c701.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c71.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c711.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c721.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c731.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c741.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c751.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c761.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c771.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c781.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c791.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7b1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7c1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7f1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c801.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c81.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c811.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c821.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c831.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c840.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c851.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c860.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c871.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c880.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c891.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8a0.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8b1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8c1.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8f1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c90.dat",
+      "bytes": 77824,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c901.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c911.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c920.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c931.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c941.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c951.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c961.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c971.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c980.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c991.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9a0.dat",
+      "bytes": 12288,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9b1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9c0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9f0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca01.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca1.dat",
+      "bytes": 69632,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca11.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca20.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca31.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca41.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca51.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca60.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca71.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca80.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca91.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/caa1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cab1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cac1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cb1.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cc0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cd1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ce1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cf0.dat",
+      "bytes": 20480,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/service.properties",
+      "bytes": 902,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "results/dbt_diagnostic.json",
+      "bytes": 310054,
+      "classification": null,
+      "absolute_path_line_numbers": [
+        86,
+        92,
+        104,
+        110,
+        122,
+        128,
+        173
+      ]
+    },
+    {
+      "path": "results/dependency_install.json",
+      "bytes": 4769,
+      "classification": null,
+      "absolute_path_line_numbers": [
+        16
+      ]
+    },
+    {
+      "path": "results/phase2_backlog_drain.json",
+      "bytes": 1349941,
+      "classification": "large_result",
+      "absolute_path_line_numbers": [],
+      "content_summary": "Phase 2b backlog drain benchmark results, machine metadata, rates and invariant outcomes"
+    },
+    {
+      "path": "results/phase3_docker_disk.json",
+      "bytes": 55815,
+      "classification": null,
+      "absolute_path_line_numbers": [
+        11,
+        32,
+        53,
+        74,
+        95,
+        116,
+        137,
+        158,
+        179,
+        200,
+        221,
+        242,
+        263,
+        321,
+        342,
+        363,
+        384,
+        405,
+        426,
+        447,
+        468,
+        489,
+        510
+      ]
+    },
+    {
+      "path": "results/phase4_backfill_memory.jsonl",
+      "bytes": 2848493,
+      "classification": "large_result",
+      "absolute_path_line_numbers": [],
+      "content_summary": "2-second container and SeaweedFS memory sampler records from full backfill"
+    },
+    {
+      "path": "results/phase4_backlog_drain_merge.json",
+      "bytes": 1237082,
+      "classification": "large_result",
+      "absolute_path_line_numbers": [],
+      "content_summary": "Phase 4 merge-based backlog-drain benchmark results and memory/OOM findings"
+    },
+    {
+      "path": "results/phase4_final_environment.json",
+      "bytes": 22274,
+      "classification": null,
+      "absolute_path_line_numbers": [
+        25,
+        46,
+        67,
+        88,
+        109,
+        130,
+        151,
+        172,
+        193,
+        214,
+        235,
+        256,
+        277
+      ]
+    },
+    {
+      "path": "results/phase4_partition_counts.json",
+      "bytes": 3737,
+      "classification": null,
+      "absolute_path_line_numbers": [
+        4
+      ]
+    },
+    {
+      "path": "spikes/dbt-duckdb/.user.yml",
+      "bytes": 42,
+      "classification": "spikes_generated_or_binary",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "spikes/dbt-spark/.user.yml",
+      "bytes": 42,
+      "classification": "spikes_generated_or_binary",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "spikes/spark/runtime_info.json",
+      "bytes": 589,
+      "classification": "spikes_generated_or_binary",
+      "absolute_path_line_numbers": []
+    }
+  ],
+  "tracked_log_files": [
+    {
+      "path": "metastore_db/log/README_DO_NOT_TOUCH_FILES.txt",
+      "bytes": 532,
+      "classification": "tracked_log",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/log/log.ctrl",
+      "bytes": 48,
+      "classification": "tracked_log",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/log/log1.dat",
+      "bytes": 1048576,
+      "classification": "tracked_log",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/log/logmirror.ctrl",
+      "bytes": 48,
+      "classification": "tracked_log",
+      "absolute_path_line_numbers": []
+    }
+  ],
+  "large_results_over_1MiB": [
+    {
+      "path": "results/phase2_backlog_drain.json",
+      "bytes": 1349941,
+      "classification": "large_result",
+      "absolute_path_line_numbers": [],
+      "content_summary": "Phase 2b backlog drain benchmark results, machine metadata, rates and invariant outcomes"
+    },
+    {
+      "path": "results/phase4_backfill_memory.jsonl",
+      "bytes": 2848493,
+      "classification": "large_result",
+      "absolute_path_line_numbers": [],
+      "content_summary": "2-second container and SeaweedFS memory sampler records from full backfill"
+    },
+    {
+      "path": "results/phase4_backlog_drain_merge.json",
+      "bytes": 1237082,
+      "classification": "large_result",
+      "absolute_path_line_numbers": [],
+      "content_summary": "Phase 4 merge-based backlog-drain benchmark results and memory/OOM findings"
+    }
+  ],
+  "cache_runtime_files": [
+    {
+      "path": "metastore_db/README_DO_NOT_TOUCH_FILES.txt",
+      "bytes": 608,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/db.lck",
+      "bytes": 38,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/dbex.lck",
+      "bytes": 4,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/README_DO_NOT_TOUCH_FILES.txt",
+      "bytes": 533,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c10.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c101.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c111.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c121.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c130.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c141.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c150.dat",
+      "bytes": 20480,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c161.dat",
+      "bytes": 20480,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c171.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c180.dat",
+      "bytes": 77824,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c191.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1a1.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1b1.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1c0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1e0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c1f1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c20.dat",
+      "bytes": 106496,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c200.dat",
+      "bytes": 12288,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c211.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c221.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c230.dat",
+      "bytes": 323584,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c241.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c251.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c260.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c271.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c281.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c290.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2b1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2c1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2d0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c2f0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c300.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c31.dat",
+      "bytes": 24576,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c311.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c321.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c331.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c340.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c351.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c361.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c371.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c380.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c391.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3b1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3c0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c3f1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c400.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c41.dat",
+      "bytes": 36864,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c411.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c421.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c430.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c441.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c451.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c461.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c470.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c481.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c490.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4b0.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4c1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c4f0.dat",
+      "bytes": 12288,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c501.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c51.dat",
+      "bytes": 24576,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c510.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c521.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c530.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c541.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c550.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c561.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c570.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c581.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c590.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5b0.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5c1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5d0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c5f0.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c60.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c601.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c610.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c621.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c630.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c641.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c650.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c661.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c670.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c681.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c690.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6b0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6c1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6d0.dat",
+      "bytes": 98304,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c6f0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c701.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c71.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c711.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c721.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c731.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c741.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c751.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c761.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c771.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c781.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c791.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7a1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7b1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7c1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c7f1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c801.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c81.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c811.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c821.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c831.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c840.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c851.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c860.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c871.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c880.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c891.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8a0.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8b1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8c1.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c8f1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c90.dat",
+      "bytes": 77824,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c901.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c911.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c920.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c931.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c941.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c951.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c961.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c971.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c980.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c991.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9a0.dat",
+      "bytes": 12288,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9b1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9c0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9d1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9e1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/c9f0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca01.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca1.dat",
+      "bytes": 69632,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca11.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca20.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca31.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca41.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca51.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca60.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca71.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca80.dat",
+      "bytes": 65536,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ca91.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/caa1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cab1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cac1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cb1.dat",
+      "bytes": 16384,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cc0.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cd1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/ce1.dat",
+      "bytes": 8192,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/seg0/cf0.dat",
+      "bytes": 20480,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "metastore_db/service.properties",
+      "bytes": 902,
+      "classification": "cache_or_runtime",
+      "absolute_path_line_numbers": []
+    }
+  ],
+  "spikes_binary_generated_files": [
+    {
+      "path": "spikes/dbt-duckdb/.user.yml",
+      "bytes": 42,
+      "classification": "spikes_generated_or_binary",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "spikes/dbt-spark/.user.yml",
+      "bytes": 42,
+      "classification": "spikes_generated_or_binary",
+      "absolute_path_line_numbers": []
+    },
+    {
+      "path": "spikes/spark/runtime_info.json",
+      "bytes": 589,
+      "classification": "spikes_generated_or_binary",
+      "absolute_path_line_numbers": []
+    }
+  ],
+  "tracked_spikes_source_files": [
+    "spikes/Dockerfile.spark",
+    "spikes/check_dagster_graph.py",
+    "spikes/check_kafka.py",
+    "spikes/check_object_store.py",
+    "spikes/compose.yaml",
+    "spikes/dagster_assets.py",
+    "spikes/dbt-duckdb/.user.yml",
+    "spikes/dbt-duckdb/dbt_project.yml",
+    "spikes/dbt-duckdb/models/schema.yml",
+    "spikes/dbt-duckdb/models/yellow_trip_sample.sql",
+    "spikes/dbt-duckdb/profiles.yml",
+    "spikes/dbt-spark/.user.yml",
+    "spikes/dbt-spark/dbt_project.yml",
+    "spikes/dbt-spark/models/iceberg_probe.sql",
+    "spikes/dbt-spark/models/schema.yml",
+    "spikes/dbt-spark/profiles.yml",
+    "spikes/image_preflight.ps1",
+    "spikes/profile_dataset.py",
+    "spikes/report_python_versions.py",
+    "spikes/report_service_status.ps1",
+    "spikes/requirements-dagster.txt",
+    "spikes/requirements-dataset.txt",
+    "spikes/requirements-dbt.txt",
+    "spikes/requirements-spark.txt",
+    "spikes/requirements-storage.txt",
+    "spikes/run_dagster_asset.py",
+    "spikes/sample_docker_stats.ps1",
+    "spikes/spark/iceberg_smoke.py",
+    "spikes/spark/kafka_to_iceberg.py",
+    "spikes/spark/runtime_info.json",
+    "spikes/spark/runtime_info.py",
+    "spikes/summarize_validation_times.py",
+    "spikes/time_phase0_validations.ps1"
+  ],
+  "absolute_local_path_files": [
+    {
+      "path": "results/dbt_diagnostic.json",
+      "line_count": 4,
+      "line_numbers": [
+        92,
+        110,
+        128,
+        173
+      ]
+    },
+    {
+      "path": "results/docker_desktop_status.json",
+      "line_count": 1,
+      "line_numbers": [
+        7
+      ]
+    },
+    {
+      "path": "results/phase2_clean_rerun.json",
+      "line_count": 1,
+      "line_numbers": [
+        8
+      ]
+    },
+    {
+      "path": "results/phase3_cleanroom_invariants.json",
+      "line_count": 1,
+      "line_numbers": [
+        8
+      ]
+    },
+    {
+      "path": "results/phase3_dbt_build_attempt8.json",
+      "line_count": 1,
+      "line_numbers": [
+        447
+      ]
+    },
+    {
+      "path": "results/phase3_docker_disk.json",
+      "line_count": 23,
+      "line_numbers": [
+        11,
+        32,
+        53,
+        74,
+        95,
+        116,
+        137,
+        158,
+        179,
+        200,
+        221,
+        242,
+        263,
+        321,
+        342,
+        363,
+        384,
+        405,
+        426,
+        447,
+        468,
+        489,
+        510
+      ]
+    },
+    {
+      "path": "results/phase4_final_environment.json",
+      "line_count": 13,
+      "line_numbers": [
+        25,
+        46,
+        67,
+        88,
+        109,
+        130,
+        151,
+        172,
+        193,
+        214,
+        235,
+        256,
+        277
+      ]
+    },
+    {
+      "path": "results/phase4_partition_counts.json",
+      "line_count": 1,
+      "line_numbers": [
+        4
+      ]
+    },
+    {
+      "path": "results/stack_persistence.json",
+      "line_count": 1,
+      "line_numbers": [
+        10
+      ]
+    }
+  ],
+  "tracked_credential_named_files": [],
+  "count_summary": {
+    "tracked_logs": 4,
+    "large_results": 3,
+    "cache_runtime": 177,
+    "spikes_binary_generated": 3,
+    "absolute_path_files": 9,
+    "tracked_spike_files": 33,
+    "tracked_files": 798
+  }
+}

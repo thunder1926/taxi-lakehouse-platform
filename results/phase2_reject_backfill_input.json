@@ -1,0 +1,13 @@
+{
+  "status": "prepared",
+  "messages": [
+    {
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134455,
+      "raw_payload": "{\"event_id\": \"wrong-type\", \"event_time\": \"2024-01-01T00:00:00\", \"schema_version\": \"one\"}",
+      "kafka_timestamp_ms": 1792770166373,
+      "label": "wrong_type"
+    }
+  ]
+}

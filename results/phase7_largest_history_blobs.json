@@ -1,0 +1,149 @@
+[
+  {
+    "path": "results/phase4_backfill_memory.jsonl",
+    "size": 2845630,
+    "commits": [
+      "b6936fd6e755d09dbf2fcc7ab4655e21a21d1b9c"
+    ]
+  },
+  {
+    "path": "results/phase2_backlog_drain.json",
+    "size": 1328402,
+    "commits": [
+      "979cfe19575fb46f1099222ba9726b8d418e1359"
+    ]
+  },
+  {
+    "path": "results/phase4_backlog_drain_merge.json",
+    "size": 1223854,
+    "commits": [
+      "c99e014cf8e7a7798ecb02c2d27e9a65422b3a37"
+    ]
+  },
+  {
+    "path": "metastore_db/log/log1.dat",
+    "size": 1048576,
+    "commits": [
+      "9fdea830a2490c987a6ba40b906f5f8eaebe6137",
+      "a36aa7087dc035d086ee29a6815b8ff64d6e6113"
+    ]
+  },
+  {
+    "path": "metastore_db/log/log1.dat",
+    "size": 1048576,
+    "commits": [
+      "048380c95fdef46fc47dce8098076f8d4b249867"
+    ]
+  },
+  {
+    "path": "metastore_db/log/log1.dat",
+    "size": 1048576,
+    "commits": [
+      "a36aa7087dc035d086ee29a6815b8ff64d6e6113",
+      "b6936fd6e755d09dbf2fcc7ab4655e21a21d1b9c"
+    ]
+  },
+  {
+    "path": "spikes/spark/metastore_db/log/log1.dat",
+    "size": 1048576,
+    "commits": [
+      "2805e511d750277a7f54ab5fc0e774a547edcc98",
+      "979cfe19575fb46f1099222ba9726b8d418e1359"
+    ]
+  },
+  {
+    "path": "metastore_db/log/log1.dat",
+    "size": 1048576,
+    "commits": [
+      "c99e014cf8e7a7798ecb02c2d27e9a65422b3a37",
+      "979cfe19575fb46f1099222ba9726b8d418e1359"
+    ]
+  },
+  {
+    "path": "metastore_db/log/log1.dat",
+    "size": 1048576,
+    "commits": [
+      "048380c95fdef46fc47dce8098076f8d4b249867",
+      "9fdea830a2490c987a6ba40b906f5f8eaebe6137"
+    ]
+  },
+  {
+    "path": "metastore_db/log/log1.dat",
+    "size": 1048576,
+    "commits": [
+      "b6936fd6e755d09dbf2fcc7ab4655e21a21d1b9c",
+      "d1384cfa50bb5f7232eb1dd4eb3003c2c1042924"
+    ]
+  },
+  {
+    "path": "metastore_db/log/log1.dat",
+    "size": 1048576,
+    "commits": [
+      "d1384cfa50bb5f7232eb1dd4eb3003c2c1042924",
+      "c99e014cf8e7a7798ecb02c2d27e9a65422b3a37"
+    ]
+  },
+  {
+    "path": "results/phase4_runner_state.json",
+    "size": 624714,
+    "commits": [
+      "b6936fd6e755d09dbf2fcc7ab4655e21a21d1b9c"
+    ]
+  },
+  {
+    "path": "results/phase2_clean_rerun.json",
+    "size": 437611,
+    "commits": [
+      "979cfe19575fb46f1099222ba9726b8d418e1359"
+    ]
+  },
+  {
+    "path": "results/phase2_backlog_drain_attempt1.json",
+    "size": 419274,
+    "commits": [
+      "979cfe19575fb46f1099222ba9726b8d418e1359"
+    ]
+  },
+  {
+    "path": "results/phase2_query_progress.jsonl",
+    "size": 404518,
+    "commits": [
+      "b6936fd6e755d09dbf2fcc7ab4655e21a21d1b9c"
+    ]
+  },
+  {
+    "path": "metastore_db/seg0/c230.dat",
+    "size": 323584,
+    "commits": [
+      "979cfe19575fb46f1099222ba9726b8d418e1359"
+    ]
+  },
+  {
+    "path": "results/phase5_injection_matrix_corrected.json",
+    "size": 319599,
+    "commits": [
+      "9fdea830a2490c987a6ba40b906f5f8eaebe6137"
+    ]
+  },
+  {
+    "path": "results/phase5_injection_matrix.json",
+    "size": 317299,
+    "commits": [
+      "9fdea830a2490c987a6ba40b906f5f8eaebe6137"
+    ]
+  },
+  {
+    "path": "results/phase3_dbt_duplicate_replay_build.json",
+    "size": 314748,
+    "commits": [
+      "979cfe19575fb46f1099222ba9726b8d418e1359"
+    ]
+  },
+  {
+    "path": "results/phase3_dbt_final_build2.json",
+    "size": 312365,
+    "commits": [
+      "979cfe19575fb46f1099222ba9726b8d418e1359"
+    ]
+  }
+]

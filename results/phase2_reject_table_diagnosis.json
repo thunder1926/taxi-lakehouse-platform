@@ -1,0 +1,56 @@
+{
+  "status": "diagnosed",
+  "injected_messages": [
+    {
+      "label": "invalid_json",
+      "topic": "taxi.trips.raw",
+      "partition": 1,
+      "offset": 132472
+    },
+    {
+      "label": "missing_required_field",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134454
+    },
+    {
+      "label": "wrong_type",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134455
+    },
+    {
+      "label": "empty_value",
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 134456
+    }
+  ],
+  "reject_rows": [
+    {
+      "raw_payload": "{\"schema_version\": 1}",
+      "kafka_partition": 0,
+      "kafka_offset": 134454,
+      "reject_reason": "missing_event_id"
+    },
+    {
+      "raw_payload": "",
+      "kafka_partition": 0,
+      "kafka_offset": 134456,
+      "reject_reason": "empty_value"
+    },
+    {
+      "raw_payload": "{not-json",
+      "kafka_partition": 1,
+      "kafka_offset": 132472,
+      "reject_reason": "missing_event_id"
+    }
+  ],
+  "injected_messages_absent_from_rejects": [
+    {
+      "label": "wrong_type",
+      "partition": 0,
+      "offset": 134455
+    }
+  ]
+}

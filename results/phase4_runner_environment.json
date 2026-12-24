@@ -1,0 +1,8 @@
+{
+  "status": "recorded",
+  "captured_at_utc": "2026-11-14T15:59:48.1907764Z",
+  "docker_server_version": "29.9.2",
+  "docker_mem_total_bytes": 10430869504,
+  "docker_vm_gib": 9.715,
+  "minimum_runner_gate_gib": 9.0
+}

@@ -1,0 +1,92 @@
+{
+  "contract_columns_missing_from_event": [],
+  "contract_source_columns_missing_from_2025": [],
+  "event_columns_not_in_contract": [
+    "cbd_congestion_fee"
+  ],
+  "event_id": {
+    "algorithm": "SHA-256 of basename(file) + NUL + zero-based physical row index",
+    "expected_first_event_id_from_algorithm": "1c36e831c6183f7ce323b0f36ffd1e51aa025e6f248a5ef76be531da8f1197e2",
+    "first_event_id": "1c36e831c6183f7ce323b0f36ffd1e51aa025e6f248a5ef76be531da8f1197e2",
+    "first_row_index": 0,
+    "matches": true
+  },
+  "mapping_behavior": {
+    "added_cbd_congestion_fee": "preserved in producer JSON because unknown source keys are copied; it is not a contract field.",
+    "field_type_conversions": [
+      {
+        "event_json_type": "string",
+        "example": "2025-01-01T00:18:38",
+        "reason": "producer._json_value converts datetime values with isoformat()",
+        "source_type": "timestamp[us]"
+      },
+      {
+        "event_json_type": "string",
+        "reason": "PyArrow value is converted to Python str",
+        "source_type": "large_string"
+      },
+      {
+        "event_json_type": "JSON integer",
+        "reason": "Python integer is emitted as a JSON number",
+        "source_type": "int32/int64"
+      },
+      {
+        "event_json_type": "JSON number",
+        "reason": "Python float is emitted as a JSON number",
+        "source_type": "double"
+      }
+    ],
+    "implementation": "src/producer/events.py::row_to_event copies every source mapping entry, then adds event_id, event_time, schema_version; it does not project to EVENT_FIELDS.",
+    "missing_contract_source_field": "none for this file; no contract source column is filled with null by the producer.",
+    "unknown_field_dropped_by_producer": false
+  },
+  "parquet_columns_not_in_event_contract": [
+    "cbd_congestion_fee"
+  ],
+  "parquet_source_columns": [
+    "VendorID",
+    "tpep_pickup_datetime",
+    "tpep_dropoff_datetime",
+    "passenger_count",
+    "trip_distance",
+    "RatecodeID",
+    "store_and_fwd_flag",
+    "PULocationID",
+    "DOLocationID",
+    "payment_type",
+    "fare_amount",
+    "extra",
+    "mta_tax",
+    "tip_amount",
+    "tolls_amount",
+    "improvement_surcharge",
+    "total_amount",
+    "congestion_surcharge",
+    "Airport_fee",
+    "cbd_congestion_fee"
+  ],
+  "producer_result": {
+    "achieved_rate_rows_per_second": 2730.4657194880965,
+    "arguments": {
+      "bootstrap_servers": "kafka:29092",
+      "dry_run_output": "/tmp/yellow_tripdata_2025-01_first10000.jsonl",
+      "end_row": null,
+      "event_date": null,
+      "file": "/workspace/data/raw/yellow_tripdata_2025-01.parquet",
+      "max_rows": 10000,
+      "outliers": false,
+      "rate": 4000.0,
+      "start_row": 0,
+      "topic": "taxi.trips.raw"
+    },
+    "elapsed_seconds": 3.662378885999999,
+    "result_file": "/tmp/producer-results/producer_20261213T145744_893556893.json",
+    "rows_sent": 10000,
+    "status": "sent"
+  },
+  "schema_version": {
+    "contract": 1,
+    "observed": 1
+  },
+  "status": "passed"
+}

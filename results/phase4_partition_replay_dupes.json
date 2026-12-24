@@ -1,0 +1,98 @@
+{
+  "status": "passed",
+  "partition_key": "2024-01-15",
+  "events_replayed": 77033,
+  "producer_rate_events_per_second": 4000,
+  "producer_attempt": {
+    "process_exit_reason": "result JSON write failed after Kafka publish",
+    "exact_error": "OSError: [Errno 30] Read-only file system: 'results/producer_20261115T162357_161104421.json'",
+    "stderr_tail": [
+      "    return io.open(self, mode, buffering, encoding, errors, newline)",
+      "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "OSError: [Errno 30] Read-only file system: 'results/producer_20261115T162357_161104421.json'"
+    ]
+  },
+  "publish_confirmed_by_kafka_offsets": true,
+  "kafka_end_offsets_before": [
+    {
+      "partition": 0,
+      "end_offset": 988944
+    },
+    {
+      "partition": 1,
+      "end_offset": 987865
+    },
+    {
+      "partition": 2,
+      "end_offset": 987815
+    }
+  ],
+  "kafka_end_offsets_after": [
+    {
+      "partition": 0,
+      "end_offset": 1014571
+    },
+    {
+      "partition": 1,
+      "end_offset": 1013823
+    },
+    {
+      "partition": 2,
+      "end_offset": 1013263
+    }
+  ],
+  "bronze_before": {
+    "rows": 2964624,
+    "distinct_kafka_coordinates": 2964624,
+    "distinct_event_ids": 2964624
+  },
+  "bronze_after": {
+    "rows": 3041657,
+    "distinct_kafka_coordinates": 3041657,
+    "distinct_event_ids": 2964624
+  },
+  "bronze_rows_increased_by": 77033,
+  "bronze_distinct_event_ids_unchanged": true,
+  "silver_quarantine_fact": {
+    "silver_trips": {
+      "before_row_count": 2964489,
+      "after_row_count": 2964489,
+      "row_count_unchanged": true,
+      "before_business_hash_sum": "22105507484327862508732",
+      "after_business_hash_sum": "22105507484327862508732",
+      "business_hash_unchanged": true,
+      "business_columns_unchanged": true,
+      "identical": true
+    },
+    "silver_trips_quarantine": {
+      "before_row_count": 135,
+      "after_row_count": 135,
+      "row_count_unchanged": true,
+      "before_business_hash_sum": "-1595560552976979781",
+      "after_business_hash_sum": "-1595560552976979781",
+      "business_hash_unchanged": true,
+      "business_columns_unchanged": true,
+      "identical": true
+    },
+    "fact_trips": {
+      "before_row_count": 2964489,
+      "after_row_count": 2964489,
+      "row_count_unchanged": true,
+      "before_business_hash_sum": "-637214095305796457899",
+      "after_business_hash_sum": "-637214095305796457899",
+      "business_hash_unchanged": true,
+      "business_columns_unchanged": true,
+      "identical": true
+    }
+  },
+  "dbt_run_id": "83487ea1-eb59-48d1-9e53-fdeddcb6d497",
+  "dbt_run_status": "SUCCESS",
+  "dbt_run_duration_seconds": 85.358,
+  "sources": {
+    "bronze_before": "results/phase4_partition_replay_dupes_before_bronze.json",
+    "bronze_after": "results/phase4_bronze_invariants.json",
+    "table_before": "results/phase4_partition_rerun_after_2.json",
+    "table_after": "results/phase4_partition_replay_dupes_after.json"
+  },
+  "generated_at_utc": "2026-11-16T16:08:17.654376+00:00"
+}

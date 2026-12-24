@@ -1,0 +1,129 @@
+{
+  "status": "passed",
+  "run_number": 1,
+  "started_at_utc": "2026-11-02T16:13:27.1939477Z",
+  "shared_progress_file_used": false,
+  "checkpoint_samples": [
+    {
+      "sampled_at_utc": "2026-11-02T16:16:02.7331849Z",
+      "committed_batch": 62,
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022557
+      }
+    },
+    {
+      "sampled_at_utc": "2026-11-02T16:16:07.9489146Z",
+      "committed_batch": 62,
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022557
+      }
+    },
+    {
+      "sampled_at_utc": "2026-11-02T16:16:13.0853259Z",
+      "committed_batch": 62,
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022557
+      }
+    },
+    {
+      "sampled_at_utc": "2026-11-02T16:16:18.1727509Z",
+      "committed_batch": 62,
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022557
+      }
+    },
+    {
+      "sampled_at_utc": "2026-11-02T16:16:23.2843903Z",
+      "committed_batch": 62,
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022557
+      }
+    },
+    {
+      "sampled_at_utc": "2026-11-02T16:16:28.4227536Z",
+      "committed_batch": 63,
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022559
+      }
+    },
+    {
+      "sampled_at_utc": "2026-11-02T16:16:33.5908579Z",
+      "committed_batch": 63,
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022559
+      }
+    },
+    {
+      "sampled_at_utc": "2026-11-02T16:16:38.7143809Z",
+      "committed_batch": 64,
+      "committed_offsets": {
+        "2": 1021084,
+        "1": 1020983,
+        "0": 1022560
+      }
+    }
+  ],
+  "warmup_start_requested_at_utc": "2026-11-02T16:13:27.2017868Z",
+  "warmup_up_output": "\n Container de-platform-bronze-stream-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-readiness-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-seaweedfs-1 Running \n Container de-platform-checkpoint-init-1 Starting \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-checkpoint-init-1 Started \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-checkpoint-init-1 Waiting \n Container de-platform-checkpoint-init-1 Exited \n Container de-platform-readiness-1 Healthy \n",
+  "warmup_startup_seconds": 4.319,
+  "warmup_driver_ready_at_utc": "2026-11-02T16:13:31.5397835Z",
+  "down_started_at_utc": "2026-11-02T16:13:31.5403205Z",
+  "down_output": "\n Container de-platform-init-1 Stopping \n Container de-platform-bronze-stream-1 Stopping \n Container de-platform-init-1 Stopped \n Container de-platform-init-1 Removing \n Container de-platform-init-1 Removed \n Container de-platform-bronze-stream-1 Stopped \n Container de-platform-bronze-stream-1 Removing \n Container de-platform-bronze-stream-1 Removed \n Container de-platform-checkpoint-init-1 Stopping \n Container de-platform-readiness-1 Stopping \n Container de-platform-checkpoint-init-1 Stopped \n Container de-platform-checkpoint-init-1 Removing \n Container de-platform-checkpoint-init-1 Removed \n Container de-platform-readiness-1 Stopped \n Container de-platform-readiness-1 Removing \n Container de-platform-readiness-1 Removed \n Container de-platform-kafka-1 Stopping \n Container de-platform-catalog-1 Stopping \n Container de-platform-catalog-1 Stopped \n Container de-platform-catalog-1 Removing \n Container de-platform-catalog-1 Removed \n Container de-platform-seaweedfs-1 Stopping \n Container de-platform-kafka-1 Stopped \n Container de-platform-kafka-1 Removing \n Container de-platform-kafka-1 Removed \n Container de-platform-seaweedfs-1 Stopped \n Container de-platform-seaweedfs-1 Removing \n Container de-platform-seaweedfs-1 Removed \n Container de-platform-s3-config-1 Stopping \n Container de-platform-s3-config-1 Stopped \n Container de-platform-s3-config-1 Removing \n Container de-platform-s3-config-1 Removed \n Network de-platform_default Removing \n Network de-platform_default Resource is still in use \n",
+  "checkpoint_volume_retained": "de-platform_bronze-checkpoints",
+  "base_up_output": "\n Container de-platform-kafka-1 Creating \n Container de-platform-s3-config-1 Creating \n Container de-platform-s3-config-1 Created \n Container de-platform-seaweedfs-1 Creating \n Container de-platform-kafka-1 Created \n Container de-platform-seaweedfs-1 Created \n Container de-platform-catalog-1 Creating \n Container de-platform-catalog-1 Created \n Container de-platform-readiness-1 Creating \n Container de-platform-readiness-1 Created \n Container de-platform-init-1 Creating \n Container de-platform-init-1 Created \n Container de-platform-kafka-1 Starting \n Container de-platform-s3-config-1 Starting \n Container de-platform-kafka-1 Started \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-seaweedfs-1 Starting \n Container de-platform-seaweedfs-1 Started \n Container de-platform-catalog-1 Starting \n Container de-platform-catalog-1 Started \n Container de-platform-readiness-1 Starting \n Container de-platform-readiness-1 Started \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n Container de-platform-init-1 Starting \n Container de-platform-init-1 Started \n",
+  "restart_up_requested_at_utc": "2026-11-02T16:14:19.2047786Z",
+  "ingest_up_output": "\n Container de-platform-catalog-1 Running \n Container de-platform-readiness-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-seaweedfs-1 Running \n Container de-platform-checkpoint-init-1 Creating \n Container de-platform-checkpoint-init-1 Created \n Container de-platform-bronze-stream-1 Creating \n Container de-platform-bronze-stream-1 Created \n Container de-platform-s3-config-1 Starting \n Container de-platform-checkpoint-init-1 Starting \n Container de-platform-checkpoint-init-1 Started \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-checkpoint-init-1 Waiting \n Container de-platform-checkpoint-init-1 Exited \n Container de-platform-readiness-1 Healthy \n Container de-platform-bronze-stream-1 Starting \n Container de-platform-bronze-stream-1 Started \n",
+  "restart_startup_seconds": 80.988,
+  "restart_driver_ready_at_utc": "2026-11-02T16:15:40.1947837Z",
+  "kafka_end_offsets_before_marker": {
+    "2": 1021084,
+    "1": 1020983,
+    "0": 1022559
+  },
+  "marker_publish_started_at_utc": "2026-11-02T16:15:43.4003587Z",
+  "marker_publish_output": "{\n  \"status\": \"sent\",\n  \"rows_sent\": 1,\n  \"elapsed_seconds\": 3.095689531000062,\n  \"achieved_rate_rows_per_second\": 0.32302980967117534,\n  \"arguments\": {\n    \"file\": \"/data/yellow_tripdata_2024-01.parquet\",\n    \"rate\": 5000.0,\n    \"max_rows\": 1,\n    \"start_row\": 100001,\n    \"end_row\": 100002,\n    \"bootstrap_servers\": \"kafka:29092\",\n    \"topic\": \"taxi.trips.raw\"\n  },\n  \"result_file\": \"results/producer_20261102T161550_030430315.json\"\n}\n\n Container de-platform-seaweedfs-1 Running \n Container de-platform-readiness-1 Running \n Container de-platform-catalog-1 Running \n Container de-platform-kafka-1 Running \n Container de-platform-s3-config-1 Starting \n Container de-platform-s3-config-1 Started \n Container de-platform-s3-config-1 Waiting \n Container de-platform-s3-config-1 Exited \n Container de-platform-readiness-1 Waiting \n Container de-platform-readiness-1 Healthy \n Container de-platform-producer-run-6024c0dac04d Creating \n Container de-platform-producer-run-6024c0dac04d Created \n",
+  "kafka_end_offsets_after_marker": {
+    "2": 1021084,
+    "1": 1020983,
+    "0": 1022560
+  },
+  "marker_kafka_coordinate": {
+    "topic": "taxi.trips.raw",
+    "partition": 0,
+    "offset": 1022559
+  },
+  "checkpoint_reached_at_utc": "2026-11-02T16:16:38.7154181Z",
+  "seconds_from_marker_publish_to_checkpoint": 55.315,
+  "latest_committed_batch": 64,
+  "coordinate_check_result_file": "results/phase3_checkpoint_marker_coordinate_manual.json",
+  "error": " Container de-platform-catalog-1 Running ",
+  "stream_logs_tail": "\n26/11/02 16:15:46 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.\n26/11/02 16:15:46 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.\n26/11/02 16:15:49 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.\n26/11/02 16:16:22 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 36138 milliseconds\n26/11/02 16:16:30 WARN S3FileIO: Unclosed S3FileIO instance created by:\n\torg.apache.iceberg.aws.s3.S3FileIO.initialize(S3FileIO.java:444)\n\torg.apache.iceberg.CatalogUtil.loadFileIO(CatalogUtil.java:402)\n\torg.apache.iceberg.rest.RESTSessionCatalog.newFileIO(RESTSessionCatalog.java:983)\n\torg.apache.iceberg.rest.RESTSessionCatalog.newFileIO(RESTSessionCatalog.java:974)\n\torg.apache.iceberg.rest.RESTSessionCatalog.initialize(RESTSessionCatalog.java:233)\n\torg.apache.iceberg.rest.RESTCatalog.initialize(RESTCatalog.java:82)\n\torg.apache.iceberg.CatalogUtil.loadCatalog(CatalogUtil.java:277)\n\torg.apache.iceberg.CatalogUtil.buildIcebergCatalog(CatalogUtil.java:331)\n\torg.apache.iceberg.spark.SparkCatalog.buildIcebergCatalog(SparkCatalog.java:153)\n\torg.apache.iceberg.spark.SparkCatalog.initialize(SparkCatalog.java:752)\n\torg.apache.spark.sql.connector.catalog.Catalogs$.load(Catalogs.scala:65)\n\torg.apache.spark.sql.connector.catalog.CatalogManager.$anonfun$catalog$1(CatalogManager.scala:54)\n\tscala.collection.mutable.HashMap.getOrElseUpdate(HashMap.scala:86)\n\torg.apache.spark.sql.connector.catalog.CatalogManager.catalog(CatalogManager.scala:54)\n\torg.apache.spark.sql.connector.catalog.CatalogManager.currentCatalog(CatalogManager.scala:135)\n\torg.apache.spark.sql.connector.catalog.CatalogManager.currentNamespace(CatalogManager.scala:94)\n\torg.apache.spark.sql.catalyst.optimizer.ReplaceCurrentLike.apply(finishAnalysis.scala:143)\n\torg.apache.spark.sql.catalyst.optimizer.ReplaceCurrentLike.apply(finishAnalysis.scala:140)\n\torg.apache.spark.sql.catalyst.optimizer.Optimizer$FinishAnalysis$.$anonfun$apply$1(Optimizer.scala:296)\n\tscala.collection.LinearSeqOptimized.foldLeft(LinearSeqOptimized.scala:126)\n\tscala.collection.LinearSeqOptimized.foldLeft$(LinearSeqOptimized.scala:122)\n\tscala.collection.immutable.List.foldLeft(List.scala:91)\n\torg.apache.spark.sql.catalyst.optimizer.Optimizer$FinishAnalysis$.apply(Optimizer.scala:296)\n\torg.apache.spark.sql.catalyst.optimizer.Optimizer$FinishAnalysis$.apply(Optimizer.scala:276)\n\torg.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$2(RuleExecutor.scala:222)\n\tscala.collection.IndexedSeqOptimized.foldLeft(IndexedSeqOptimized.scala:60)\n\tscala.collection.IndexedSeqOptimized.foldLeft$(IndexedSeqOptimized.scala:68)\n\tscala.collection.mutable.WrappedArray.foldLeft(WrappedArray.scala:38)\n\torg.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1(RuleExecutor.scala:219)\n\torg.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1$adapted(RuleExecutor.scala:211)\n\tscala.collection.immutable.List.foreach(List.scala:431)\n\torg.apache.spark.sql.catalyst.rules.RuleExecutor.execute(RuleExecutor.scala:211)\n\torg.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$executeAndTrack$1(RuleExecutor.scala:182)\n\torg.apache.spark.sql.catalyst.QueryPlanningTracker$.withTracker(QueryPlanningTracker.scala:89)\n\torg.apache.spark.sql.catalyst.rules.RuleExecutor.executeAndTrack(RuleExecutor.scala:182)\n\torg.apache.spark.sql.execution.QueryExecution.$anonfun$optimizedPlan$1(QueryExecution.scala:152)\n\torg.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:138)\n\torg.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$2(QueryExecution.scala:219)\n\torg.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:546)\n\torg.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$1(QueryExecution.scala:219)\n\torg.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)\n\torg.apache.spark.sql.execution.QueryExecution.executePhase(QueryExecution.scala:218)\n\torg.apache.spark.sql.execution.QueryExecution.optimizedPlan$lzycompute(QueryExecution.scala:148)\n\torg.apache.spark.sql.execution.QueryExecution.optimizedPlan(QueryExecution.scala:144)\n\torg.apache.spark.sql.execution.columnar.InMemoryRelation$.apply(InMemoryRelation.scala:335)\n\torg.apache.spark.sql.execution.CacheManager.$anonfun$cacheQuery$2(CacheManager.scala:127)\n\torg.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)\n\torg.apache.spark.sql.execution.CacheManager.cacheQuery(CacheManager.scala:122)\n\torg.apache.spark.sql.execution.CacheManager.cacheQuery(CacheManager.scala:93)\n\torg.apache.spark.sql.Dataset.persist(Dataset.scala:3797)\n\tjava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tjava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)\n\tjava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)\n\tjava.base/java.lang.reflect.Method.invoke(Unknown Source)\n\tpy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\n\tpy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\n\tpy4j.Gateway.invoke(Gateway.java:282)\n\tpy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\n\tpy4j.commands.CallCommand.execute(CallCommand.java:79)\n\tpy4j.ClientServerConnection.sendCommand(ClientServerConnection.java:244)\n\tpy4j.CallbackClient.sendCommand(CallbackClient.java:384)\n\tpy4j.CallbackClient.sendCommand(CallbackClient.java:356)\n\tpy4j.reflection.PythonProxyHandler.invoke(PythonProxyHandler.java:106)\n\tcom.sun.proxy.$Proxy32.call(Unknown Source)\n\torg.apache.spark.sql.execution.streaming.sources.PythonForeachBatchHelper$.$anonfun$callForeachBatch$1(ForeachBatchSink.scala:53)\n\torg.apache.spark.sql.execution.streaming.sources.PythonForeachBatchHelper$.$anonfun$callForeachBatch$1$adapted(ForeachBatchSink.scala:53)\n\torg.apache.spark.sql.execution.streaming.sources.ForeachBatchSink.addBatch(ForeachBatchSink.scala:34)\n\torg.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runBatch$17(MicroBatchExecution.scala:732)\n\torg.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$6(SQLExecution.scala:125)\n\torg.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:201)\n\torg.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$1(SQLExecution.scala:108)\n\torg.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)\n\torg.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:66)\n\torg.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runBatch$16(MicroBatchExecution.scala:729)\n\torg.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken(ProgressReporter.scala:427)\n\torg.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken$(ProgressReporter.scala:425)\n\torg.apache.spark.sql.execution.streaming.StreamExecution.reportTimeTaken(StreamExecution.scala:67)\n\torg.apache.spark.sql.execution.streaming.MicroBatchExecution.runBatch(MicroBatchExecution.scala:729)\n\torg.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runActivatedStream$2(MicroBatchExecution.scala:286)\n\tscala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)\n\torg.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken(ProgressReporter.scala:427)\n\torg.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken$(ProgressReporter.scala:425)\n\torg.apache.spark.sql.execution.streaming.StreamExecution.reportTimeTaken(StreamExecution.scala:67)\n\torg.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runActivatedStream$1(MicroBatchExecution.scala:249)\n\torg.apache.spark.sql.execution.streaming.ProcessingTimeExecutor.execute(TriggerExecutor.scala:67)\n\torg.apache.spark.sql.execution.streaming.MicroBatchExecution.runActivatedStream(MicroBatchExecution.scala:239)\n\torg.apache.spark.sql.execution.streaming.StreamExecution.$anonfun$runStream$1(StreamExecution.scala:311)\n\tscala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)\n\torg.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)\n\torg.apache.spark.sql.execution.streaming.StreamExecution.org$apache$spark$sql$execution$streaming$StreamExecution$$runStream(StreamExecution.scala:289)\n\torg.apache.spark.sql.execution.streaming.StreamExecution$$anon$1.$anonfun$run$1(StreamExecution.scala:211)\n\tscala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)\n\torg.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:94)\n\torg.apache.spark.sql.execution.streaming.StreamExecution$$anon$1.run(StreamExecution.scala:211)\n26/11/02 16:16:34 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 11536 milliseconds\n",
+  "finished_at_utc": "2026-11-02T16:17:02.4379046Z",
+  "coordinate_check": {
+    "status": "passed",
+    "marker_kafka_coordinate": {
+      "topic": "taxi.trips.raw",
+      "partition": 0,
+      "offset": 1022559
+    },
+    "bronze_rows_at_coordinate": 1,
+    "expected": 1
+  },
+  "coordinate_check_exit_code": 0,
+  "harness_failure_after_checkpoint": "Container de-platform-catalog-1 Running",
+  "evidence_note": "Committed offsets reached Kafka end offsets; an independent Spark coordinate verification passed with exactly one Bronze row."
+}

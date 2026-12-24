@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "captured_at_utc": "2026-11-14T08:11:20.487200+00:00",
+  "containers": {
+    "producer_image": {
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--entrypoint",
+        "python",
+        "de-platform-producer:latest",
+        "-c",
+        "import sys,kafka,pyarrow; print('python='+sys.version); print('kafka_python='+kafka.__version__); print('pyarrow='+pyarrow.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "python=3.12.8 (main, Feb  4 2025, 04:56:13) [GCC 12.2.0]\nkafka_python=2.2.15\npyarrow=25.0.0\n",
+      "stderr": ""
+    },
+    "dagster_image": {
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--entrypoint",
+        "python",
+        "de-platform-dagster:1.13.26",
+        "-c",
+        "import sys,kafka,pyarrow; print('python='+sys.version); print('kafka_client='+kafka.__version__); print('pyarrow='+pyarrow.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "python=3.12.8 (main, Feb  4 2025, 04:56:13) [GCC 12.2.0]\nkafka_client=2.2.3\npyarrow=19.0.0\n",
+      "stderr": ""
+    },
+    "dagster_kafka_python_2_2_15_install_and_import": {
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--entrypoint",
+        "python",
+        "de-platform-dagster:1.13.26",
+        "-c",
+        "import subprocess,sys; p=subprocess.run([sys.executable,'-m','pip','install','--disable-pip-version-check','--no-cache-dir','--target','/tmp/kafka-python-2.2.15','kafka-python==2.2.15'],capture_output=True,text=True,timeout=600); print('pip_exit='+str(p.returncode)); print((p.stdout+p.stderr)[-3000:]); sys.path.insert(0,'/tmp/kafka-python-2.2.15'); from kafka import KafkaProducer,KafkaConsumer; import kafka; print('import_exit=0 version='+kafka.__version__)"
+      ],
+      "exit_code": 0,
+      "stdout": "pip_exit=0\nCollecting kafka-python==2.2.15\n  Downloading kafka_python-2.2.15-py2.py3-none-any.whl.metadata (10.0 kB)\nDownloading kafka_python-2.2.15-py2.py3-none-any.whl (309 kB)\nInstalling collected packages: kafka-python\nSuccessfully installed kafka-python-2.2.15\nWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\n\nimport_exit=0 version=2.2.15\n",
+      "stderr": ""
+    }
+  },
+  "interpretation": "kafka-python 2.2.15 installation and KafkaProducer/KafkaConsumer imports succeeded in the Dagster image; the prior imp-module failure claim was not reproduced."
+}

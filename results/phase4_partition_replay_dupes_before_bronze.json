@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-15T15:28:41.338881+00:00",
+  "bronze_rows": 2964624,
+  "distinct_kafka_coordinates": 2964624,
+  "distinct_event_ids": 2964624,
+  "silver_rows": 2964489,
+  "quarantine_rows": 135,
+  "event_id_reconciliation": true,
+  "partition_offsets": [
+    {
+      "partition": 0,
+      "min_offset": 0,
+      "max_offset": 988943,
+      "distinct_offsets": 988944,
+      "gap_free": true
+    },
+    {
+      "partition": 1,
+      "min_offset": 0,
+      "max_offset": 987864,
+      "distinct_offsets": 987865,
+      "gap_free": true
+    },
+    {
+      "partition": 2,
+      "min_offset": 0,
+      "max_offset": 987814,
+      "distinct_offsets": 987815,
+      "gap_free": true
+    }
+  ],
+  "all_partitions_gap_free": true
+}

@@ -1,0 +1,8 @@
+{
+  "status": "failed_attempt",
+  "action": "drop-demo",
+  "error": "org.apache.iceberg.exceptions.NamespaceNotEmptyException: Namespace demo_bronze is not empty. 2 tables exist.",
+  "log": "logs/phase5_demo_cleanup.stderr.log",
+  "no_schema_removed": true,
+  "correction": "Capture counts first; drop each demo table explicitly, then drop the now-empty namespace."
+}

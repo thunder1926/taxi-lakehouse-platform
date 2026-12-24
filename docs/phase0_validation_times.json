@@ -1,0 +1,85 @@
+{
+  "note": "Per-validation elapsed time after image pulls, installs, and service setup; not full task wall time.",
+  "validations": [
+    {
+      "task": "0.3",
+      "validation": "Kafka and stream-topic produce/consume setup",
+      "elapsed_seconds": 13.011,
+      "exit_code": 0,
+      "expected_success": true,
+      "outcome_as_expected": true
+    },
+    {
+      "task": "0.3",
+      "validation": "SeaweedFS S3 object checks",
+      "elapsed_seconds": 3.042,
+      "exit_code": 0,
+      "expected_success": true,
+      "outcome_as_expected": true
+    },
+    {
+      "task": "0.3",
+      "validation": "Iceberg REST catalog to SeaweedFS batch write/read",
+      "elapsed_seconds": 17.588,
+      "exit_code": 0,
+      "expected_success": true,
+      "outcome_as_expected": true
+    },
+    {
+      "task": "0.4",
+      "validation": "Spark local Iceberg batch write/read",
+      "elapsed_seconds": 16.244,
+      "exit_code": 0,
+      "expected_success": true,
+      "outcome_as_expected": true
+    },
+    {
+      "task": "0.4",
+      "validation": "Kafka Structured Streaming to Iceberg",
+      "elapsed_seconds": 20.978,
+      "exit_code": 0,
+      "expected_success": true,
+      "outcome_as_expected": true
+    },
+    {
+      "task": "0.5",
+      "validation": "dbt-spark Thrift model attempt",
+      "elapsed_seconds": 15.646,
+      "exit_code": 2,
+      "expected_success": false,
+      "outcome_as_expected": true
+    },
+    {
+      "task": "0.5",
+      "validation": "dbt-duckdb model on TLC Parquet",
+      "elapsed_seconds": 14.476,
+      "exit_code": 0,
+      "expected_success": true,
+      "outcome_as_expected": true
+    },
+    {
+      "task": "0.5",
+      "validation": "dbt-duckdb not_null test",
+      "elapsed_seconds": 14.795,
+      "exit_code": 0,
+      "expected_success": true,
+      "outcome_as_expected": true
+    },
+    {
+      "task": "0.6",
+      "validation": "Dagster asset materialization",
+      "elapsed_seconds": 11.527,
+      "exit_code": 0,
+      "expected_success": true,
+      "outcome_as_expected": true
+    },
+    {
+      "task": "0.6",
+      "validation": "Dagster asset graph query",
+      "elapsed_seconds": 0.627,
+      "exit_code": 0,
+      "expected_success": true,
+      "outcome_as_expected": true
+    }
+  ]
+}

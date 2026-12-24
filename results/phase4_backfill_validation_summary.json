@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "partition": "2024-01-31",
+  "run_id": "43d4fa4f-1e0f-494c-a5e0-53fafb4f9991",
+  "duration_seconds": 181.428,
+  "rows_published": 102120,
+  "bronze_distinct_event_ids": 102120,
+  "silver_rows": 102117,
+  "quarantine_rows": 3,
+  "checks_count": 19,
+  "all_checks_passed": true,
+  "replay_rate_events_per_second": 4000.0,
+  "docker_mem_total_bytes": 10430869504,
+  "memory_samples_total": 45,
+  "memory_samples_for_partition": 44,
+  "seaweedfs_anon_bytes": {
+    "first": 134533120.0,
+    "last": 517558272.0,
+    "min": 134533120.0,
+    "max": 517558272.0
+  },
+  "seaweedfs_file_bytes": {
+    "first": 162615296.0,
+    "last": 207069184.0,
+    "min": 162615296.0,
+    "max": 207069184.0
+  },
+  "seaweedfs_active_file_bytes": {
+    "first": 1810432.0,
+    "last": 45174784.0,
+    "min": 1810432.0,
+    "max": 45174784.0
+  },
+  "container_peak_mib": {
+    "de-platform-bronze-stream-1": 1331.2,
+    "de-platform-catalog-1": 201.3,
+    "de-platform-dagster-code-1": 774.7,
+    "de-platform-dagster-daemon-1": 129.5,
+    "de-platform-dagster-webserver-1": 155.5,
+    "de-platform-kafka-1": 646.0,
+    "de-platform-readiness-1": 77.93,
+    "de-platform-seaweedfs-1": 537.2,
+    "de-platform-spark-thrift-1": 1382.4
+  },
+  "second_identical_command_skipped": true,
+  "second_run_console": "SKIP 2024-01-31: successful Dagster run and checks already recorded",
+  "no_further_partitions_run": true,
+  "post_recreate_skip": true,
+  "total_memory_samples_after_repeat_skips": 46,
+  "dagster_code_runtime_versions": "3.12.8 / kafka-python 2.2.15 / PyArrow 25.0.0",
+  "observed_sampler_cadence": {
+    "partition_samples": 44,
+    "elapsed_seconds": 181.756,
+    "mean_interval_seconds": 4.227,
+    "min_interval_seconds": 3.475,
+    "max_interval_seconds": 4.455,
+    "finding": "First validation implementation added a two-second wait after Docker sampling work. The code was corrected to use fixed sample deadlines after this run; this partition was not replayed."
+  }
+}

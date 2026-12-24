@@ -1,0 +1,25 @@
+{
+  "status": "recorded",
+  "run_id": "335a1400-98c2-48c6-9821-d2387bcfdce2",
+  "failed_step": "dbt_taxi_assets",
+  "final_dagster_error": "Exceeded max_retries of 2\n",
+  "dbt_commands": [
+    "Running dbt command: `dbt build --select phase3_taxi.gold.dim_payment_type phase3_taxi.gold.dim_zone phase3_taxi.gold.dim_date phase3_taxi.gold.dim_rate_code`.",
+    "Running dbt command: `dbt build --select phase3_taxi.gold.dim_payment_type phase3_taxi.gold.dim_date phase3_taxi.gold.dim_zone phase3_taxi.gold.dim_rate_code`.",
+    "Running dbt command: `dbt build --select phase3_taxi.gold.dim_date phase3_taxi.gold.dim_zone phase3_taxi.gold.dim_payment_type phase3_taxi.gold.dim_rate_code`."
+  ],
+  "duplicate_select_failure": false,
+  "source": "Dagster logsForRun GraphQL",
+  "underlying_db_error": "org.apache.hive.service.cli.HiveSQLException: Error running query: [TABLE_OR_VIEW_NOT_FOUND] org.apache.spark.sql.AnalysisException: [TABLE_OR_VIEW_NOT_FOUND] The table or view `gold`.`fact_trips` cannot be found. Verify the spelling and correctness of the schema and catalog.",
+  "failing_tests": [
+    "relationships_fact_trips_payment_type_key__payment_type_key__ref_dim_payment_type_",
+    "relationships_fact_trips_pickup_date_key__date_key__ref_dim_date_",
+    "relationships_fact_trips_pickup_zone_key__zone_id__ref_dim_zone_",
+    "relationships_fact_trips_dropoff_zone_key__zone_id__ref_dim_zone_",
+    "relationships_fact_trips_rate_code_key__rate_code_key__ref_dim_rate_code_"
+  ],
+  "detailed_logs_location": "/opt/dagster/dagster_home/storage/335a1400-98c2-48c6-9821-d2387bcfdce2/compute_logs/*.err",
+  "finding": "Not the already-fixed duplicate --select problem. Dagster ran five relationship tests against the selected dimensions; those tests referenced gold.fact_trips, absent after the clean reset.",
+  "diagnostic_retry_launch_error": "Traceback (most recent call last): File \"<string>\", line 1, in <module>; import; SyntaxError: Expected one or more names after import",
+  "diagnostic_retry_corrected_script": "scripts/phase4_reference_step_retry.py"
+}

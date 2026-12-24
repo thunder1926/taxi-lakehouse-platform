@@ -1,0 +1,664 @@
+{
+  "stages": {
+    "first_replay": {
+      "stage": "first_replay",
+      "status": "passed",
+      "checks": {
+        "bronze_row_count": {
+          "status": "passed",
+          "observed": 100000,
+          "expected": 100000
+        },
+        "distinct_kafka_coordinates": {
+          "status": "passed",
+          "observed": 100000,
+          "bronze_rows": 100000
+        },
+        "no_offset_gaps_per_partition": {
+          "status": "passed",
+          "partitions": [
+            {
+              "kafka_partition": 1,
+              "offset_count": 33118,
+              "min_offset": 0,
+              "max_offset": 33117
+            },
+            {
+              "kafka_partition": 2,
+              "offset_count": 33269,
+              "min_offset": 0,
+              "max_offset": 33268
+            },
+            {
+              "kafka_partition": 0,
+              "offset_count": 33613,
+              "min_offset": 0,
+              "max_offset": 33612
+            }
+          ]
+        },
+        "distinct_event_ids": {
+          "status": "passed",
+          "observed": 100000,
+          "expected": 100000
+        },
+        "source_sample_row_for_row": {
+          "status": "passed",
+          "sample_size": 200,
+          "seed": 20261023,
+          "mismatch_count": 0,
+          "first_mismatches": []
+        },
+        "reject_count": {
+          "status": "passed",
+          "observed": 0,
+          "expected": 0
+        }
+      }
+    },
+    "second_replay": {
+      "stage": "second_replay",
+      "status": "passed",
+      "checks": {
+        "bronze_row_count": {
+          "status": "passed",
+          "observed": 200000,
+          "expected": 200000
+        },
+        "distinct_kafka_coordinates": {
+          "status": "passed",
+          "observed": 200000,
+          "bronze_rows": 200000
+        },
+        "no_offset_gaps_per_partition": {
+          "status": "passed",
+          "partitions": [
+            {
+              "kafka_partition": 1,
+              "offset_count": 66236,
+              "min_offset": 0,
+              "max_offset": 66235
+            },
+            {
+              "kafka_partition": 2,
+              "offset_count": 66538,
+              "min_offset": 0,
+              "max_offset": 66537
+            },
+            {
+              "kafka_partition": 0,
+              "offset_count": 67226,
+              "min_offset": 0,
+              "max_offset": 67225
+            }
+          ]
+        },
+        "distinct_event_ids": {
+          "status": "passed",
+          "observed": 100000,
+          "expected": 100000
+        },
+        "source_sample_row_for_row": {
+          "status": "passed",
+          "sample_size": 200,
+          "seed": 20261023,
+          "mismatch_count": 0,
+          "first_mismatches": []
+        },
+        "reject_count": {
+          "status": "passed",
+          "observed": 0,
+          "expected": 0
+        },
+        "injected_messages_in_rejects": {
+          "status": "not_applicable"
+        },
+        "injected_messages_absent_from_bronze": {
+          "status": "not_applicable"
+        },
+        "reject_reasons_sensible": {
+          "status": "not_applicable"
+        }
+      }
+    },
+    "restart_graceful": {
+      "stage": "restart_graceful",
+      "status": "failed",
+      "checks": {
+        "bronze_row_count": {
+          "status": "failed",
+          "observed": 200000,
+          "expected": 300000
+        },
+        "distinct_kafka_coordinates": {
+          "status": "passed",
+          "observed": 200000,
+          "bronze_rows": 200000
+        },
+        "no_offset_gaps_per_partition": {
+          "status": "passed",
+          "coordinate_rows_across_bronze_and_rejects": 200004,
+          "distinct_coordinates_across_bronze_and_rejects": 200004,
+          "all_coordinates_unique": true,
+          "partitions": [
+            {
+              "kafka_partition": 1,
+              "offset_count": 66237,
+              "min_offset": 0,
+              "max_offset": 66236
+            },
+            {
+              "kafka_partition": 2,
+              "offset_count": 66538,
+              "min_offset": 0,
+              "max_offset": 66537
+            },
+            {
+              "kafka_partition": 0,
+              "offset_count": 67229,
+              "min_offset": 0,
+              "max_offset": 67228
+            }
+          ]
+        },
+        "distinct_event_ids": {
+          "status": "passed",
+          "observed": 100000,
+          "expected": 100000
+        },
+        "source_sample_row_for_row": {
+          "status": "passed",
+          "sample_size": 200,
+          "seed": 20261023,
+          "mismatch_count": 0,
+          "first_mismatches": []
+        },
+        "reject_count": {
+          "status": "passed",
+          "observed": 4,
+          "expected": 4
+        },
+        "injected_messages_in_rejects": {
+          "status": "passed",
+          "injected_count": 4,
+          "found_in_rejects": 4
+        },
+        "injected_messages_absent_from_bronze": {
+          "status": "passed",
+          "injected_coordinates_in_bronze": 0
+        },
+        "reject_reasons_sensible": {
+          "status": "passed",
+          "expected_reason_by_input": {
+            "invalid_json": "invalid_json_or_contract",
+            "missing_required_field": "missing_event_id",
+            "wrong_type": "invalid_json_or_contract",
+            "empty_value": "empty_value"
+          },
+          "mismatches": []
+        }
+      }
+    },
+    "restart_kill": {
+      "stage": "restart_kill",
+      "status": "passed",
+      "checks": {
+        "bronze_row_count": {
+          "status": "passed",
+          "observed": 400000,
+          "expected": 400000
+        },
+        "distinct_kafka_coordinates": {
+          "status": "passed",
+          "observed": 400000,
+          "bronze_rows": 400000
+        },
+        "no_offset_gaps_per_partition": {
+          "status": "passed",
+          "coordinate_rows_across_bronze_and_rejects": 400004,
+          "distinct_coordinates_across_bronze_and_rejects": 400004,
+          "all_coordinates_unique": true,
+          "partitions": [
+            {
+              "kafka_partition": 1,
+              "offset_count": 132473,
+              "min_offset": 0,
+              "max_offset": 132472
+            },
+            {
+              "kafka_partition": 2,
+              "offset_count": 133076,
+              "min_offset": 0,
+              "max_offset": 133075
+            },
+            {
+              "kafka_partition": 0,
+              "offset_count": 134455,
+              "min_offset": 0,
+              "max_offset": 134454
+            }
+          ]
+        },
+        "distinct_event_ids": {
+          "status": "passed",
+          "observed": 100000,
+          "expected": 100000
+        },
+        "source_sample_row_for_row": {
+          "status": "passed",
+          "sample_size": 200,
+          "seed": 20261023,
+          "mismatch_count": 0,
+          "first_mismatches": []
+        },
+        "reject_count": {
+          "status": "passed",
+          "observed": 4,
+          "expected": 4
+        },
+        "injected_messages_in_rejects": {
+          "status": "passed",
+          "injected_count": 4,
+          "found_in_rejects": 4
+        },
+        "injected_messages_absent_from_bronze": {
+          "status": "passed",
+          "injected_coordinates_in_bronze": 0
+        },
+        "reject_reasons_sensible": {
+          "status": "passed",
+          "expected_reason_by_input": {
+            "invalid_json": "invalid_json_or_contract",
+            "missing_required_field": "missing_event_id",
+            "wrong_type": "invalid_json_or_contract",
+            "empty_value": "empty_value"
+          },
+          "mismatches": []
+        }
+      }
+    },
+    "checkpoint_compose_restart": {
+      "stage": "checkpoint_compose_restart",
+      "status": "passed",
+      "checks": {
+        "bronze_row_count": {
+          "status": "passed",
+          "observed": 400002,
+          "expected": 400002
+        },
+        "distinct_kafka_coordinates": {
+          "status": "passed",
+          "observed": 400002,
+          "bronze_rows": 400002
+        },
+        "no_offset_gaps_per_partition": {
+          "status": "passed",
+          "partitions": [
+            {
+              "kafka_partition": 1,
+              "offset_count": 132472,
+              "min_offset": 0,
+              "max_offset": 132471
+            },
+            {
+              "kafka_partition": 2,
+              "offset_count": 133076,
+              "min_offset": 0,
+              "max_offset": 133075
+            },
+            {
+              "kafka_partition": 0,
+              "offset_count": 134454,
+              "min_offset": 0,
+              "max_offset": 134453
+            }
+          ]
+        },
+        "distinct_event_ids": {
+          "status": "passed",
+          "observed": 100002,
+          "expected": 100002
+        },
+        "source_sample_row_for_row": {
+          "status": "passed",
+          "sample_size": 200,
+          "seed": 20261023,
+          "mismatch_count": 0,
+          "first_mismatches": []
+        },
+        "reject_count": {
+          "status": "passed",
+          "observed": 0,
+          "expected": 0
+        },
+        "injected_messages_in_rejects": {
+          "status": "not_applicable"
+        },
+        "injected_messages_absent_from_bronze": {
+          "status": "not_applicable"
+        },
+        "reject_reasons_sensible": {
+          "status": "not_applicable"
+        }
+      }
+    },
+    "rejects": {
+      "stage": "rejects",
+      "status": "failed",
+      "checks": {
+        "bronze_row_count": {
+          "status": "passed",
+          "observed": 400002,
+          "expected": 400002
+        },
+        "distinct_kafka_coordinates": {
+          "status": "passed",
+          "observed": 400002,
+          "bronze_rows": 400002
+        },
+        "no_offset_gaps_per_partition": {
+          "status": "passed",
+          "partitions": [
+            {
+              "kafka_partition": 1,
+              "offset_count": 132472,
+              "min_offset": 0,
+              "max_offset": 132471
+            },
+            {
+              "kafka_partition": 2,
+              "offset_count": 133076,
+              "min_offset": 0,
+              "max_offset": 133075
+            },
+            {
+              "kafka_partition": 0,
+              "offset_count": 134454,
+              "min_offset": 0,
+              "max_offset": 134453
+            }
+          ]
+        },
+        "distinct_event_ids": {
+          "status": "passed",
+          "observed": 100002,
+          "expected": 100002
+        },
+        "source_sample_row_for_row": {
+          "status": "passed",
+          "sample_size": 200,
+          "seed": 20261023,
+          "mismatch_count": 0,
+          "first_mismatches": []
+        },
+        "reject_count": {
+          "status": "failed",
+          "observed": 3,
+          "expected": 4
+        },
+        "injected_messages_in_rejects": {
+          "status": "failed",
+          "injected_count": 4,
+          "found_in_rejects": 3
+        },
+        "injected_messages_absent_from_bronze": {
+          "status": "passed",
+          "injected_coordinates_in_bronze": 0
+        },
+        "reject_reasons_sensible": {
+          "status": "failed",
+          "expected_reason_by_input": {
+            "invalid_json": "invalid_json_or_contract",
+            "missing_required_field": "missing_event_id",
+            "wrong_type": "missing_or_invalid_required_field",
+            "empty_value": "empty_value"
+          },
+          "mismatches": [
+            {
+              "label": "invalid_json",
+              "observed": "missing_event_id",
+              "expected": "invalid_json_or_contract"
+            },
+            {
+              "label": "wrong_type",
+              "observed": null,
+              "expected": "missing_or_invalid_required_field"
+            }
+          ]
+        }
+      }
+    },
+    "rejects_retry": {
+      "stage": "rejects_retry",
+      "status": "passed",
+      "checks": {
+        "bronze_row_count": {
+          "status": "passed",
+          "observed": 400002,
+          "expected": 400002
+        },
+        "distinct_kafka_coordinates": {
+          "status": "passed",
+          "observed": 400002,
+          "bronze_rows": 400002
+        },
+        "no_offset_gaps_per_partition": {
+          "status": "passed",
+          "partitions": [
+            {
+              "kafka_partition": 1,
+              "offset_count": 132472,
+              "min_offset": 0,
+              "max_offset": 132471
+            },
+            {
+              "kafka_partition": 2,
+              "offset_count": 133076,
+              "min_offset": 0,
+              "max_offset": 133075
+            },
+            {
+              "kafka_partition": 0,
+              "offset_count": 134454,
+              "min_offset": 0,
+              "max_offset": 134453
+            }
+          ]
+        },
+        "distinct_event_ids": {
+          "status": "passed",
+          "observed": 100002,
+          "expected": 100002
+        },
+        "source_sample_row_for_row": {
+          "status": "passed",
+          "sample_size": 200,
+          "seed": 20261023,
+          "mismatch_count": 0,
+          "first_mismatches": []
+        },
+        "reject_count": {
+          "status": "passed",
+          "observed": 7,
+          "expected": 7
+        },
+        "injected_messages_in_rejects": {
+          "status": "passed",
+          "injected_count": 4,
+          "found_in_rejects": 4
+        },
+        "injected_messages_absent_from_bronze": {
+          "status": "passed",
+          "injected_coordinates_in_bronze": 0
+        },
+        "reject_reasons_sensible": {
+          "status": "passed",
+          "expected_reason_by_input": {
+            "invalid_json": "invalid_json_or_contract",
+            "missing_required_field": "missing_event_id",
+            "wrong_type": "invalid_json_or_contract",
+            "empty_value": "empty_value"
+          },
+          "mismatches": []
+        }
+      }
+    },
+    "rejects_final": {
+      "stage": "rejects_final",
+      "status": "failed",
+      "checks": {
+        "bronze_row_count": {
+          "status": "passed",
+          "observed": 400002,
+          "expected": 400002
+        },
+        "distinct_kafka_coordinates": {
+          "status": "passed",
+          "observed": 400002,
+          "bronze_rows": 400002
+        },
+        "no_offset_gaps_per_partition": {
+          "status": "passed",
+          "partitions": [
+            {
+              "kafka_partition": 1,
+              "offset_count": 132472,
+              "min_offset": 0,
+              "max_offset": 132471
+            },
+            {
+              "kafka_partition": 2,
+              "offset_count": 133076,
+              "min_offset": 0,
+              "max_offset": 133075
+            },
+            {
+              "kafka_partition": 0,
+              "offset_count": 134454,
+              "min_offset": 0,
+              "max_offset": 134453
+            }
+          ]
+        },
+        "distinct_event_ids": {
+          "status": "passed",
+          "observed": 100002,
+          "expected": 100002
+        },
+        "source_sample_row_for_row": {
+          "status": "passed",
+          "sample_size": 200,
+          "seed": 20261023,
+          "mismatch_count": 0,
+          "first_mismatches": []
+        },
+        "reject_count": {
+          "status": "passed",
+          "observed": 8,
+          "expected": 8
+        },
+        "injected_messages_in_rejects": {
+          "status": "passed",
+          "injected_count": 8,
+          "found_in_rejects": 8
+        },
+        "injected_messages_absent_from_bronze": {
+          "status": "passed",
+          "injected_coordinates_in_bronze": 0
+        },
+        "reject_reasons_sensible": {
+          "status": "failed",
+          "expected_reason_by_input": {
+            "invalid_json": "invalid_json_or_contract",
+            "missing_required_field": "missing_event_id",
+            "wrong_type": "invalid_json_or_contract",
+            "empty_value": "empty_value"
+          },
+          "mismatches": [
+            {
+              "label": "invalid_json",
+              "observed": "missing_event_id",
+              "expected": "invalid_json_or_contract"
+            }
+          ]
+        }
+      }
+    },
+    "rejects_corrected": {
+      "stage": "rejects_corrected",
+      "status": "passed",
+      "checks": {
+        "bronze_row_count": {
+          "status": "passed",
+          "observed": 400002,
+          "expected": 400002
+        },
+        "distinct_kafka_coordinates": {
+          "status": "passed",
+          "observed": 400002,
+          "bronze_rows": 400002
+        },
+        "no_offset_gaps_per_partition": {
+          "status": "passed",
+          "partitions": [
+            {
+              "kafka_partition": 1,
+              "offset_count": 132472,
+              "min_offset": 0,
+              "max_offset": 132471
+            },
+            {
+              "kafka_partition": 2,
+              "offset_count": 133076,
+              "min_offset": 0,
+              "max_offset": 133075
+            },
+            {
+              "kafka_partition": 0,
+              "offset_count": 134454,
+              "min_offset": 0,
+              "max_offset": 134453
+            }
+          ]
+        },
+        "distinct_event_ids": {
+          "status": "passed",
+          "observed": 100002,
+          "expected": 100002
+        },
+        "source_sample_row_for_row": {
+          "status": "passed",
+          "sample_size": 200,
+          "seed": 20261023,
+          "mismatch_count": 0,
+          "first_mismatches": []
+        },
+        "reject_count": {
+          "status": "passed",
+          "observed": 8,
+          "expected": 8
+        },
+        "injected_messages_in_rejects": {
+          "status": "passed",
+          "injected_count": 8,
+          "found_in_rejects": 8
+        },
+        "injected_messages_absent_from_bronze": {
+          "status": "passed",
+          "injected_coordinates_in_bronze": 0
+        },
+        "reject_reasons_sensible": {
+          "status": "passed",
+          "expected_reason_by_input": {
+            "invalid_json": "invalid_json_or_contract",
+            "missing_required_field": "missing_event_id",
+            "wrong_type": "invalid_json_or_contract",
+            "empty_value": "empty_value"
+          },
+          "mismatches": []
+        }
+      }
+    }
+  },
+  "status": "failed"
+}

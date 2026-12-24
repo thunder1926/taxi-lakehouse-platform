@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "run": {
+    "stage": "restart_graceful",
+    "status": "passed",
+    "checks": {
+      "bronze_row_count": {
+        "status": "passed",
+        "observed": 300000,
+        "expected": 300000
+      },
+      "distinct_kafka_coordinates": {
+        "status": "passed",
+        "observed": 300000,
+        "bronze_rows": 300000
+      },
+      "no_offset_gaps_per_partition": {
+        "status": "passed",
+        "coordinate_rows_across_bronze_and_rejects": 300004,
+        "distinct_coordinates_across_bronze_and_rejects": 300004,
+        "all_coordinates_unique": true,
+        "partitions": [
+          {
+            "kafka_partition": 1,
+            "offset_count": 99355,
+            "min_offset": 0,
+            "max_offset": 99354
+          },
+          {
+            "kafka_partition": 2,
+            "offset_count": 99807,
+            "min_offset": 0,
+            "max_offset": 99806
+          },
+          {
+            "kafka_partition": 0,
+            "offset_count": 100842,
+            "min_offset": 0,
+            "max_offset": 100841
+          }
+        ]
+      },
+      "distinct_event_ids": {
+        "status": "passed",
+        "observed": 100000,
+        "expected": 100000
+      },
+      "source_sample_row_for_row": {
+        "status": "passed",
+        "sample_size": 200,
+        "seed": 20261023,
+        "mismatch_count": 0,
+        "first_mismatches": []
+      },
+      "reject_count": {
+        "status": "passed",
+        "observed": 4,
+        "expected": 4
+      },
+      "injected_messages_in_rejects": {
+        "status": "passed",
+        "injected_count": 4,
+        "found_in_rejects": 4
+      },
+      "injected_messages_absent_from_bronze": {
+        "status": "passed",
+        "injected_coordinates_in_bronze": 0
+      },
+      "reject_reasons_sensible": {
+        "status": "passed",
+        "expected_reason_by_input": {
+          "invalid_json": "invalid_json_or_contract",
+          "missing_required_field": "missing_event_id",
+          "wrong_type": "invalid_json_or_contract",
+          "empty_value": "empty_value"
+        },
+        "mismatches": []
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "recorded",
+  "producer_image": {
+    "tag": "de-platform-producer:latest",
+    "image_id": "sha256:9e643c7515a66a9dabe43def0fa96f11c37829794884782633b6d3e2db6e9bcb",
+    "created_utc": "2026-11-14T15:53:24.820268979Z",
+    "python": "3.12.8",
+    "kafka_python": "2.2.15",
+    "pyarrow": "25.0.0"
+  },
+  "dagster_image": {
+    "tag": "de-platform-dagster:1.13.26",
+    "image_id": "sha256:815cc54cf00e3d4d1ed519826dacd39911d901680db7a78af1a1fe0e1f2d53d3",
+    "created_utc": "2026-11-14T15:57:04.086103392Z",
+    "python": "3.12.8",
+    "kafka_python": "2.2.15",
+    "pyarrow": "25.0.0"
+  },
+  "current_dagster_code_container": {
+    "image_id": "sha256:815cc54cf00e3d4d1ed519826dacd39911d901680db7a78af1a1fe0e1f2d53d3",
+    "runtime_versions": "3.12.8 2.2.15 25.0.0",
+    "matches_rebuilt_tag": true
+  },
+  "pre_refresh_dagster_code_container": {
+    "image_id": "sha256:512542abc6051342cd07fe9099b29b5a6624e4f94d2253e3c38e182b631148ac",
+    "runtime_versions": "3.12.8 2.2.3 19.0.0",
+    "status": "old container image; recreate needed to apply rebuilt tag"
+  }
+}

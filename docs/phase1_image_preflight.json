@@ -1,0 +1,67 @@
+﻿[
+    {
+        "image":  "apache/kafka:4.1.0",
+        "status":  "found",
+        "exit_code":  0,
+        "platforms":  [
+                          "linux/amd64",
+                          "linux/arm64",
+                          "unknown/unknown"
+                      ],
+        "stdout":  "{\r\n   \"schemaVersion\": 2,\r\n   \"mediaType\": \"application/vnd.oci.image.index.v1+json\",\r\n   \"manifests\": [\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 2390,\r\n         \"digest\": \"sha256:bce21a1a56707320ce239d743143bf4359ba45da27d31a5236f2169001eec751\",\r\n         \"platform\": {\r\n            \"architecture\": \"amd64\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 2390,\r\n         \"digest\": \"sha256:f4bfdb00461d99937af292ea26c50cd76c26d5172e7bf561c51aa24d1a900735\",\r\n         \"platform\": {\r\n            \"architecture\": \"arm64\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 566,\r\n         \"digest\": \"sha256:97dda198430e822f504d9cc76fc4061752fefc9660235c8d5eb33eb5ad5de9f6\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 566,\r\n         \"digest\": \"sha256:5ae40a20b2e058d8f31794749316d304e776e9f7ddcf40fc5130d8455967e429\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      }\r\n   ]\r\n}",
+        "stderr":  ""
+    },
+    {
+        "image":  "chrislusf/seaweedfs:4.48",
+        "status":  "found",
+        "exit_code":  0,
+        "platforms":  [
+                          "linux/386",
+                          "linux/amd64",
+                          "linux/arm",
+                          "linux/arm64"
+                      ],
+        "stdout":  "{\r\n   \"schemaVersion\": 2,\r\n   \"mediaType\": \"application/vnd.oci.image.index.v1+json\",\r\n   \"manifests\": [\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 2183,\r\n         \"digest\": \"sha256:3498e39f8f3e32eaaebc6e8c9c4b0084be3839e614d410b741a6784b77d04a52\",\r\n         \"platform\": {\r\n            \"architecture\": \"386\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 2193,\r\n         \"digest\": \"sha256:aba492e2a4e4c90bff795745e8e660affa1f09e7650f5981bd7bccd1a06cd931\",\r\n         \"platform\": {\r\n            \"architecture\": \"amd64\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 2183,\r\n         \"digest\": \"sha256:eb1b81730aaed7369ee0a9535c039436565be67d58030ec981a2401e8620802b\",\r\n         \"platform\": {\r\n            \"architecture\": \"arm\",\r\n            \"os\": \"linux\",\r\n            \"variant\": \"v7\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 2193,\r\n         \"digest\": \"sha256:f1f303474940e9e088edbd2c1658f7ac38cb0dd90f91a2b0a51916d74b8575a1\",\r\n         \"platform\": {\r\n            \"architecture\": \"arm64\",\r\n            \"os\": \"linux\"\r\n         }\r\n      }\r\n   ]\r\n}",
+        "stderr":  ""
+    },
+    {
+        "image":  "apache/iceberg-rest-fixture:1.9.2",
+        "status":  "found",
+        "exit_code":  0,
+        "platforms":  [
+                          "linux/amd64",
+                          "linux/arm64",
+                          "unknown/unknown"
+                      ],
+        "stdout":  "{\r\n   \"schemaVersion\": 2,\r\n   \"mediaType\": \"application/vnd.oci.image.index.v1+json\",\r\n   \"manifests\": [\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 1249,\r\n         \"digest\": \"sha256:4d085796f47eb0e68fa846475b79683e53ef2e7f1fb9a95800b57b0b20e0a165\",\r\n         \"platform\": {\r\n            \"architecture\": \"amd64\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 1249,\r\n         \"digest\": \"sha256:08029c8c067cddfca8e31822d63682a6da2500424b719dd63f4f5b13c6b30f8c\",\r\n         \"platform\": {\r\n            \"architecture\": \"arm64\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 566,\r\n         \"digest\": \"sha256:8c0e2836bacda3ce8c78427aa211d04e1a4142847bb5a62e7cbbd8f2701e8aa9\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 566,\r\n         \"digest\": \"sha256:f7475408f4f164f34c5dfed1065735cec8e50924e72b71ae6a558c9c52d6e39f\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      }\r\n   ]\r\n}",
+        "stderr":  ""
+    },
+    {
+        "image":  "python:3.12.8-slim",
+        "status":  "found",
+        "exit_code":  0,
+        "platforms":  [
+                          "linux/386",
+                          "linux/amd64",
+                          "linux/arm",
+                          "linux/arm64",
+                          "linux/ppc64le",
+                          "linux/s390x",
+                          "unknown/unknown"
+                      ],
+        "stdout":  "{\r\n   \"schemaVersion\": 2,\r\n   \"mediaType\": \"application/vnd.oci.image.index.v1+json\",\r\n   \"manifests\": [\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 1751,\r\n         \"digest\": \"sha256:8859bd6ca943079262c27e38b7119cdacede77c463139a15651dd340087a6cc9\",\r\n         \"platform\": {\r\n            \"architecture\": \"amd64\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 841,\r\n         \"digest\": \"sha256:dcfac3707d47c0038f88cf3899a3b238aa6b9e74998f2fb26b2a8919acb79d7c\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 1753,\r\n         \"digest\": \"sha256:8ef40398b663cf0a3a4685ad0ffcf924282e4c954283b33b7765eae0856d7e0c\",\r\n         \"platform\": {\r\n            \"architecture\": \"arm\",\r\n            \"os\": \"linux\",\r\n            \"variant\": \"v5\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 841,\r\n         \"digest\": \"sha256:9a049fc869b70413638c9326655ac203ebbc113e39108986da0a98d5312e5b0a\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 1753,\r\n         \"digest\": \"sha256:cb7392fb3d68182fef897cd95d34700d628537b3a62a309c376c0a685366a579\",\r\n         \"platform\": {\r\n            \"architecture\": \"arm\",\r\n            \"os\": \"linux\",\r\n            \"variant\": \"v7\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 841,\r\n         \"digest\": \"sha256:7414729bed873624bff641067d94451357236963f393f7f699f4b76145fa80cb\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 1753,\r\n         \"digest\": \"sha256:608e6ed31df49009fa6c242fb61b5386a1c002e40c2b9cb1958e0f1041aaf06a\",\r\n         \"platform\": {\r\n            \"architecture\": \"arm64\",\r\n            \"os\": \"linux\",\r\n            \"variant\": \"v8\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 841,\r\n         \"digest\": \"sha256:c3c4c7e70fa0c41342ea0b52745c9785b2bbc86a194f7137dc564e94d574043e\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 1750,\r\n         \"digest\": \"sha256:143496c4e492ee45436fb1ac222714990b58a02f2eafe5eb2622b1427a8301c6\",\r\n         \"platform\": {\r\n            \"architecture\": \"386\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 841,\r\n         \"digest\": \"sha256:ccd3da3feb0f582012f74d85ca1207fbc55cb8a0b0c8eed4ae2ffc2f3cc3ef2b\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 1753,\r\n         \"digest\": \"sha256:a19aa1096f059a7a0fedd96d186f0512e3850152f76a83c8c50e84e821e096ce\",\r\n         \"platform\": {\r\n            \"architecture\": \"ppc64le\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 841,\r\n         \"digest\": \"sha256:4bf432a21ae2d1da5869badb2c87073e4047bb83ee7edf436c19062417609819\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 1751,\r\n         \"digest\": \"sha256:4b579acd7fad56dde44ff56c3c3e2927cb4aa7d74208bb839f0801aa86a69dc0\",\r\n         \"platform\": {\r\n            \"architecture\": \"s390x\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 841,\r\n         \"digest\": \"sha256:c6a0592407d84f765b90a22718976b9a57ced26bb07f1645e755ab683b45a54d\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      }\r\n   ]\r\n}",
+        "stderr":  ""
+    },
+    {
+        "image":  "apache/spark:3.5.6",
+        "status":  "found",
+        "exit_code":  0,
+        "platforms":  [
+                          "linux/amd64",
+                          "linux/arm64",
+                          "unknown/unknown"
+                      ],
+        "stdout":  "{\r\n   \"schemaVersion\": 2,\r\n   \"mediaType\": \"application/vnd.oci.image.index.v1+json\",\r\n   \"manifests\": [\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 2391,\r\n         \"digest\": \"sha256:fa57f9c2714b54b9bb16a59563ad6662ecd2d81ac2b3a642a1a80bf11248401b\",\r\n         \"platform\": {\r\n            \"architecture\": \"amd64\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 2391,\r\n         \"digest\": \"sha256:66c9d4b75b92d6ea46a28333256e40f3fb2aac3a63613323fab2cceef062a21a\",\r\n         \"platform\": {\r\n            \"architecture\": \"arm64\",\r\n            \"os\": \"linux\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 566,\r\n         \"digest\": \"sha256:7b57a7fe637889c2fe090f9d87163e3422faff226461ad1d4f863b7506a8c78a\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      },\r\n      {\r\n         \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\r\n         \"size\": 566,\r\n         \"digest\": \"sha256:847f31da25bcb7dc2ad16d973c647e35a667f0cab61ef83310d9d16fb3002706\",\r\n         \"platform\": {\r\n            \"architecture\": \"unknown\",\r\n            \"os\": \"unknown\"\r\n         }\r\n      }\r\n   ]\r\n}",
+        "stderr":  ""
+    }
+]

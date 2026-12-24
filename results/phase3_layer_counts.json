@@ -1,0 +1,56 @@
+{
+  "bronze": {
+    "table": "phase1.bronze.taxi_trips_raw",
+    "row_count": 2964624
+  },
+  "deduplicated": {
+    "table": "staging.stg_trips",
+    "row_count": 2964624
+  },
+  "silver": {
+    "table": "silver.silver_trips",
+    "row_count": 2964489,
+    "distinct_key_count": 2964489,
+    "per_rule_violation_counts": {}
+  },
+  "quarantine": {
+    "table": "silver.silver_trips_quarantine",
+    "row_count": 135,
+    "distinct_key_count": 135,
+    "per_rule_violation_counts": {
+      "absurd_trip_distance": 45,
+      "dropoff_before_pickup": 56,
+      "pickup_outside_january_2024": 18,
+      "trip_duration_over_24h": 16
+    }
+  },
+  "fact": {
+    "table": "gold.fact_trips",
+    "row_count": 2964489,
+    "distinct_key_count": 2964489
+  },
+  "staging_unique_event_id_count": 2964624,
+  "per_rule_violation_counts": {
+    "absurd_trip_distance": 45,
+    "dropoff_before_pickup": 56,
+    "pickup_outside_january_2024": 18,
+    "trip_duration_over_24h": 16
+  },
+  "per_rule_flag_counts": {
+    "negative_fare_amount": 37448,
+    "negative_tip_amount": 102,
+    "negative_tolls_amount": 2035,
+    "negative_total_amount": 35504,
+    "null_or_zero_passenger_count": 171627,
+    "zero_trip_distance": 60371
+  },
+  "reconciliation": {
+    "distinct_bronze_event_ids": 2964624,
+    "silver_plus_quarantine": 2964624,
+    "passed": true
+  },
+  "quarantine_share_of_deduplicated_rows": 4.553697197351165e-05,
+  "generated_at_utc": "2026-11-02T15:32:13.456284+00:00",
+  "zero_row_layers": [],
+  "status": "passed"
+}

@@ -1,0 +1,3786 @@
+{
+  "cases": [
+    {
+      "breaches": [
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.26545521263105776,
+            "value": 3.5110301030103135
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "null_passenger_count_5pct",
+      "decision": "blocked",
+      "matches_expectation": false,
+      "metrics": {
+        "aggregate_tip_rate": 0.18111857844224333,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 261,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 14,
+        "flag_count_negative_total_amount": 258,
+        "flag_count_null_or_zero_passenger_count": 1708,
+        "flag_count_zero_trip_distance": 343,
+        "flag_rate_negative_fare_amount": 0.01305,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0007,
+        "flag_rate_negative_total_amount": 0.0129,
+        "flag_rate_null_or_zero_passenger_count": 0.0854,
+        "flag_rate_zero_trip_distance": 0.01715,
+        "mean_duration_minutes": 15.5494782807,
+        "mean_fare_amount": 18.692914291429155,
+        "mean_tip_pct": 0.20740678715804833,
+        "mean_trip_distance": 3.5110301030103135,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "null_passenger_count_5pct",
+        "quarantine_rate": 0.0001,
+        "quarantine_rows": 2,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19998,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 2,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0001,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "null_passenger_count",
+      "seed": 2026112901,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": false
+    },
+    {
+      "breaches": [
+        {
+          "metric": "flag_rate_null_or_zero_passenger_count",
+          "observed": 0.2311,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.20828138693789885
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.25967129039211273,
+            "value": 3.494982498249822
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "null_passenger_count_20pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18250174864691407,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 255,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 13,
+        "flag_count_negative_total_amount": 249,
+        "flag_count_null_or_zero_passenger_count": 4622,
+        "flag_count_zero_trip_distance": 325,
+        "flag_rate_negative_fare_amount": 0.01275,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.00065,
+        "flag_rate_negative_total_amount": 0.01245,
+        "flag_rate_null_or_zero_passenger_count": 0.2311,
+        "flag_rate_zero_trip_distance": 0.01625,
+        "mean_duration_minutes": 15.65992766,
+        "mean_fare_amount": 18.733499349935023,
+        "mean_tip_pct": 0.20990639511013606,
+        "mean_trip_distance": 3.494982498249822,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "null_passenger_count_20pct",
+        "quarantine_rate": 0.0001,
+        "quarantine_rows": 2,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19998,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 2,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0001,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "null_passenger_count",
+      "seed": 2026112902,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "flag_rate_null_or_zero_passenger_count",
+          "observed": 0.51945,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.20828138693789885
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.25137677246613516,
+            "value": 3.471969196919689
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "null_passenger_count_50pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18144252180629894,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 267,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 13,
+        "flag_count_negative_total_amount": 263,
+        "flag_count_null_or_zero_passenger_count": 10389,
+        "flag_count_zero_trip_distance": 369,
+        "flag_rate_negative_fare_amount": 0.01335,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.00065,
+        "flag_rate_negative_total_amount": 0.01315,
+        "flag_rate_null_or_zero_passenger_count": 0.51945,
+        "flag_rate_zero_trip_distance": 0.01845,
+        "mean_duration_minutes": 15.5059355941,
+        "mean_fare_amount": 18.558649864986464,
+        "mean_tip_pct": 0.20643135210708538,
+        "mean_trip_distance": 3.471969196919689,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "null_passenger_count_50pct",
+        "quarantine_rate": 0.0001,
+        "quarantine_rows": 2,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19998,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 2,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0001,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "null_passenger_count",
+      "seed": 2026112903,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "flag_rate_negative_fare_amount",
+          "observed": 0.06295,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.02418130423512276
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.26954097072067956,
+            "value": 3.5223661183059116
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "negative_fare_amount_5pct",
+      "decision": "blocked",
+      "matches_expectation": false,
+      "metrics": {
+        "aggregate_tip_rate": 0.20424744229271558,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 1259,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 15,
+        "flag_count_negative_total_amount": 270,
+        "flag_count_null_or_zero_passenger_count": 742,
+        "flag_count_zero_trip_distance": 347,
+        "flag_rate_negative_fare_amount": 0.06295,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.00075,
+        "flag_rate_negative_total_amount": 0.0135,
+        "flag_rate_null_or_zero_passenger_count": 0.0371,
+        "flag_rate_zero_trip_distance": 0.01735,
+        "mean_duration_minutes": 15.7487691029,
+        "mean_fare_amount": 16.60833091654582,
+        "mean_tip_pct": 0.20774414240483904,
+        "mean_trip_distance": 3.5223661183059116,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "negative_fare_amount_5pct",
+        "quarantine_rate": 5e-05,
+        "quarantine_rows": 1,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19999,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 5e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "negative_fare_amount",
+      "seed": 2026112904,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": false
+    },
+    {
+      "breaches": [
+        {
+          "metric": "flag_rate_negative_fare_amount",
+          "observed": 0.2121,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.02418130423512276
+        },
+        {
+          "metric": "mean_fare_amount",
+          "observed": {
+            "relative_deviation": 0.31309677065101726,
+            "value": 11.322640132006589
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 16.483603000000013
+          }
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2619639645069318,
+            "value": 3.501343567178359
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "aggregate_tip_rate",
+          "observed": {
+            "relative_deviation": 0.6912990006559983,
+            "value": 0.2999370521690637
+          },
+          "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 0.17734123419497566
+          }
+        }
+      ],
+      "case_id": "negative_fare_amount_20pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.2999370521690637,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 4242,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 19,
+        "flag_count_negative_total_amount": 298,
+        "flag_count_null_or_zero_passenger_count": 737,
+        "flag_count_zero_trip_distance": 324,
+        "flag_rate_negative_fare_amount": 0.2121,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.00095,
+        "flag_rate_negative_total_amount": 0.0149,
+        "flag_rate_null_or_zero_passenger_count": 0.03685,
+        "flag_rate_zero_trip_distance": 0.0162,
+        "mean_duration_minutes": 15.353936866,
+        "mean_fare_amount": 11.322640132006589,
+        "mean_tip_pct": 0.2063128035988272,
+        "mean_trip_distance": 3.501343567178359,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "negative_fare_amount_20pct",
+        "quarantine_rate": 5e-05,
+        "quarantine_rows": 1,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19999,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 5e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "negative_fare_amount",
+      "seed": 2026112905,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "flag_rate_negative_fare_amount",
+          "observed": 0.5062,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.02418130423512276
+        },
+        {
+          "metric": "mean_fare_amount",
+          "observed": {
+            "relative_deviation": 1.0199706920536713,
+            "value": -0.3291889594479726
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 16.483603000000013
+          }
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2589557256153235,
+            "value": 3.4929971498574934
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "aggregate_tip_rate",
+          "observed": {
+            "relative_deviation": 58.738389624865036,
+            "value": -10.239397276503942
+          },
+          "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 0.17734123419497566
+          }
+        }
+      ],
+      "case_id": "negative_fare_amount_50pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": -10.239397276503942,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 10124,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 14,
+        "flag_count_negative_total_amount": 262,
+        "flag_count_null_or_zero_passenger_count": 731,
+        "flag_count_zero_trip_distance": 335,
+        "flag_rate_negative_fare_amount": 0.5062,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.0007,
+        "flag_rate_negative_total_amount": 0.0131,
+        "flag_rate_null_or_zero_passenger_count": 0.03655,
+        "flag_rate_zero_trip_distance": 0.01675,
+        "mean_duration_minutes": 15.5865468279,
+        "mean_fare_amount": -0.3291889594479726,
+        "mean_tip_pct": 0.205158096518416,
+        "mean_trip_distance": 3.4929971498574934,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "negative_fare_amount_50pct",
+        "quarantine_rate": 5e-05,
+        "quarantine_rows": 1,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19999,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 5e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "negative_fare_amount",
+      "seed": 2026112906,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.0101,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.26169289295557546,
+            "value": 3.5005914738862516
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "dropoff_before_pickup_1pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.1835682678808393,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 273,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 14,
+        "flag_count_negative_total_amount": 269,
+        "flag_count_null_or_zero_passenger_count": 753,
+        "flag_count_zero_trip_distance": 351,
+        "flag_rate_negative_fare_amount": 0.01365,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0007,
+        "flag_rate_negative_total_amount": 0.01345,
+        "flag_rate_null_or_zero_passenger_count": 0.03765,
+        "flag_rate_zero_trip_distance": 0.01755,
+        "mean_duration_minutes": 15.3064476231,
+        "mean_fare_amount": 18.717433579149393,
+        "mean_tip_pct": 0.2084571072496203,
+        "mean_trip_distance": 3.5005914738862516,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "dropoff_before_pickup_1pct",
+        "quarantine_rate": 0.0101,
+        "quarantine_rows": 202,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19798,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 202,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0101,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "dropoff_before_pickup",
+      "seed": 2026112907,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.05,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2704037802037486,
+            "value": 3.5247600000000094
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_dropoff_before_pickup",
+          "observed": 0.05,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "dropoff_before_pickup_5pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18457200925999023,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 241,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 14,
+        "flag_count_negative_total_amount": 239,
+        "flag_count_null_or_zero_passenger_count": 720,
+        "flag_count_zero_trip_distance": 316,
+        "flag_rate_negative_fare_amount": 0.01205,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.0007,
+        "flag_rate_negative_total_amount": 0.01195,
+        "flag_rate_null_or_zero_passenger_count": 0.036,
+        "flag_rate_zero_trip_distance": 0.0158,
+        "mean_duration_minutes": 15.569441229,
+        "mean_fare_amount": 18.766416842105208,
+        "mean_tip_pct": 0.2088664684032528,
+        "mean_trip_distance": 3.5247600000000094,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "dropoff_before_pickup_5pct",
+        "quarantine_rate": 0.05,
+        "quarantine_rows": 1000,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19000,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1000,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "dropoff_before_pickup",
+      "seed": 2026112908,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.19995,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2611143565428246,
+            "value": 3.4989863133554158
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_dropoff_before_pickup",
+          "observed": 0.19995,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "dropoff_before_pickup_20pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18329261511706238,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 256,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 13,
+        "flag_count_negative_total_amount": 254,
+        "flag_count_null_or_zero_passenger_count": 746,
+        "flag_count_zero_trip_distance": 334,
+        "flag_rate_negative_fare_amount": 0.0128,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.00065,
+        "flag_rate_negative_total_amount": 0.0127,
+        "flag_rate_null_or_zero_passenger_count": 0.0373,
+        "flag_rate_zero_trip_distance": 0.0167,
+        "mean_duration_minutes": 15.4850728069,
+        "mean_fare_amount": 18.694650959315087,
+        "mean_tip_pct": 0.20768818668052041,
+        "mean_trip_distance": 3.4989863133554158,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "dropoff_before_pickup_20pct",
+        "quarantine_rate": 0.19995,
+        "quarantine_rows": 3999,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 16001,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 3999,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.19995,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "dropoff_before_pickup",
+      "seed": 2026112909,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.49985,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.267736216409042,
+            "value": 3.517358792362291
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_dropoff_before_pickup",
+          "observed": 0.49985,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "dropoff_before_pickup_50pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18359277121839473,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 249,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 10,
+        "flag_count_negative_total_amount": 246,
+        "flag_count_null_or_zero_passenger_count": 762,
+        "flag_count_zero_trip_distance": 305,
+        "flag_rate_negative_fare_amount": 0.01245,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0005,
+        "flag_rate_negative_total_amount": 0.0123,
+        "flag_rate_null_or_zero_passenger_count": 0.0381,
+        "flag_rate_zero_trip_distance": 0.01525,
+        "mean_duration_minutes": 15.9088006945,
+        "mean_fare_amount": 18.54428471458564,
+        "mean_tip_pct": 0.20896730376701844,
+        "mean_trip_distance": 3.517358792362291,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "dropoff_before_pickup_50pct",
+        "quarantine_rate": 0.49985,
+        "quarantine_rows": 9997,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 10003,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 9997,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.49985,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "dropoff_before_pickup",
+      "seed": 2026112910,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.01,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.25749267187217534,
+            "value": 3.4889378787878877
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "invalid_location_id_1pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.1822902075845281,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 261,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 14,
+        "flag_count_negative_total_amount": 257,
+        "flag_count_null_or_zero_passenger_count": 741,
+        "flag_count_zero_trip_distance": 354,
+        "flag_rate_negative_fare_amount": 0.01305,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.0007,
+        "flag_rate_negative_total_amount": 0.01285,
+        "flag_rate_null_or_zero_passenger_count": 0.03705,
+        "flag_rate_zero_trip_distance": 0.0177,
+        "mean_duration_minutes": 15.4109966341,
+        "mean_fare_amount": 18.63040505050506,
+        "mean_tip_pct": 0.2076791153969999,
+        "mean_trip_distance": 3.4889378787878877,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "invalid_location_id_1pct",
+        "quarantine_rate": 0.01,
+        "quarantine_rows": 200,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19800,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 0,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 200,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.01,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "invalid_location_id",
+      "seed": 2026112911,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.05,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.25592673551151707,
+            "value": 3.484593157894733
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_null_or_missing_pickup_location",
+          "observed": 0.05,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "invalid_location_id_5pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18370991846816642,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 245,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 7,
+        "flag_count_negative_total_amount": 241,
+        "flag_count_null_or_zero_passenger_count": 718,
+        "flag_count_zero_trip_distance": 347,
+        "flag_rate_negative_fare_amount": 0.01225,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.00035,
+        "flag_rate_negative_total_amount": 0.01205,
+        "flag_rate_null_or_zero_passenger_count": 0.0359,
+        "flag_rate_zero_trip_distance": 0.01735,
+        "mean_duration_minutes": 15.7610491247,
+        "mean_fare_amount": 18.66736157894739,
+        "mean_tip_pct": 0.2102997786405139,
+        "mean_trip_distance": 3.484593157894733,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "invalid_location_id_5pct",
+        "quarantine_rate": 0.05,
+        "quarantine_rows": 1000,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19000,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 1000,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 5e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.05,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "invalid_location_id",
+      "seed": 2026112912,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.20015,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.27731673003290785,
+            "value": 3.543940113771333
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_null_or_missing_pickup_location",
+          "observed": 0.2,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "invalid_location_id_20pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18267579151634364,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 265,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 13,
+        "flag_count_negative_total_amount": 260,
+        "flag_count_null_or_zero_passenger_count": 729,
+        "flag_count_zero_trip_distance": 323,
+        "flag_rate_negative_fare_amount": 0.01325,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.00065,
+        "flag_rate_negative_total_amount": 0.013,
+        "flag_rate_null_or_zero_passenger_count": 0.03645,
+        "flag_rate_zero_trip_distance": 0.01615,
+        "mean_duration_minutes": 15.5741764071,
+        "mean_fare_amount": 18.828315309120484,
+        "mean_tip_pct": 0.2104264685121849,
+        "mean_trip_distance": 3.543940113771333,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "invalid_location_id_20pct",
+        "quarantine_rate": 0.20015,
+        "quarantine_rows": 4003,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 15997,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 3,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 4000,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.00015,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.2,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "invalid_location_id",
+      "seed": 2026112913,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.5,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.280936054533094,
+            "value": 3.5539820000000013
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_null_or_missing_pickup_location",
+          "observed": 0.5,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "invalid_location_id_50pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18265834047303595,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 243,
+        "flag_count_negative_tip_amount": 2,
+        "flag_count_negative_tolls_amount": 12,
+        "flag_count_negative_total_amount": 241,
+        "flag_count_null_or_zero_passenger_count": 706,
+        "flag_count_zero_trip_distance": 369,
+        "flag_rate_negative_fare_amount": 0.01215,
+        "flag_rate_negative_tip_amount": 0.0001,
+        "flag_rate_negative_tolls_amount": 0.0006,
+        "flag_rate_negative_total_amount": 0.01205,
+        "flag_rate_null_or_zero_passenger_count": 0.0353,
+        "flag_rate_zero_trip_distance": 0.01845,
+        "mean_duration_minutes": 15.8890916637,
+        "mean_fare_amount": 19.046078000000033,
+        "mean_tip_pct": 0.20637409552333583,
+        "mean_trip_distance": 3.5539820000000013,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "invalid_location_id_50pct",
+        "quarantine_rate": 0.5,
+        "quarantine_rows": 10000,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 10000,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 2,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 10000,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0001,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.5,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "invalid_location_id",
+      "seed": 2026112914,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.01015,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2664524797229425,
+            "value": 3.5137970399555325
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "pickup_shifted_out_of_month_1pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18093278962983547,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 243,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 8,
+        "flag_count_negative_total_amount": 240,
+        "flag_count_null_or_zero_passenger_count": 753,
+        "flag_count_zero_trip_distance": 327,
+        "flag_rate_negative_fare_amount": 0.01215,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0004,
+        "flag_rate_negative_total_amount": 0.012,
+        "flag_rate_null_or_zero_passenger_count": 0.03765,
+        "flag_rate_zero_trip_distance": 0.01635,
+        "mean_duration_minutes": 15.5281945082,
+        "mean_fare_amount": 18.76108602313478,
+        "mean_tip_pct": 0.20643983017012837,
+        "mean_trip_distance": 3.5137970399555325,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "pickup_shifted_out_of_month_1pct",
+        "quarantine_rate": 0.01015,
+        "quarantine_rows": 203,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19797,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 203,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 200,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.01015,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.01,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "pickup_shifted_out_of_month",
+      "seed": 2026112915,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.05005,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2724758414223155,
+            "value": 3.5305089741565445
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_dropoff_before_pickup",
+          "observed": 0.05005,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        },
+        {
+          "metric": "violation_rate_pickup_outside_january_2024",
+          "observed": 0.05,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "pickup_shifted_out_of_month_5pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18292687514753597,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 255,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 8,
+        "flag_count_negative_total_amount": 255,
+        "flag_count_null_or_zero_passenger_count": 756,
+        "flag_count_zero_trip_distance": 343,
+        "flag_rate_negative_fare_amount": 0.01275,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0004,
+        "flag_rate_negative_total_amount": 0.01275,
+        "flag_rate_null_or_zero_passenger_count": 0.0378,
+        "flag_rate_zero_trip_distance": 0.01715,
+        "mean_duration_minutes": 15.5573951247,
+        "mean_fare_amount": 18.74752565924515,
+        "mean_tip_pct": 0.2071292219939853,
+        "mean_trip_distance": 3.5305089741565445,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "pickup_shifted_out_of_month_5pct",
+        "quarantine_rate": 0.05005,
+        "quarantine_rows": 1001,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 18999,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1001,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 1000,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.05005,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.05,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "pickup_shifted_out_of_month",
+      "seed": 2026112916,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.20015,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.26826594345280574,
+            "value": 3.518828530349435
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_dropoff_before_pickup",
+          "observed": 0.20015,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        },
+        {
+          "metric": "violation_rate_pickup_outside_january_2024",
+          "observed": 0.2,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "pickup_shifted_out_of_month_20pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.1844392150151647,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 257,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 14,
+        "flag_count_negative_total_amount": 259,
+        "flag_count_null_or_zero_passenger_count": 768,
+        "flag_count_zero_trip_distance": 337,
+        "flag_rate_negative_fare_amount": 0.01285,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0007,
+        "flag_rate_negative_total_amount": 0.01295,
+        "flag_rate_null_or_zero_passenger_count": 0.0384,
+        "flag_rate_zero_trip_distance": 0.01685,
+        "mean_duration_minutes": 15.7703558967,
+        "mean_fare_amount": 18.702434831530926,
+        "mean_tip_pct": 0.20965992771995798,
+        "mean_trip_distance": 3.518828530349435,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "pickup_shifted_out_of_month_20pct",
+        "quarantine_rate": 0.20015,
+        "quarantine_rows": 4003,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 15997,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 4003,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 4000,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.20015,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.2,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "pickup_shifted_out_of_month",
+      "seed": 2026112917,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.5,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.27585913932526307,
+            "value": 3.539895999999998
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_dropoff_before_pickup",
+          "observed": 0.5,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        },
+        {
+          "metric": "violation_rate_pickup_outside_january_2024",
+          "observed": 0.5,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "pickup_shifted_out_of_month_50pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18179767653256532,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 246,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 14,
+        "flag_count_negative_total_amount": 244,
+        "flag_count_null_or_zero_passenger_count": 754,
+        "flag_count_zero_trip_distance": 345,
+        "flag_rate_negative_fare_amount": 0.0123,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.0007,
+        "flag_rate_negative_total_amount": 0.0122,
+        "flag_rate_null_or_zero_passenger_count": 0.0377,
+        "flag_rate_zero_trip_distance": 0.01725,
+        "mean_duration_minutes": 16.1335049974,
+        "mean_fare_amount": 18.757913000000002,
+        "mean_tip_pct": 0.20941925124982344,
+        "mean_trip_distance": 3.539895999999998,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "pickup_shifted_out_of_month_50pct",
+        "quarantine_rate": 0.5,
+        "quarantine_rows": 10000,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 10000,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 10000,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 10000,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.5,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.5,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "pickup_shifted_out_of_month",
+      "seed": 2026112918,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.01,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "null_rate_pickup_datetime",
+          "observed": 0.01,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.27656067495193454,
+            "value": 3.5418424242424305
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "null_pickup_datetime_1pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18006866004385516,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 267,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 11,
+        "flag_count_negative_total_amount": 265,
+        "flag_count_null_or_zero_passenger_count": 746,
+        "flag_count_zero_trip_distance": 334,
+        "flag_rate_negative_fare_amount": 0.01335,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.00055,
+        "flag_rate_negative_total_amount": 0.01325,
+        "flag_rate_null_or_zero_passenger_count": 0.0373,
+        "flag_rate_zero_trip_distance": 0.0167,
+        "mean_duration_minutes": 15.6080168365,
+        "mean_fare_amount": 18.91223888888884,
+        "mean_tip_pct": 0.2068149001388644,
+        "mean_trip_distance": 3.5418424242424305,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 200,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.01,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "null_pickup_datetime_1pct",
+        "quarantine_rate": 0.01,
+        "quarantine_rows": 200,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19800,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 0,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 200,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.01,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "null_pickup_datetime",
+      "seed": 2026112919,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.05005,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "null_rate_pickup_datetime",
+          "observed": 0.05,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2617840010119142,
+            "value": 3.5008442549607923
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_null_pickup_datetime",
+          "observed": 0.05,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "null_pickup_datetime_5pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18325150077708452,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 258,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 15,
+        "flag_count_negative_total_amount": 255,
+        "flag_count_null_or_zero_passenger_count": 744,
+        "flag_count_zero_trip_distance": 314,
+        "flag_rate_negative_fare_amount": 0.0129,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.00075,
+        "flag_rate_negative_total_amount": 0.01275,
+        "flag_rate_null_or_zero_passenger_count": 0.0372,
+        "flag_rate_zero_trip_distance": 0.0157,
+        "mean_duration_minutes": 15.4084600951,
+        "mean_fare_amount": 18.676045055002884,
+        "mean_tip_pct": 0.20955080002542498,
+        "mean_trip_distance": 3.5008442549607923,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 1000,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.05,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "null_pickup_datetime_5pct",
+        "quarantine_rate": 0.05005,
+        "quarantine_rows": 1001,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 18999,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 1000,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 5e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.05,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "null_pickup_datetime",
+      "seed": 2026112920,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.20005,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "null_rate_pickup_datetime",
+          "observed": 0.2,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2649920264933995,
+            "value": 3.509744984061509
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_null_pickup_datetime",
+          "observed": 0.2,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "null_pickup_datetime_20pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.1847343314926004,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 272,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 11,
+        "flag_count_negative_total_amount": 270,
+        "flag_count_null_or_zero_passenger_count": 745,
+        "flag_count_zero_trip_distance": 364,
+        "flag_rate_negative_fare_amount": 0.0136,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.00055,
+        "flag_rate_negative_total_amount": 0.0135,
+        "flag_rate_null_or_zero_passenger_count": 0.03725,
+        "flag_rate_zero_trip_distance": 0.0182,
+        "mean_duration_minutes": 15.7683678171,
+        "mean_fare_amount": 18.584117757359873,
+        "mean_tip_pct": 0.20996370637061193,
+        "mean_trip_distance": 3.509744984061509,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 4000,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.2,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "null_pickup_datetime_20pct",
+        "quarantine_rate": 0.20005,
+        "quarantine_rows": 4001,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 15999,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 4000,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 5e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.2,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "null_pickup_datetime",
+      "seed": 2026112921,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.5001,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "null_rate_pickup_datetime",
+          "observed": 0.5,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.25296590485890025,
+            "value": 3.476378275655132
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "violation_rate_null_pickup_datetime",
+          "observed": 0.5,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        }
+      ],
+      "case_id": "null_pickup_datetime_50pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18029307559814436,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 258,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 10,
+        "flag_count_negative_total_amount": 259,
+        "flag_count_null_or_zero_passenger_count": 710,
+        "flag_count_zero_trip_distance": 337,
+        "flag_rate_negative_fare_amount": 0.0129,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0005,
+        "flag_rate_negative_total_amount": 0.01295,
+        "flag_rate_null_or_zero_passenger_count": 0.0355,
+        "flag_rate_zero_trip_distance": 0.01685,
+        "mean_duration_minutes": 15.9141328241,
+        "mean_fare_amount": 18.63980696139229,
+        "mean_tip_pct": 0.20681948481409257,
+        "mean_trip_distance": 3.476378275655132,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 10000,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.5,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "null_pickup_datetime_50pct",
+        "quarantine_rate": 0.5001,
+        "quarantine_rows": 10002,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 9998,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 2,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 10000,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0001,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.5,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "null_pickup_datetime",
+      "seed": 2026112922,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "null_rate_payment_type",
+          "observed": 0.01,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.25691481375093145,
+            "value": 3.487334600190032
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "null_payment_type_1pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18217284297259667,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 244,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 17,
+        "flag_count_negative_total_amount": 243,
+        "flag_count_null_or_zero_passenger_count": 730,
+        "flag_count_zero_trip_distance": 322,
+        "flag_rate_negative_fare_amount": 0.0122,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.00085,
+        "flag_rate_negative_total_amount": 0.01215,
+        "flag_rate_null_or_zero_passenger_count": 0.0365,
+        "flag_rate_zero_trip_distance": 0.0161,
+        "mean_duration_minutes": 15.1091472067,
+        "mean_fare_amount": 18.68644946742007,
+        "mean_tip_pct": 0.20830541174498696,
+        "mean_trip_distance": 3.487334600190032,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 200,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.01,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "null_payment_type_1pct",
+        "quarantine_rate": 0.00015,
+        "quarantine_rows": 3,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19997,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 3,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.00015,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "null_payment_type",
+      "seed": 2026112923,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 1
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "null_rate_payment_type",
+          "observed": 0.05,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2543952608325415,
+            "value": 3.4803440516077537
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "null_payment_type_5pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18319532084888066,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 243,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 12,
+        "flag_count_negative_total_amount": 241,
+        "flag_count_null_or_zero_passenger_count": 748,
+        "flag_count_zero_trip_distance": 338,
+        "flag_rate_negative_fare_amount": 0.01215,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0006,
+        "flag_rate_negative_total_amount": 0.01205,
+        "flag_rate_null_or_zero_passenger_count": 0.0374,
+        "flag_rate_zero_trip_distance": 0.0169,
+        "mean_duration_minutes": 15.6688069893,
+        "mean_fare_amount": 18.661739260889163,
+        "mean_tip_pct": 0.20875628108848304,
+        "mean_trip_distance": 3.4803440516077537,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 1000,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.05,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "null_payment_type_5pct",
+        "quarantine_rate": 0.00015,
+        "quarantine_rows": 3,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19997,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 3,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.00015,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "null_payment_type",
+      "seed": 2026112924,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 5
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "null_rate_payment_type",
+          "observed": 0.2,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.26602716644762914,
+            "value": 3.512617000000005
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "null_payment_type_20pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18106268923192645,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 233,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 9,
+        "flag_count_negative_total_amount": 231,
+        "flag_count_null_or_zero_passenger_count": 749,
+        "flag_count_zero_trip_distance": 305,
+        "flag_rate_negative_fare_amount": 0.01165,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.00045,
+        "flag_rate_negative_total_amount": 0.01155,
+        "flag_rate_null_or_zero_passenger_count": 0.03745,
+        "flag_rate_zero_trip_distance": 0.01525,
+        "mean_duration_minutes": 15.4474858327,
+        "mean_fare_amount": 18.702909,
+        "mean_tip_pct": 0.20776557455417882,
+        "mean_trip_distance": 3.512617000000005,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 4000,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.2,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "null_payment_type_20pct",
+        "quarantine_rate": 0.0,
+        "quarantine_rows": 0,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 20000,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 0,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "null_payment_type",
+      "seed": 2026112925,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 20
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "null_rate_payment_type",
+          "observed": 0.5,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        }
+      ],
+      "case_id": "null_payment_type_50pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.1816473873114493,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 245,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 12,
+        "flag_count_negative_total_amount": 243,
+        "flag_count_null_or_zero_passenger_count": 736,
+        "flag_count_zero_trip_distance": 336,
+        "flag_rate_negative_fare_amount": 0.01225,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.0006,
+        "flag_rate_negative_total_amount": 0.01215,
+        "flag_rate_null_or_zero_passenger_count": 0.0368,
+        "flag_rate_zero_trip_distance": 0.0168,
+        "mean_duration_minutes": 15.384325099,
+        "mean_fare_amount": 18.634834483448348,
+        "mean_tip_pct": 0.20767854005167466,
+        "mean_trip_distance": 3.463479347934793,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 10000,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.5,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "null_payment_type_50pct",
+        "quarantine_rate": 0.0001,
+        "quarantine_rows": 2,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19998,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 2,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0001,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "null_payment_type",
+      "seed": 2026112926,
+      "severity": {
+        "kind": "fraction_of_rows",
+        "percent": 50
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "mean_fare_amount",
+          "observed": {
+            "relative_deviation": 0.6955244354243438,
+            "value": 27.94835167033404
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 16.483603000000013
+          }
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2555758877460552,
+            "value": 3.4836197239447877
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "mean_tip_pct",
+          "observed": {
+            "relative_deviation": 0.304343387270695,
+            "value": 0.13949389191000008
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 0.20052119013534075
+          }
+        },
+        {
+          "metric": "aggregate_tip_rate",
+          "observed": {
+            "relative_deviation": 0.3079960646453793,
+            "value": 0.12272083196356859
+          },
+          "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 0.17734123419497566
+          }
+        }
+      ],
+      "case_id": "fare_scale_x1_5",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.12272083196356859,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 258,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 12,
+        "flag_count_negative_total_amount": 257,
+        "flag_count_null_or_zero_passenger_count": 720,
+        "flag_count_zero_trip_distance": 344,
+        "flag_rate_negative_fare_amount": 0.0129,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0006,
+        "flag_rate_negative_total_amount": 0.01285,
+        "flag_rate_null_or_zero_passenger_count": 0.036,
+        "flag_rate_zero_trip_distance": 0.0172,
+        "mean_duration_minutes": 15.6784423539,
+        "mean_fare_amount": 27.94835167033404,
+        "mean_tip_pct": 0.13949389191000008,
+        "mean_trip_distance": 3.4836197239447877,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "fare_scale_x1_5",
+        "quarantine_rate": 0.0002,
+        "quarantine_rows": 4,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19996,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 4,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0002,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "fare_scale",
+      "seed": 2026112927,
+      "severity": {
+        "factor": 1.5,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "mean_fare_amount",
+          "observed": {
+            "relative_deviation": 1.2521765659146122,
+            "value": 37.12398439843983
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 16.483603000000013
+          }
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.25037920267950725,
+            "value": 3.469201420142017
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "mean_tip_pct",
+          "observed": {
+            "relative_deviation": 0.4854662474535149,
+            "value": 0.1031749204254241
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 0.20052119013534075
+          }
+        },
+        {
+          "metric": "aggregate_tip_rate",
+          "observed": {
+            "relative_deviation": 0.4930819706392977,
+            "value": 0.08989746896251186
+          },
+          "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 0.17734123419497566
+          }
+        }
+      ],
+      "case_id": "fare_scale_x2",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.08989746896251186,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 273,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 14,
+        "flag_count_negative_total_amount": 266,
+        "flag_count_null_or_zero_passenger_count": 776,
+        "flag_count_zero_trip_distance": 338,
+        "flag_rate_negative_fare_amount": 0.01365,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.0007,
+        "flag_rate_negative_total_amount": 0.0133,
+        "flag_rate_null_or_zero_passenger_count": 0.0388,
+        "flag_rate_zero_trip_distance": 0.0169,
+        "mean_duration_minutes": 15.8414949809,
+        "mean_fare_amount": 37.12398439843983,
+        "mean_tip_pct": 0.1031749204254241,
+        "mean_trip_distance": 3.469201420142017,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "fare_scale_x2",
+        "quarantine_rate": 0.0001,
+        "quarantine_rows": 2,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19998,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 2,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0001,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "fare_scale",
+      "seed": 2026112928,
+      "severity": {
+        "factor": 2.0,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 1.5268382944963,
+            "value": 7.010762000000007
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "distance_scale_x2",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.1821964597533655,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 262,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 15,
+        "flag_count_negative_total_amount": 261,
+        "flag_count_null_or_zero_passenger_count": 724,
+        "flag_count_zero_trip_distance": 345,
+        "flag_rate_negative_fare_amount": 0.0131,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.00075,
+        "flag_rate_negative_total_amount": 0.01305,
+        "flag_rate_null_or_zero_passenger_count": 0.0362,
+        "flag_rate_zero_trip_distance": 0.01725,
+        "mean_duration_minutes": 15.3578183354,
+        "mean_fare_amount": 18.727932499999998,
+        "mean_tip_pct": 0.20941553287399625,
+        "mean_trip_distance": 7.010762000000007,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "distance_scale_x2",
+        "quarantine_rate": 0.0,
+        "quarantine_rows": 0,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 20000,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 0,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "distance_scale",
+      "seed": 2026112929,
+      "severity": {
+        "factor": 2.0,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "quarantine_rate",
+          "observed": 0.07345,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 7.514797936979093,
+            "value": 23.624472505531315
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "distance_scale_x10",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.19557271485934324,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 280,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 14,
+        "flag_count_negative_total_amount": 281,
+        "flag_count_null_or_zero_passenger_count": 739,
+        "flag_count_zero_trip_distance": 336,
+        "flag_rate_negative_fare_amount": 0.014,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.0007,
+        "flag_rate_negative_total_amount": 0.01405,
+        "flag_rate_null_or_zero_passenger_count": 0.03695,
+        "flag_rate_zero_trip_distance": 0.0168,
+        "mean_duration_minutes": 12.8749806648,
+        "mean_fare_amount": 14.681330203442904,
+        "mean_tip_pct": 0.21243908259507582,
+        "mean_trip_distance": 23.624472505531315,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "distance_scale_x10",
+        "quarantine_rate": 0.07345,
+        "quarantine_rows": 1469,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 18531,
+        "violation_count_absurd_trip_distance": 1469,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.07345,
+        "violation_rate_dropoff_before_pickup": 5e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "distance_scale",
+      "seed": 2026112930,
+      "severity": {
+        "factor": 10.0,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "mean_tip_pct",
+          "observed": {
+            "relative_deviation": 1.0824833528952977,
+            "value": 0.4175820403595999
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 0.20052119013534075
+          }
+        },
+        {
+          "metric": "aggregate_tip_rate",
+          "observed": {
+            "relative_deviation": 1.058396532686067,
+            "value": 0.36503858156920566
+          },
+          "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 0.17734123419497566
+          }
+        }
+      ],
+      "case_id": "tip_scale_x2",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.36503858156920566,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 241,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 13,
+        "flag_count_negative_total_amount": 239,
+        "flag_count_null_or_zero_passenger_count": 757,
+        "flag_count_zero_trip_distance": 363,
+        "flag_rate_negative_fare_amount": 0.01205,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.00065,
+        "flag_rate_negative_total_amount": 0.01195,
+        "flag_rate_null_or_zero_passenger_count": 0.03785,
+        "flag_rate_zero_trip_distance": 0.01815,
+        "mean_duration_minutes": 15.3978206149,
+        "mean_fare_amount": 18.71294279427935,
+        "mean_tip_pct": 0.4175820403595999,
+        "mean_trip_distance": 3.4642394239423995,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "tip_scale_x2",
+        "quarantine_rate": 0.0001,
+        "quarantine_rows": 2,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19998,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 2,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0001,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "tip_scale",
+      "seed": 2026112931,
+      "severity": {
+        "factor": 2.0,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "bronze_distinct_event_ids",
+          "observed": 19800,
+          "rule": "exact per-partition count",
+          "threshold": 20000
+        },
+        {
+          "metric": "bronze_distinct_event_ids",
+          "observed": 19800,
+          "rule": "must equal phase4_partition_counts.json",
+          "threshold": 20000
+        }
+      ],
+      "case_id": "row_loss_keep_99pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.18561060970370943,
+        "bronze_distinct_event_ids": 19800,
+        "classified_rows": 19800,
+        "flag_count_negative_fare_amount": 244,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 16,
+        "flag_count_negative_total_amount": 239,
+        "flag_count_null_or_zero_passenger_count": 697,
+        "flag_count_zero_trip_distance": 355,
+        "flag_rate_negative_fare_amount": 0.012323232323232323,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0008080808080808081,
+        "flag_rate_negative_total_amount": 0.01207070707070707,
+        "flag_rate_null_or_zero_passenger_count": 0.0352020202020202,
+        "flag_rate_zero_trip_distance": 0.01792929292929293,
+        "mean_duration_minutes": 15.2767597688,
+        "mean_fare_amount": 18.60597757462503,
+        "mean_tip_pct": 0.21019973415373192,
+        "mean_trip_distance": 3.4559331279357544,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "row_loss_keep_99pct",
+        "quarantine_rate": 5.0505050505050505e-05,
+        "quarantine_rows": 1,
+        "silver_plus_quarantine_rows": 19800,
+        "silver_rows": 19799,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 5.0505050505050505e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "row_loss",
+      "seed": 2026112932,
+      "severity": {
+        "kind": "retained_rows_percent",
+        "percent": 99
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "bronze_distinct_event_ids",
+          "observed": 10000,
+          "rule": "exact per-partition count",
+          "threshold": 20000
+        },
+        {
+          "metric": "bronze_distinct_event_ids",
+          "observed": 10000,
+          "rule": "must equal phase4_partition_counts.json",
+          "threshold": 20000
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2722740121445768,
+            "value": 3.5299489948994864
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "row_loss_keep_50pct",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": {
+        "aggregate_tip_rate": 0.1828350130101239,
+        "bronze_distinct_event_ids": 10000,
+        "classified_rows": 10000,
+        "flag_count_negative_fare_amount": 126,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 6,
+        "flag_count_negative_total_amount": 125,
+        "flag_count_null_or_zero_passenger_count": 342,
+        "flag_count_zero_trip_distance": 166,
+        "flag_rate_negative_fare_amount": 0.0126,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0006,
+        "flag_rate_negative_total_amount": 0.0125,
+        "flag_rate_null_or_zero_passenger_count": 0.0342,
+        "flag_rate_zero_trip_distance": 0.0166,
+        "mean_duration_minutes": 15.150028338,
+        "mean_fare_amount": 18.887565756575682,
+        "mean_tip_pct": 0.20973187395717724,
+        "mean_trip_distance": 3.5299489948994864,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "row_loss_keep_50pct",
+        "quarantine_rate": 0.0001,
+        "quarantine_rows": 1,
+        "silver_plus_quarantine_rows": 10000,
+        "silver_rows": 9999,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0001,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "row_loss",
+      "seed": 2026112933,
+      "severity": {
+        "kind": "retained_rows_percent",
+        "percent": 50
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "partition_row_count",
+          "observed": 0,
+          "rule": "exactly one metric row is required",
+          "threshold": 1
+        },
+        {
+          "metric": "bronze_distinct_event_ids",
+          "observed": null,
+          "rule": "exact per-partition count",
+          "threshold": 20000
+        },
+        {
+          "metric": "bronze_distinct_event_ids",
+          "observed": null,
+          "rule": "must equal phase4_partition_counts.json",
+          "threshold": 20000
+        },
+        {
+          "metric": "quarantine_rate",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "flag_rate_zero_trip_distance",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.07969091380395739
+        },
+        {
+          "metric": "flag_rate_null_or_zero_passenger_count",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.20828138693789885
+        },
+        {
+          "metric": "flag_rate_negative_fare_amount",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.02418130423512276
+        },
+        {
+          "metric": "flag_rate_negative_total_amount",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.022311233999481567
+        },
+        {
+          "metric": "flag_rate_negative_tip_amount",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "flag_rate_negative_tolls_amount",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0017589769543159739
+        },
+        {
+          "metric": "null_rate_pickup_datetime",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "null_rate_dropoff_datetime",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "null_rate_pickup_location_id",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "null_rate_dropoff_location_id",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "null_rate_payment_type",
+          "observed": null,
+          "rule": "proposed max(0.5 \u00d7 the v1 threshold, 0.0005 floor); tightened after review of v1 misses and borderline rates.",
+          "threshold": 0.0005
+        },
+        {
+          "metric": "mean_fare_amount",
+          "observed": null,
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 16.483603000000013
+          }
+        },
+        {
+          "metric": "mean_trip_distance",
+          "observed": null,
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        },
+        {
+          "metric": "mean_tip_pct",
+          "observed": null,
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 0.20052119013534075
+          }
+        },
+        {
+          "metric": "mean_duration_minutes",
+          "observed": null,
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 14.4289983331
+          }
+        },
+        {
+          "metric": "violation_rate_dropoff_before_pickup",
+          "observed": null,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        },
+        {
+          "metric": "violation_rate_null_or_missing_pickup_location",
+          "observed": null,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        },
+        {
+          "metric": "violation_rate_null_pickup_datetime",
+          "observed": null,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        },
+        {
+          "metric": "violation_rate_pickup_outside_january_2024",
+          "observed": null,
+          "rule": "3% per-hard-rule violation share; proposal selected after v1 matrix review.",
+          "threshold": 0.03
+        },
+        {
+          "metric": "aggregate_tip_rate",
+          "observed": null,
+          "rule": "Aggregate sum(tip_amount)/sum(fare_amount), \u00b125% from median of three clean demo controls; added after v1 review.",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 0.17734123419497566
+          }
+        }
+      ],
+      "case_id": "empty_partition",
+      "decision": "blocked",
+      "matches_expectation": true,
+      "metrics": null,
+      "sample_size": 20000,
+      "scenario": "empty_partition",
+      "seed": 2026112934,
+      "severity": {
+        "kind": "empty_partition",
+        "percent": 100
+      },
+      "should_block": true
+    },
+    {
+      "breaches": [
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2837005269893074,
+            "value": 3.561652082604132
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "row_duplication_2x",
+      "decision": "blocked",
+      "matches_expectation": false,
+      "metrics": {
+        "aggregate_tip_rate": 0.1796503894037473,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 267,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 11,
+        "flag_count_negative_total_amount": 265,
+        "flag_count_null_or_zero_passenger_count": 738,
+        "flag_count_zero_trip_distance": 314,
+        "flag_rate_negative_fare_amount": 0.01335,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.00055,
+        "flag_rate_negative_total_amount": 0.01325,
+        "flag_rate_null_or_zero_passenger_count": 0.0369,
+        "flag_rate_zero_trip_distance": 0.0157,
+        "mean_duration_minutes": 15.6116914186,
+        "mean_fare_amount": 18.924428721436133,
+        "mean_tip_pct": 0.20744344740146983,
+        "mean_trip_distance": 3.561652082604132,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "row_duplication_2x",
+        "quarantine_rate": 5e-05,
+        "quarantine_rows": 1,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19999,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 5e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "row_duplication",
+      "seed": 2026112935,
+      "severity": {
+        "factor": 2,
+        "kind": "whole_partition_factor"
+      },
+      "should_block": false
+    },
+    {
+      "breaches": [
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2720656782831362,
+            "value": 3.5293709685484207
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "clean_control_validation_1",
+      "decision": "blocked",
+      "matches_expectation": false,
+      "metrics": {
+        "aggregate_tip_rate": 0.1822771240719653,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 242,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 16,
+        "flag_count_negative_total_amount": 239,
+        "flag_count_null_or_zero_passenger_count": 711,
+        "flag_count_zero_trip_distance": 312,
+        "flag_rate_negative_fare_amount": 0.0121,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0008,
+        "flag_rate_negative_total_amount": 0.01195,
+        "flag_rate_null_or_zero_passenger_count": 0.03555,
+        "flag_rate_zero_trip_distance": 0.0156,
+        "mean_duration_minutes": 15.6944213903,
+        "mean_fare_amount": 18.718580929046436,
+        "mean_tip_pct": 0.20683546699902783,
+        "mean_trip_distance": 3.5293709685484207,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "clean_control_validation_1",
+        "quarantine_rate": 5e-05,
+        "quarantine_rows": 1,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19999,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 5e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "clean_control",
+      "seed": 2026112936,
+      "severity": {
+        "kind": "unmodified"
+      },
+      "should_block": false
+    },
+    {
+      "breaches": [
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.27700371720178657,
+            "value": 3.5430716535826785
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "clean_control_validation_2",
+      "decision": "blocked",
+      "matches_expectation": false,
+      "metrics": {
+        "aggregate_tip_rate": 0.1816333326248524,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 259,
+        "flag_count_negative_tip_amount": 1,
+        "flag_count_negative_tolls_amount": 9,
+        "flag_count_negative_total_amount": 253,
+        "flag_count_null_or_zero_passenger_count": 810,
+        "flag_count_zero_trip_distance": 329,
+        "flag_rate_negative_fare_amount": 0.01295,
+        "flag_rate_negative_tip_amount": 5e-05,
+        "flag_rate_negative_tolls_amount": 0.00045,
+        "flag_rate_negative_total_amount": 0.01265,
+        "flag_rate_null_or_zero_passenger_count": 0.0405,
+        "flag_rate_zero_trip_distance": 0.01645,
+        "mean_duration_minutes": 15.5181159081,
+        "mean_fare_amount": 18.914643732186565,
+        "mean_tip_pct": 0.20753744305873684,
+        "mean_trip_distance": 3.5430716535826785,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "clean_control_validation_2",
+        "quarantine_rate": 5e-05,
+        "quarantine_rows": 1,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19999,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 5e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "clean_control",
+      "seed": 2026112937,
+      "severity": {
+        "kind": "unmodified"
+      },
+      "should_block": false
+    },
+    {
+      "breaches": [
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.2649729242801366,
+            "value": 3.509691984599236
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "clean_control_validation_3",
+      "decision": "blocked",
+      "matches_expectation": false,
+      "metrics": {
+        "aggregate_tip_rate": 0.18167186044089645,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 258,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 19,
+        "flag_count_negative_total_amount": 259,
+        "flag_count_null_or_zero_passenger_count": 750,
+        "flag_count_zero_trip_distance": 351,
+        "flag_rate_negative_fare_amount": 0.0129,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.00095,
+        "flag_rate_negative_total_amount": 0.01295,
+        "flag_rate_null_or_zero_passenger_count": 0.0375,
+        "flag_rate_zero_trip_distance": 0.01755,
+        "mean_duration_minutes": 15.5663808167,
+        "mean_fare_amount": 18.681793589679458,
+        "mean_tip_pct": 0.20719402892632963,
+        "mean_trip_distance": 3.509691984599236,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "clean_control_validation_3",
+        "quarantine_rate": 5e-05,
+        "quarantine_rows": 1,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19999,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 1,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 5e-05,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "clean_control",
+      "seed": 2026112938,
+      "severity": {
+        "kind": "unmodified"
+      },
+      "should_block": false
+    },
+    {
+      "breaches": [
+        {
+          "metric": "mean_trip_distance",
+          "observed": {
+            "relative_deviation": 0.27276081178210076,
+            "value": 3.5312996299629966
+          },
+          "rule": "relative deviation from daily median",
+          "threshold": {
+            "allowed_relative_deviation": 0.25,
+            "median": 2.7745194519451957
+          }
+        }
+      ],
+      "case_id": "clean_control_validation_4",
+      "decision": "blocked",
+      "matches_expectation": false,
+      "metrics": {
+        "aggregate_tip_rate": 0.18309222285049273,
+        "bronze_distinct_event_ids": 20000,
+        "classified_rows": 20000,
+        "flag_count_negative_fare_amount": 279,
+        "flag_count_negative_tip_amount": 0,
+        "flag_count_negative_tolls_amount": 16,
+        "flag_count_negative_total_amount": 277,
+        "flag_count_null_or_zero_passenger_count": 722,
+        "flag_count_zero_trip_distance": 317,
+        "flag_rate_negative_fare_amount": 0.01395,
+        "flag_rate_negative_tip_amount": 0.0,
+        "flag_rate_negative_tolls_amount": 0.0008,
+        "flag_rate_negative_total_amount": 0.01385,
+        "flag_rate_null_or_zero_passenger_count": 0.0361,
+        "flag_rate_zero_trip_distance": 0.01585,
+        "mean_duration_minutes": 15.4135921905,
+        "mean_fare_amount": 18.661569156915718,
+        "mean_tip_pct": 0.2064957611625232,
+        "mean_trip_distance": 3.5312996299629966,
+        "null_count_dropoff_datetime": 0,
+        "null_count_dropoff_location_id": 0,
+        "null_count_payment_type": 0,
+        "null_count_pickup_datetime": 0,
+        "null_count_pickup_location_id": 0,
+        "null_rate_dropoff_datetime": 0.0,
+        "null_rate_dropoff_location_id": 0.0,
+        "null_rate_payment_type": 0.0,
+        "null_rate_pickup_datetime": 0.0,
+        "null_rate_pickup_location_id": 0.0,
+        "partition_key": "clean_control_validation_4",
+        "quarantine_rate": 0.0001,
+        "quarantine_rows": 2,
+        "silver_plus_quarantine_rows": 20000,
+        "silver_rows": 19998,
+        "violation_count_absurd_trip_distance": 0,
+        "violation_count_dropoff_before_pickup": 2,
+        "violation_count_negative_trip_distance": 0,
+        "violation_count_null_dropoff_datetime": 0,
+        "violation_count_null_or_missing_dropoff_location": 0,
+        "violation_count_null_or_missing_pickup_location": 0,
+        "violation_count_null_pickup_datetime": 0,
+        "violation_count_pickup_outside_january_2024": 0,
+        "violation_count_trip_duration_over_24h": 0,
+        "violation_rate_absurd_trip_distance": 0.0,
+        "violation_rate_dropoff_before_pickup": 0.0001,
+        "violation_rate_negative_trip_distance": 0.0,
+        "violation_rate_null_dropoff_datetime": 0.0,
+        "violation_rate_null_or_missing_dropoff_location": 0.0,
+        "violation_rate_null_or_missing_pickup_location": 0.0,
+        "violation_rate_null_pickup_datetime": 0.0,
+        "violation_rate_pickup_outside_january_2024": 0.0,
+        "violation_rate_trip_duration_over_24h": 0.0
+      },
+      "sample_size": 20000,
+      "scenario": "clean_control",
+      "seed": 2026112939,
+      "severity": {
+        "kind": "unmodified"
+      },
+      "should_block": false
+    }
+  ],
+  "expectations_unchanged": true,
+  "matrix_case_count": 39,
+  "status": "passed",
+  "summary": {
+    "detection_rate": 1.0,
+    "expected_positive_cases": 32,
+    "false_negatives": [],
+    "false_positives": [
+      "null_passenger_count_5pct",
+      "negative_fare_amount_5pct",
+      "row_duplication_2x",
+      "clean_control_validation_1",
+      "clean_control_validation_2",
+      "clean_control_validation_3",
+      "clean_control_validation_4"
+    ],
+    "scenario_summary": {
+      "clean_control": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "unmodified"
+        }
+      },
+      "distance_scale": {
+        "blocked_case_count": 2,
+        "case_count": 2,
+        "smallest_severity_that_blocked": {
+          "factor": 2.0,
+          "kind": "whole_partition_factor"
+        }
+      },
+      "dropoff_before_pickup": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "empty_partition": {
+        "blocked_case_count": 1,
+        "case_count": 1,
+        "smallest_severity_that_blocked": {
+          "kind": "empty_partition",
+          "percent": 100
+        }
+      },
+      "fare_scale": {
+        "blocked_case_count": 2,
+        "case_count": 2,
+        "smallest_severity_that_blocked": {
+          "factor": 1.5,
+          "kind": "whole_partition_factor"
+        }
+      },
+      "invalid_location_id": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "negative_fare_amount": {
+        "blocked_case_count": 3,
+        "case_count": 3,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 5
+        }
+      },
+      "null_passenger_count": {
+        "blocked_case_count": 3,
+        "case_count": 3,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 5
+        }
+      },
+      "null_payment_type": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "null_pickup_datetime": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "pickup_shifted_out_of_month": {
+        "blocked_case_count": 4,
+        "case_count": 4,
+        "smallest_severity_that_blocked": {
+          "kind": "fraction_of_rows",
+          "percent": 1
+        }
+      },
+      "row_duplication": {
+        "blocked_case_count": 1,
+        "case_count": 1,
+        "smallest_severity_that_blocked": {
+          "factor": 2,
+          "kind": "whole_partition_factor"
+        }
+      },
+      "row_loss": {
+        "blocked_case_count": 2,
+        "case_count": 2,
+        "smallest_severity_that_blocked": {
+          "kind": "retained_rows_percent",
+          "percent": 99
+        }
+      },
+      "tip_scale": {
+        "blocked_case_count": 1,
+        "case_count": 1,
+        "smallest_severity_that_blocked": {
+          "factor": 2.0,
+          "kind": "whole_partition_factor"
+        }
+      }
+    },
+    "true_positives": 32
+  }
+}
